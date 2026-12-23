@@ -1,0 +1,59 @@
+[
+ {
+  "id": "gancho",
+  "tts": "¿Sabías que hay un país más pequeño que Lince?"
+ },
+ {
+  "id": "promesa",
+  "tts": "Hoy lo conocerás: Mónaco, el número dos de nuestra serie."
+ },
+ {
+  "id": "reserva",
+  "tts": "Al final, te cuento el truco de un falso fraile."
+ },
+ {
+  "id": "tamano",
+  "tts": "Mide unos dos kilómetros cuadrados. Lince, el distrito más pequeño de Lima, unos tres."
+ },
+ {
+  "id": "gente",
+  "tts": "Ahí viven treinta y ocho mil ochocientas cincuenta y siete personas."
+ },
+ {
+  "id": "mar",
+  "tts": "Le falta espacio, así que le gana terreno al mar: en dos mil veinticuatro estrenó un barrio de seis hectáreas."
+ },
+ {
+  "id": "fe",
+  "tts": "Fíjate: su Constitución dice que la religión católica es la religión del Estado."
+ },
+ {
+  "id": "lima",
+  "tts": "Ojo: en la provincia de Lima caben más de mil doscientos Mónacos."
+ },
+ {
+  "id": "fraile",
+  "tts": "Ahora, el fraile: en mil doscientos noventa y siete, Francisco Grimaldi entró disfrazado de franciscano, y tomó la fortaleza."
+ },
+ {
+  "id": "escudo",
+  "tts": "Por eso su escudo lleva frailes con espada. Más de setecientos años después, un Grimaldi todavía es príncipe."
+ },
+ {
+  "id": "pregunta",
+  "tts": "¿Tú vivirías en un país más pequeño que Lince?"
+ },
+ {
+  "id": "envia",
+  "tts": "Envíaselo a tu amigo de Lince.",
+  "ph": "embˈiaselo a tu amˈiɣo ðe lˈinse."
+ },
+ {
+  "id": "siguenos",
+  "tts": "Síguenos: quizá no te volvamos a aparecer, y se viene el número tres."
+ },
+ {
+  "id": "firma",
+  "tts": "Esto fue Nudos de la Historia, con Francisco Aspíllaga."
+ }
+]

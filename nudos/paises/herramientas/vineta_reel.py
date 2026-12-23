@@ -22,22 +22,24 @@ def _flecha(d, x, y, s, col):
     d.polygon([(x - s * 0.55, y + s * 0.15), (x + s * 0.55, y + s * 0.15), (x, y + s)], fill=col)
 
 def placa(panel_w):
-    w, h = panel_w - 40, 206
+    """Placa de la marca dentro de la última viñeta: nombre, firma y cuentas reales por red."""
+    w, h = panel_w - 40, 222
     im = Image.new('RGBA', (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.rounded_rectangle([0, 0, w - 1, h - 1], 22, fill=BROWN + (255,), outline=GOLD, width=4)
-    s = simbolo(44); f1 = _fit('Nudos de la Historia', 'lora', 40, w - 60 - s.width - 14)
+    s = simbolo(42); f1 = _fit('Nudos de la Historia', 'lora', 40, w - 60 - s.width - 14)
     tw = tam('Nudos de la Historia', f1)[0]
     x = (w - (s.width + 14 + tw)) / 2
-    im.alpha_composite(s, (int(x), 18))
-    d.text((x + s.width + 14, 40), 'Nudos de la Historia', font=f1, fill=CREAM, anchor='lm')
-    d.text((w / 2, 88), '@nudosdelahistoria', font=_fit('@nudosdelahistoria', 'pop_b', 32, w - 40), fill=GOLD, anchor='mm')
-    red = 'Facebook · Instagram · TikTok · YouTube'
-    d.text((w / 2, 128), red, font=_fit(red, 'pop_b', 24, w - 44, 16), fill=CREAM, anchor='mm')
-    lt = 'Lee la historia completa'; f3 = _fit(lt, 'pop_b', 25, w - 140)
-    tw3 = tam(lt, f3)[0]; bw = tw3 + 76
-    d.rounded_rectangle([(w - bw) / 2, 152, (w + bw) / 2, 192], 20, fill=(250, 238, 200))
-    d.text(((w - bw) / 2 + 20, 172), lt, font=f3, fill=BROWN, anchor='lm')
-    _flecha(d, (w + bw) / 2 - 28, 170, 12, BROWN)
+    im.alpha_composite(s, (int(x), 14))
+    d.text((x + s.width + 14, 35), 'Nudos de la Historia', font=f1, fill=CREAM, anchor='lm')
+    d.text((w / 2, 76), 'con Francisco Aspillaga', font=_fit('con Francisco Aspillaga', 'lora', 28, w - 60), fill=GOLD, anchor='mm')
+    for k, (tx, col) in enumerate([('Instagram y TikTok: @nudosdelahistoria', CREAM),
+                                    ('YouTube: @nudosdelahistoria.oficial', CREAM)]):
+        d.text((w / 2, 110 + k * 28), tx, font=_fit(tx, 'pop_b', 22, w - 36, 14), fill=col, anchor='mm')
+    lt_ = 'Lee la historia completa'; f3 = _fit(lt_, 'pop_b', 25, w - 140)
+    tw3 = tam(lt_, f3)[0]; bw = tw3 + 76
+    d.rounded_rectangle([(w - bw) / 2, 166, (w + bw) / 2, 206], 20, fill=(250, 238, 200))
+    d.text(((w - bw) / 2 + 20, 186), lt_, font=f3, fill=BROWN, anchor='lm')
+    _flecha(d, (w + bw) / 2 - 28, 184, 12, BROWN)
     return im
 
 def hacer(cuadros, pies, titulo, salida, recorte):
