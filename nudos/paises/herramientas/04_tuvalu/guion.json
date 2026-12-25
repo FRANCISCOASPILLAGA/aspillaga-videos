@@ -1,0 +1,73 @@
+[
+ {
+  "id": "gancho",
+  "tts": "¿Qué país usa la pista de su aeropuerto como cancha de fútbol?"
+ },
+ {
+  "id": "promesa",
+  "tts": "Tuvalu, el cuarto país más pequeño del mundo, y hoy vives allí."
+ },
+ {
+  "id": "reserva",
+  "tts": "Quédate: al final, un sorteo que cambia vidas."
+ },
+ {
+  "id": "tamano",
+  "tts": "Todo tu país mide veintiséis kilómetros cuadrados."
+ },
+ {
+  "id": "lima",
+  "tts": "Solo en la provincia de Lima cabrían más de cien."
+ },
+ {
+  "id": "vecinos",
+  "tts": "Tus vecinos: unas diez mil seiscientas personas, en nueve islas."
+ },
+ {
+  "id": "altura",
+  "tts": "Gran parte está a menos de un metro sobre la marea alta."
+ },
+ {
+  "id": "pista",
+  "tts": "Con tan poca tierra, la pista del aeropuerto es también tu cancha."
+ },
+ {
+  "id": "fe",
+  "tts": "El lema de tu país: Tuvalu mo te Atua, Tuvalu para Dios.",
+  "ph": "el lˈema ðe tu paˈis: tuβˈalu mˈo te atˈua, tuβˈalu pˌaɾa ðjˈos."
+ },
+ {
+  "id": "mar",
+  "tts": "El mar sube, pero tu país creó más de quince hectáreas de tierra nueva."
+ },
+ {
+  "id": "sorteo",
+  "tts": "El sorteo: cada año, Australia sortea hasta doscientas ochenta visas."
+ },
+ {
+  "id": "inscritos",
+  "tts": "Para el primero se anotaron más de ocho mil setecientas personas."
+ },
+ {
+  "id": "familia",
+  "tts": "Una familia llegó con sus cuatro hijos, y dice que Tuvalu siempre estará en su corazón."
+ },
+ {
+  "id": "pregunta",
+  "tts": "¿Tú te irías, o te quedarías en tu isla?"
+ },
+ {
+  "id": "envia",
+  "tts": "Envíaselo a quien sueña con vivir en una isla.",
+  "ph": "embˈiːaselo a kjen swˈeɲa kon biβˈiɾ en ˈuna ˈisla.",
+  "speed": 0.95
+ },
+ {
+  "id": "siguenos",
+  "tts": "Síguenos: quizá no te volvamos a aparecer, y el número cinco está dentro de otro país."
+ },
+ {
+  "id": "firma",
+  "tts": "Esto fue Nudos de la Historia, con Francisco Aspíllaga."
+ }
+]

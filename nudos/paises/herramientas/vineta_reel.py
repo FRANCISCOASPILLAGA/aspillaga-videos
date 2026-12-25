@@ -21,26 +21,35 @@ def _flecha(d, x, y, s, col):
     d.line([(x, y - s), (x, y + s * 0.6)], fill=col, width=max(3, int(s * 0.28)))
     d.polygon([(x - s * 0.55, y + s * 0.15), (x + s * 0.55, y + s * 0.15), (x, y + s)], fill=col)
 
+CARICATURA = '/root/.claude/skills/synced/82406a01-eb10-4cd4-bc26-3ab3e8498ce7_53d1d713-efba-4c7a-b572-31294ca2ecb9/videos-3d-nudos/motor/fran.png'
+
+def caricatura(alto):
+    im = Image.open(CARICATURA).convert('RGBA'); im = im.crop(im.getbbox())
+    k = alto / im.height
+    return im.resize((max(1, int(im.width * k)), alto), Image.LANCZOS)
+
 def placa(panel_w):
-    """Placa de la marca dentro de la última viñeta: nombre, firma y cuentas reales por red."""
-    w, h = panel_w - 40, 250
+    """Placa de la marca dentro de la última viñeta: caricatura oficial junto al logo y la firma; cuentas reales en letra de 24 px."""
+    w, h = panel_w - 40, 300
     im = Image.new('RGBA', (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.rounded_rectangle([0, 0, w - 1, h - 1], 22, fill=BROWN + (255,), outline=GOLD, width=4)
-    s = simbolo(42); f1 = _fit('Nudos de la Historia', 'lora', 40, w - 60 - s.width - 14)
+    car = caricatura(100)
+    im.alpha_composite(car, (18, 10))
+    x0 = 18 + car.width + 12; aw = w - x0 - 14; cx = x0 + aw / 2
+    s = simbolo(34); f1 = _fit('Nudos de la Historia', 'lora', 36, aw - s.width - 8)
     tw = tam('Nudos de la Historia', f1)[0]
-    x = (w - (s.width + 14 + tw)) / 2
-    im.alpha_composite(s, (int(x), 14))
-    d.text((x + s.width + 14, 35), 'Nudos de la Historia', font=f1, fill=CREAM, anchor='lm')
-    d.text((w / 2, 76), 'con Francisco Aspillaga', font=_fit('con Francisco Aspillaga', 'lora', 28, w - 60), fill=GOLD, anchor='mm')
-    for k, (tx, col) in enumerate([('Facebook: Nudos de la Historia', CREAM),
-                                    ('Instagram y TikTok: @nudosdelahistoria', CREAM),
-                                    ('YouTube: @nudosdelahistoria.oficial', CREAM)]):
-        d.text((w / 2, 110 + k * 28), tx, font=_fit(tx, 'pop_b', 22, w - 36, 14), fill=col, anchor='mm')
+    x = cx - (s.width + 8 + tw) / 2
+    im.alpha_composite(s, (int(x), 18))
+    d.text((x + s.width + 8, 36), 'Nudos de la Historia', font=f1, fill=CREAM, anchor='lm')
+    d.text((cx, 80), 'con Francisco Aspillaga', font=_fit('con Francisco Aspillaga', 'lora', 27, aw), fill=GOLD, anchor='mm')
+    fc = font('pop_b', 24)
+    for k, tx in enumerate(['Facebook: Nudos de la Historia', 'Instagram y TikTok:', '@nudosdelahistoria', 'YouTube: @nudosdelahistoria.oficial']):
+        d.text((w / 2, 130 + k * 29), tx, font=fc, fill=CREAM if k != 2 else GOLD, anchor='mm')
     lt_ = 'Lee la historia completa'; f3 = _fit(lt_, 'pop_b', 25, w - 140)
     tw3 = tam(lt_, f3)[0]; bw = tw3 + 76
-    d.rounded_rectangle([(w - bw) / 2, 194, (w + bw) / 2, 234], 20, fill=(250, 238, 200))
-    d.text(((w - bw) / 2 + 20, 214), lt_, font=f3, fill=BROWN, anchor='lm')
-    _flecha(d, (w + bw) / 2 - 28, 212, 12, BROWN)
+    d.rounded_rectangle([(w - bw) / 2, 248, (w + bw) / 2, 288], 20, fill=(250, 238, 200))
+    d.text(((w - bw) / 2 + 20, 268), lt_, font=f3, fill=BROWN, anchor='lm')
+    _flecha(d, (w + bw) / 2 - 28, 266, 12, BROWN)
     return im
 
 def hacer(cuadros, pies, titulo, salida, recorte):
