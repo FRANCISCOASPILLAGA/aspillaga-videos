@@ -1,0 +1,68 @@
+[
+ {
+  "id": "gancho",
+  "tts": "¿Qué país vive encerrado dentro de otro?"
+ },
+ {
+  "id": "promesa",
+  "tts": "Respuesta. San Marino, el quinto más pequeño, en seis momentos. El último, en Lima."
+ },
+ {
+  "id": "m301",
+  "tts": "Año trescientos uno: según la tradición, el cantero cristiano Marino huye de la persecución hasta esta montaña.",
+  "speed": 0.98
+ },
+ {
+  "id": "santo",
+  "tts": "Por eso el país se llama San Marino."
+ },
+ {
+  "id": "m1797",
+  "tts": "Mil setecientos noventa y siete: Napoleón le ofrece más territorio, y San Marino dice que no.",
+  "speed": 0.98
+ },
+ {
+  "id": "m1861",
+  "tts": "Mil ochocientos sesenta y uno: Lincoln le escribe:",
+  "ph": "mˈil ˌotʃosjˈɛntos sesˈɛnta i ˈuno: lˈiŋkən le eskɾˈiβe:"
+ },
+ {
+  "id": "cita",
+  "tts": "Aunque su dominio es pequeño, su Estado es, sin embargo, uno de los más honorables de toda la historia.",
+  "speed": 0.98
+ },
+ {
+  "id": "m1944",
+  "tts": "Segunda Guerra Mundial: recibe a más de cien mil refugiados, incluso en los túneles del tren.",
+  "speed": 0.98
+ },
+ {
+  "id": "hoy",
+  "tts": "Hoy: unas treinta y cuatro mil personas, con dos jefes de Estado que cambian cada seis meses.",
+  "speed": 0.98
+ },
+ {
+  "id": "lima",
+  "tts": "¿Y Lima? San Marino cabe dos veces en San Juan de Lurigancho,"
+ },
+ {
+  "id": "poblacion",
+  "tts": "que tiene casi treinta y tres veces su población."
+ },
+ {
+  "id": "pregunta",
+  "tts": "¿Qué habrías hecho tú con la oferta de Napoleón?"
+ },
+ {
+  "id": "envia",
+  "tts": "Mándaselo a alguien de San Juan de Lurigancho."
+ },
+ {
+  "id": "siguenos",
+  "tts": "Síguenos: quizá no te volvamos a aparecer, y el seis no tiene mar, ni sus vecinos."
+ },
+ {
+  "id": "firma",
+  "tts": "Esto fue Nudos de la Historia, con Francisco Aspíllaga."
+ }
+]
