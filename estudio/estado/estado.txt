@@ -1,0 +1,10 @@
+# ESTADO DEL ESTUDIO (Facebook 1455014344364885 · Instagram 17841480408618674) — hora de Lima
+# Copia viva en el repositorio: estudio/estado/estado.txt (cada corrida arranca en un contenedor nuevo; leer la copia del repo al empezar)
+# Meta diaria (Francisco, 28-dic-2026): ≥ 3 reels y ≥ 2 imágenes en FB e IG.
+
+== lunes 28 de diciembre de 2026 ==
+08:50  IMAGEN 1  historieta 4 viñetas «Ocupan mi casa… y no pagan nada» (civil, desalojo/ocupante precario). FB 1455014344364885_122120953845549986 · IG 18140589079663830. [rutina «Imagen diaria del Estudio», otra sesión]
+09:49  IG carrusel 8 fotos «Nunca firmes tu renuncia si te despiden» (laboral, diálogo partido). [otra sesión]
+09:51  REEL 1  «Nunca firmes tu renuncia si te despiden» (laboral, diálogo partido, gancho negativo). Solo FB (create_reel); en IG salió como carrusel, no como reel. [otra sesión]
+12:44  Corrida 12:43 de esta tarea (primera corrida: la tarea se creó a las 12:24, no hubo corrida de 7:43).
+       Métricas: Windsor bloqueado (plan gratis con 8 cuentas conectadas, admite 1); vidIQ con 0 créditos (el diario ya se había reclamado; se renueva a las 19:00 de Lima); el navegador de la nube no está disponible y facebook.com está bloqueado en la red de la sesión.
