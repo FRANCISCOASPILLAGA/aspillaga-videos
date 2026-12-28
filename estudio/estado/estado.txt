@@ -18,3 +18,7 @@
        Archivos: estudio/imagenes/2026-12-28_diferencia_viaje_menores.jpg, _tiktok.jpg (3:4 compuesta para TikTok), _descripcion.txt y _alt.txt (commit b2e4781).
 Balance a las 15:50: reels hoy 2 en FB (renuncia, viaje de menores) y 1 en IG (viaje de menores); imágenes hoy 2 en FB e IG (+ el carrusel de la renuncia en IG).
 Para cumplir la meta faltan: REEL 3 en FB e IG (corrida 18:43). Si la rutina «Hoy en el Estudio» (17:10) publica su reel, cuenta como uno más.
+18:48  Corrida 18:43 de esta tarea. Historial de Windsor: después de las 15:50 no salió nada más del Estudio (la rutina «Hoy en el Estudio» de las 17:10 no publicó).
+19:08  RECUPERACIÓN  REEL 1 «Nunca firmes tu renuncia» publicado ahora también como reel en IG (por la mañana solo salió como carrusel). IG 17841480408618674 · media 17878092567643085 · portada como cover · etiqueta de IA activada. Video: estudio/dialogos/renuncia_video.mp4 (commit fda4857; 89,9 s; sin tramos congelados salvo la placa final).
+Balance a las 19:08: reels hoy FB 2 · IG 2; imágenes hoy FB 2 · IG 2. Falta: REEL 3 (FB e IG).
+
