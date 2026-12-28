@@ -13,3 +13,8 @@
 - Coherencia de la historia: la hora del vuelo, el cielo (noche/día) y la voz («en una noche») deben coincidir.
 - Jurídico: decir «permiso notarial» también para los viajes dentro del Perú (así lo piden las empresas) y no prometer resultados («el juez decidirá según el caso»).
 - El tribunal pidió siempre «síguenos» (skill invitar-guardar-compartir-seguir).
+
+## Para el reel 3 (corrida de las 18:43 del lunes 28-dic-2026)
+- Materias ya usadas hoy: civil (imagen 1), laboral (reel 1), familia (reel 2 e imagen 2). La rutina «Hoy en el Estudio» (17:10) suele elegir consumidor, constitucional o penal: revisar el historial de Windsor antes de elegir.
+- Moldes ya usados hoy: diálogo partido (reel 1) y error que cuesta caro (reel 2). Quedan: caricatura con pantallita y píldoras, tema del día, historieta animada, «Hoy en el Estudio».
+- El motor del reel está en estudio/herramientas/reel_plantilla/build.py (cambiar guion.json, CH, escenas y SFX).
