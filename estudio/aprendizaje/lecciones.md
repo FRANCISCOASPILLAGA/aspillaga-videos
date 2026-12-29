@@ -1,5 +1,18 @@
 # Lecciones del Estudio (se actualizan con números; nada de suposiciones)
 
+## Auditoría del martes 29 de diciembre de 2026, 07:55 de Lima (vidIQ: solo 5 créditos extra; se leyeron 25 publicaciones de Facebook)
+- Facebook, reels del lunes 28-dic (lectura a las 11–22 h de publicados): «departamento en planos» (molde pantallita y píldoras, 20:53) 24 vistas en ~11 h; «nunca firmes tu renuncia» (diálogo partido, 09:51) 15 vistas en ~22 h; «viaje de menores» (error que cuesta caro, 15:18) 14 vistas en ~16,5 h. El piloto de la pantallita es el que más rinde por hora (≈2,2 vistas/h frente a 0,7–0,8 de los otros).
+- Facebook, imágenes del 28-dic: historieta 1 vista y diferencias 3 vistas. Mediana de las 25 publicaciones leídas: 4 vistas.
+- Facebook, «Hoy en el Estudio» de las 17:15: 25-dic 217 vistas, 26-dic 213, 27-dic 45. Sigue siendo la franja que más rinde en FB, pero bajó el 27-dic.
+- Instagram y TikTok: sin lectura hoy (créditos diarios de vidIQ ya usados en el día UTC; se renuevan a las 19:00 de Lima). Se leen en la corrida de las 18:43.
+
+## Decisiones del 29-dic (apoyadas en los números de arriba)
+- **Repetir** el molde pantallita y píldoras (superó la mediana de FB: 24 frente a 4) con otro tema: se hizo el reel 1 «Pagaste tu deuda… y sigues como deudor».
+- **Duplicar** el mecanismo ganador de TikTok («Te niegan un préstamo por una deuda que ya pagaste», 836 vistas) en FB e IG: hecho en el reel 1, con la norma nueva (Ley 32327 y Res. SBS 01741-2026).
+- **Variar** la pantallita: el tribunal (jurado 1) la sintió «diapositivas con voz» entre 31 y 53 s; se intercalaron una infografía a pantalla completa y un diagrama animado. Medir el martes 30-dic si esta versión retiene más.
+- **Mantener** las imágenes por la meta, aunque rinden poco (1–3 vistas en FB); el esfuerzo va a los reels.
+- No se mueve ningún horario: faltan 3 días de lecturas de los reels nuevos.
+
 ## Números al lunes 28 de diciembre de 2026, 20:56 de Lima (vidIQ; 20 créditos diarios, se usaron 20)
 - TikTok es, por lejos, la red que más rinde: 15 videos del 21 al 27-dic promedian 401 vistas (mediana 410; mín. 199, máx. 836) y 2,4 me gusta por cada 100 vistas.
 - Facebook: mediana de 4 vistas por publicación (18 publicaciones del 25 al 27-dic). Solo dos llegaron a ~215 vistas, y salieron a las 17:15 de Lima, el mismo minuto que los reels «Hoy en el Estudio» en IG (contenido inferido por la hora; Windsor no deja leer el texto).
@@ -34,3 +47,11 @@
 - Rehacer el mecanismo ganador de TikTok en un reel (deuda que ya pagaste / centrales de riesgo).
 - Materias usadas hoy: civil (imagen 1), laboral (reel 1), familia (reel 2 e imagen 2), consumidor (reel 3).
 - El motor del reel está en estudio/herramientas/reel_plantilla/build.py (cambiar guion.json, CH, escenas y SFX).
+
+## Lecciones de proceso del 29-dic (tribunal y auditorías)
+- Centrales de riesgo: la regularización de la Ley 32327 solo cubre pagos posteriores al último RCD publicado (art. 5.2, Res. SBS 02531-2025); si pasó más de un mes y la deuda sigue «vencida», es rectificación por reclamo. Los 2 días hábiles del art. 42.3 son de las centrales PRIVADAS; decir siempre que actualizar no es borrar el historial.
+- Reclamos a bancos: citar el art. 88.1 de la Ley 29571 (Ley 31763) y la Res. SBS 04036-2022 (15 días hábiles), no el art. 24.1; reclamar antes no es requisito para ir a Indecopi.
+- Conciliación: el art. 18 de la Ley 26872 dice «título ejecutivo» desde la Ley 31165 (2021); la ejecución se pide al juez. La conciliación previa es obligatoria por distritos conciliatorios (Lima y Callao desde 2001; el resto según calendarios, el último D. S. 025-2025-JUS): no decir «en todo el Perú».
+- Diseño: con empuje de cámara, los pies de los personajes van a y ≤ 1012 en la escena (si no, se cortan); cifras y teléfonos en subtítulos con espacios de no separación (&nbsp;); ninguna ficha < 2 s; las cifras grandes caben con margen ≥ 30 px en su tarjeta; sellos y etiquetas no se montan entre sí.
+- Voz: «aún aparecía» se funde («a una parecía»), «avisa a» y «ese avisara» también: reformular antes de grabar. Whisper por trozos de 25 s inventa errores en los cortes: auditar el MP4 línea por línea.
+- Historietas: el motor nuevo en HTML (estudio/herramientas/historieta/) da mejor acabado que el de PIL; el chat de la viñeta 2 debe mostrar la prueba (la promesa de pago) si luego se dice que el chat sirve como prueba.
