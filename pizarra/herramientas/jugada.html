@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>La Pizarra del Hincha — jugada</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0b1a11;font-family:Poppins,sans-serif}
+#c{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 46%,rgba(0,0,0,0) 55%,rgba(0,0,0,.32) 100%);z-index:2}
+#ov,#lb{position:absolute;inset:0;pointer-events:none}
+#ov{z-index:20}#lb{z-index:15}
+.o{will-change:transform,opacity}
+/* etiquetas sobre los jugadores */
+.lbl{position:absolute;white-space:nowrap;font:800 38px Poppins;letter-spacing:.5px;padding:9px 26px 7px;border-radius:40px;box-shadow:0 6px 16px rgba(0,0,0,.35);text-transform:uppercase}
+.lbl.rojo{background:#ef4747;color:#fff}.lbl.verde{background:#5bd68e;color:#062814}.lbl.amar{background:#f7d64a;color:#1d1a04}
+.lbl.osc{background:rgba(9,20,13,.88);color:#fff;border:3px solid #f7d64a}.lbl.nar{background:#f26a21;color:#fff}
+.lbl.peq{font-size:30px;padding:7px 20px 5px}
+.lbl .fl{display:inline-block;width:34px;height:30px;vertical-align:-4px;margin-right:10px}
+/* subtítulos */
+#sub{position:absolute;left:540px;top:1250px;width:820px;text-align:center;font:80px/1.06 Anton;color:#fff;text-transform:uppercase;
+ -webkit-text-stroke:11px #000;paint-order:stroke fill;text-shadow:0 7px 0 rgba(0,0,0,.35);z-index:25;transform:translateX(-50%)}
+#sub .oro{color:#f7d64a}
+/* barra inferior */
+#barra{position:absolute;left:65px;top:1452px;z-index:24}
+#chips{display:flex;gap:9px;margin-bottom:14px}
+.chip{font:700 26px Poppins;color:#fff;border:2.5px solid #f2c94c;background:rgba(8,18,12,.78);padding:3px 15px 1px;border-radius:9px;transition:none}
+.chip.on{background:#f2c94c;color:#16160f}
+.chip.vivo{box-shadow:0 0 0 5px rgba(242,201,76,.38)}
+#marca{display:flex;gap:12px;align-items:center}
+#marca .m1{font:700 30px Poppins;color:#f2c94c;background:rgba(8,18,12,.86);padding:6px 20px 4px;border-radius:30px}
+#marca .m2{font:600 22px Poppins;color:#fff;background:rgba(8,18,12,.8);padding:6px 16px 4px;border-radius:22px}
+/* títulos y tarjetas */
+.pillR{display:inline-block;background:#e23b3b;color:#fff;font:800 36px Poppins;padding:10px 32px 8px;border-radius:44px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.pillY{display:inline-block;background:#f7d64a;color:#17150a;font:700 36px Poppins;padding:10px 30px 8px;border-radius:44px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.pillG{display:inline-block;background:#5bd68e;color:#062814;font:800 40px Poppins;padding:10px 30px 8px;border-radius:44px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.tit{font:132px/1.0 Anton;color:#fff;text-transform:uppercase;-webkit-text-stroke:13px #000;paint-order:stroke fill;text-shadow:0 9px 0 rgba(0,0,0,.35)}
+.tit .y,.card .y{color:#f7d64a}
+.card{text-align:center;text-transform:uppercase;font:120px/1.0 Anton;color:#f7d64a;-webkit-text-stroke:12px #000;paint-order:stroke fill;text-shadow:0 8px 0 rgba(0,0,0,.35)}
+.card .s{font-size:70px;color:#fff;display:block;margin-top:8px}
+.dots{display:flex;gap:16px;justify-content:center;margin-bottom:12px}
+.dots i{width:22px;height:22px;border-radius:50%;background:rgba(255,255,255,.35);border:3px solid #000}
+.dots i.on{background:#f7d64a}
+.grad{position:absolute;left:0;top:0;width:1080px;height:640px;background:linear-gradient(rgba(0,0,0,0) 0%,rgba(0,0,0,.5) 28%,rgba(0,0,0,.42) 70%,rgba(0,0,0,0) 100%)}
+.cov{position:absolute;left:0;top:0;width:1080px;height:800px;background:linear-gradient(#0c1a12 0%,#0c1a12 82%,rgba(12,26,18,0) 100%)}
+.row{display:flex;align-items:center;gap:22px;margin:0 0 18px;font:68px/1 Anton;color:#fff;text-transform:uppercase;-webkit-text-stroke:10px #000;paint-order:stroke fill}
+.row b{flex:none;width:86px;height:86px;border-radius:50%;background:#f7d64a;color:#151309;display:flex;align-items:center;justify-content:center;font:58px Anton;-webkit-text-stroke:0;border:5px solid #000}
+.frame{position:absolute;inset:0;border:12px solid #e23b3b}
+.ico{display:inline-block;vertical-align:middle}
+.end{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 42%,#173a27 0%,#0d2418 60%,#08170f 100%)}
+.big{font:150px/1 Anton;color:#f7d64a;-webkit-text-stroke:13px #000;paint-order:stroke fill;text-shadow:0 10px 0 rgba(0,0,0,.4);text-align:center}
+.cnt{font:120px/1 Anton;color:#fff;-webkit-text-stroke:12px #000;paint-order:stroke fill}
+.cnt small{font-size:64px;color:rgba(255,255,255,.75)}
+.fuente{font:600 26px Poppins;color:rgba(255,255,255,.92);background:rgba(8,18,12,.72);padding:5px 14px 3px;border-radius:16px}
+</style></head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<div id="vig"></div>
+<div id="lb"></div>
+<div id="ov"></div>
+<div id="sub"></div>
+<div id="barra"><div id="chips" style="display:none"></div><div id="marca"><span class="m1">La Pizarra del Hincha</span><span class="m2" id="m2">Recreación</span></div></div>
+<div id="cov" style="position:absolute;inset:0;z-index:30;pointer-events:none"></div>
+<script src="node_modules/three/build/three.min.js"></script>
+<script>
+// logo de La Pizarra del Hincha (SVG propio)
+let _lg = 0;
+window.LOGO = function (sz) {
+  const k = ++_lg;
+  return `<svg width="${sz}" height="${sz}" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs><radialGradient id="pzg${k}" cx="50%" cy="42%" r="62%"><stop offset="0" stop-color="#21513a"/><stop offset="1" stop-color="#123222"/></radialGradient>
+  <linearGradient id="mad${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d08a3c"/><stop offset="1" stop-color="#9a5b22"/></linearGradient></defs>
+  <circle cx="200" cy="200" r="196" fill="url(#mad${k})"/><circle cx="200" cy="200" r="181" fill="url(#pzg${k})"/>
+  <g stroke="#e8eee4" stroke-width="5" fill="none" stroke-linecap="round">
+   <line x1="62" y1="70" x2="338" y2="70"/><rect x="118" y="70" width="164" height="74"/><rect x="168" y="70" width="64" height="26"/>
+   <path d="M160 144 A 48 40 0 0 0 240 144"/></g>
+  <path d="M199 212 L 206 84" stroke="#f2c94c" stroke-width="6" stroke-dasharray="12 9" fill="none"/>
+  <path d="M193 98 L206 80 L218 99" stroke="#f2c94c" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g stroke="#e05a4f" stroke-width="6" stroke-linecap="round"><line x1="104" y1="176" x2="124" y2="196"/><line x1="124" y1="176" x2="104" y2="196"/>
+   <line x1="250" y1="190" x2="270" y2="210"/><line x1="270" y1="190" x2="250" y2="210"/></g>
+  <circle cx="198" cy="228" r="11" stroke="#e8eee4" stroke-width="5" fill="none"/>
+  <text x="200" y="280" text-anchor="middle" font-family="Poppins" font-weight="800" font-size="44" fill="#f3f3ee">LA PIZARRA</text>
+  <text x="200" y="318" text-anchor="middle" font-family="Poppins" font-weight="800" font-size="35" fill="#f2c94c">DEL HINCHA</text>
+  <line x1="142" y1="333" x2="258" y2="333" stroke="#e8eee4" stroke-width="2.5"/>
+  <text x="200" y="354" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="15" fill="#e8eee4" letter-spacing="1">FÚTBOL EXPLICADO</text></svg>`;
+};
+window.ICO = {
+  guardar: '<svg class="ico" width="64" height="74" viewBox="0 0 64 74"><path d="M8 4h48v66L32 52 8 70z" fill="#f7d64a" stroke="#000" stroke-width="5" stroke-linejoin="round"/></svg>',
+  enviar: '<svg class="ico" width="72" height="64" viewBox="0 0 72 64"><path d="M4 30 L68 4 L52 60 L34 40 Z" fill="#fff" stroke="#000" stroke-width="5" stroke-linejoin="round"/><path d="M34 40 L68 4" stroke="#000" stroke-width="4"/></svg>',
+  bandera: '<svg class="fl" viewBox="0 0 34 30"><rect x="2" y="1" width="3.5" height="28" fill="#222"/><rect x="5.5" y="2" width="26" height="17" fill="#f7d64a"/><path d="M5.5 2h13v8.5h-13zM18.5 10.5h13V19h-13z" fill="#e23b3b"/></svg>',
+};
+const q = new URLSearchParams(location.search), V = q.get('v') || 'pz09';
+function carga(src) { return new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = no; document.body.appendChild(s); }); }
+(async () => {
+  await carga(`${V}/tiempos.js`); await carga('motor.js'); await carga(`${V}/escena.js`);
+  await MOTOR.start();
+})();
+</script>
+</body></html>

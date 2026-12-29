@@ -1,0 +1,75 @@
+[
+ {
+  "id": "L01",
+  "txt": "Guarda este video: así se cobra el fuera de juego. Y al final, te dejo tres jugadas donde nunca hay offside.",
+  "tts": "Guarda este video: así se cobra el fuera de juego. Y al final, te dejo tres jugadas donde nunca hay ófsaid."
+ },
+ {
+  "id": "L02",
+  "txt": "Naranja ataca hacia este arco; amarillo lo defiende.",
+  "tts": "Naranja ataca hacia este arco, y amarillo lo defiende."
+ },
+ {
+  "id": "L03",
+  "txt": "Clave uno: la línea la marca el penúltimo rival, o el balón si está más adelante. Con el arquero en su arco, el penúltimo es el último defensa.",
+  "tts": "Clave uno: la línea la marca el penúltimo rival, o el balón si está más adelante. Con el arquero en su arco, el penúltimo es el último defensa."
+ },
+ {
+  "id": "L04",
+  "txt": "Clave dos: vale el momento del pase, no cuando recibes. Si estabas en línea o detrás, puedes correr y ganarle la espalda.",
+  "tts": "Clave dos: vale el momento del pase, no cuando recibes. Si estabas en línea o detrás, puedes correr y ganarle la espalda."
+ },
+ {
+  "id": "L05",
+  "txt": "Clave tres: cuentan la cabeza, el cuerpo y los pies. Los brazos, no. Y si estás en la misma línea, estás habilitado. Esto, guárdalo.",
+  "tts": "Clave tres: cuentan la cabeza, el cuerpo y los pies. Los brazos, no. Y si estás en la misma línea, estás habilitado. Esto, guárdalo."
+ },
+ {
+  "id": "L06",
+  "txt": "Clave cuatro: estar adelantado no se cobra por sí solo. Se cobra cuando participas: si juegas el balón, estorbas al rival o sacas ventaja de un rebote.",
+  "tts": "Clave cuatro: estar adelantado no se cobra por sí solo. Se cobra cuando participas: si juegas el balón, estorbas al rival, o sacas ventaja de un rebote."
+ },
+ {
+  "id": "L09",
+  "txt": "Y si hay fuera de juego, se cobra tiro libre indirecto para el rival.",
+  "tts": "Y si hay fuera de juego, se cobra tiro libre indirecto para el rival."
+ },
+ {
+  "id": "L07",
+  "txt": "Y si en el momento del pase estás en tu propia mitad, no hay fuera de juego.",
+  "tts": "Y si en el momento del pase estás en tu propia mitad, no hay fuera de juego."
+ },
+ {
+  "id": "L08",
+  "txt": "Lo que te prometí: no hay offside si recibes directo de un saque de banda,",
+  "tts": "Lo que te prometí: no hay ófsaid si recibes directo de un saque de banda."
+ },
+ {
+  "id": "L08B",
+  "txt": "de un saque de meta,",
+  "tts": "De un saque de meta."
+ },
+ {
+  "id": "L08C",
+  "txt": "o de un saque de esquina.",
+  "tts": "O de un saque de esquina."
+ },
+ {
+  "id": "L10",
+  "txt": "Repasa: penúltimo rival, momento del pase, cabeza, cuerpo y pies, y participar.",
+  "tts": "Repasa: penúltimo rival, momento del pase, cabeza, cuerpo y pies, y participar.",
+  "speed": 0.98
+ },
+ {
+  "id": "L11",
+  "txt": "¿Cuál es el offside más polémico que has visto? Envíaselo a tu pata que grita offside en cada jugada.",
+  "tts": "¿Cuál es el ófsaid más polémico que has visto? Envíaselo a tu pata que grita ófsaid en cada jugada."
+ },
+ {
+  "id": "L12",
+  "txt": "Y síguenos: quizá no te volvamos a aparecer, y se viene más fútbol explicado en La Pizarra del Hincha, cada día.",
+  "tts": "Y síguenos: quizá no te volvamos a aparecer, y se viene más fútbol explicado en La Pizarra del Hincha, cada día.",
+  "speed": 0.98,
+  "ph": "i sˈiɣenos: kisˈa nˈo te βolβˈamos a ˌapaɾesˈeɾ, i se βjˈene mˈas fˈutβol ˌeksplikˈaðo en la pisˈara ðel ˈintʃaː, kˈaða ðˈia."
+ }
+]
