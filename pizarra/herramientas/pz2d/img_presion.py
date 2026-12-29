@@ -63,7 +63,7 @@ def pieza():
     fondo = Image.new('RGBA', (W, H), hexc('#1A5233'))
     fondo.alpha_composite(capa)
     im.paste(fondo, (0, 0), m)
-    charcos(im, c, [(14, 24, 3.2, 1.1), (50, 30, 4.0, 1.3), (22, 4, 2.6, 0.9), (57, 9, 2.4, 0.8)])
+    charcos(im, c, [(10, 17, 3.0, 1.0), (58.5, 33.2, 3.2, 1.0), (57, 9, 2.4, 0.8)])
     d = ImageDraw.Draw(im, 'RGBA')
 
     ball = (41.4, 19.9)
@@ -76,11 +76,15 @@ def pieza():
     a2 = bezier(c.p(26.6, 22.2), c.p(29.0, 19.2), c.p(33.2, 17.4))
     a3 = bezier(c.p(55.6, 24.2), c.p(53.2, 20.6), c.p(49.4, 18.0))
     # 3) cuida la espalda (5 fucsia se pega al 9 azul, del lado de su arco)
-    a4 = bezier(c.p(31.6, 33.2), c.p(33.0, 32.6), c.p(34.6, 31.9))
     flecha(im, a2, BLANCO, 7 * S, discontinua=True)
     flecha(im, a3, BLANCO, 7 * S, discontinua=True)
     flecha(im, a1, AMA, 9 * S)
-    flecha(im, a4, AMA, 7 * S)
+    # 3) vigilar: línea de puntos sin punta (del 5 fucsia al 9 azul)
+    va, vb = c.p(31.9, 33.0), c.p(34.6, 32.0)
+    for k in range(6):
+        t = k / 5.0
+        xx, yy = va[0] + (vb[0] - va[0]) * t, va[1] + (vb[1] - va[1]) * t
+        ImageDraw.Draw(im, 'RGBA').ellipse([xx - 4 * S, yy - 4 * S, xx + 4 * S, yy + 4 * S], fill=(255, 235, 120, 240))
     # pases cortos que se cierran (líneas tachadas)
     for (px_, py_) in ((29.0, 14.0), (53.2, 15.0)):
         pa, pb = c.p(*ball), c.p(px_, py_)
@@ -92,9 +96,9 @@ def pieza():
     jugador(im, c, 46.5, 7.4, AZU, AZU_B, 5, num_col='#FFFFFF', r_m=R)
     jugador(im, c, 29.0, 14.0, AZU, AZU_B, 4, num_col='#FFFFFF', r_m=R)
     jugador(im, c, 53.2, 15.0, AZU, AZU_B, 2, num_col='#FFFFFF', r_m=R)
-    jugador(im, c, 36.2, 30.2, AZU, AZU_B, 9, num_col='#FFFFFF', r_m=R)
+    jugador(im, c, 36.2, 31.2, AZU, AZU_B, 9, num_col='#FFFFFF', r_m=R)
     jugador(im, c, 41.0, 18.6, AZU, AZU_B, 6, num_col='#FFFFFF', r_m=R, halo='#78C8FF')
-    jugador(im, c, 38.2, 9.6, FUC, FUC_B, 9, num_col='#FFFFFF', r_m=R)
+    jugador(im, c, 31.5, 7.2, FUC, FUC_B, 9, num_col='#FFFFFF', r_m=R)
     jugador(im, c, 20.5, 14.8, FUC, FUC_B, 11, num_col='#FFFFFF', r_m=R)
     jugador(im, c, 26.0, 23.0, FUC, FUC_B, 10, num_col='#FFFFFF', r_m=R)
     jugador(im, c, 56.2, 25.2, FUC, FUC_B, 7, num_col='#FFFFFF', r_m=R)
@@ -120,7 +124,7 @@ def pieza():
     xa, ya = c.p(32.2, 26.4)
     circulo_num(im, xa, ya, 1, 22 * S)
     pildora(im, xa - 28 * S, ya, 'PRESIONA YA', fl, negro, AMA, pad_x=13 * S, pad_y=7 * S, ancla='r')
-    xb, yb = c.p(24.6, 18.6)
+    xb, yb = c.p(22.4, 23.0)
     circulo_num(im, xb, yb, 2, 22 * S)
     pildora(im, xb - 28 * S, yb, 'TAPA EL PASE', fl, negro, (255, 255, 255, 245), pad_x=13 * S, pad_y=7 * S, ancla='r')
     xb2, yb2 = c.p(57.6, 20.4)
@@ -135,29 +139,33 @@ def pieza():
     pildora(im, xr, yr, 'RECUPERÓ', F(POP_B, 19 * S), (255, 255, 255, 255), (31, 63, 168, 245),
             pad_x=10 * S, pad_y=5 * S, borde=(255, 255, 255, 200))
 
-    # leyenda (arriba a la derecha, fuera del arco)
-    lx, ly = bx2 - 24 * S - 352 * S, by1 + 30 * S
+    # leyenda (arriba a la izquierda, en dos filas, fuera del arco)
+    lx, ly = bx1 + 16 * S, by1 + 30 * S
     d = ImageDraw.Draw(im, 'RGBA')
-    d.rounded_rectangle([lx, ly - 21 * S, lx + 352 * S, ly + 21 * S], radius=20 * S, fill=(0, 0, 0, 175))
+    d.rounded_rectangle([lx, ly - 21 * S, lx + 366 * S, ly + 21 * S + 42 * S], radius=20 * S, fill=(0, 0, 0, 175))
     d.line([(lx + 16 * S, ly), (lx + 60 * S, ly)], fill=AMA, width=6 * S)
     d.text((lx + 68 * S, ly), 'presión', font=F(POP_SB, 21 * S), fill=(255, 255, 255, 255), anchor='lm')
     _trazo(d, [(lx + 168 * S, ly), (lx + 212 * S, ly)], (255, 255, 255, 255), 6 * S, True)
     d.text((lx + 220 * S, ly), 'tapar pase', font=F(POP_SB, 21 * S), fill=(255, 255, 255, 255), anchor='lm')
+    ly2 = ly + 40 * S
+    for k in range(4):
+        d.ellipse([lx + 22 * S + k * 12 * S - 3 * S, ly2 - 3 * S, lx + 22 * S + k * 12 * S + 3 * S, ly2 + 3 * S], fill=(255, 235, 120, 255))
+    d.text((lx + 68 * S, ly2), 'vigilar', font=F(POP_SB, 21 * S), fill=(255, 255, 255, 255), anchor='lm')
 
     # caja de claves
-    k1, k2 = 1066 * S, 1262 * S
+    k1, k2 = 1062 * S, 1238 * S
     d.rounded_rectangle([40 * S, k1, W - 40 * S, k2], radius=26 * S, fill=(6, 10, 18, 240), outline=hexc(FUC), width=4 * S)
     claves = [('1', 'El más cercano presiona YA, de frente al que la recuperó.'),
               ('2', 'Los dos de al lado tapan sus pases cortos.'),
-              ('3', 'El resto vigila al 9 rival y el pase largo.'),
+              ('3', 'Atrás, el 5 vigila al 9 rival y el pase largo.'),
               ('!', '¿No la recuperas en 5 segundos? Todos atrás.')]
     for i, (n, t) in enumerate(claves):
-        yy = k1 + 34 * S + i * 44 * S
+        yy = k1 + 30 * S + i * 39 * S
         circulo_num(im, 86 * S, yy, n, 17 * S, bg='#FFD400' if n != '!' else '#FF2E88',
                     fg='#111111' if n != '!' else '#FFFFFF')
         d.text((118 * S, yy), t, font=F(POP_SB, 27 * S), fill=(255, 255, 255, 255), anchor='lm')
-    d.text((W / 2, 1270 * S), 'LA PIZARRA DEL HINCHA', font=F(ANTON, 44 * S), fill=AMA, anchor='mt')
-    d.text((W / 2, 1340 * S), 'Ilustración: pizarra táctica · el fucsia ataca hacia arriba; el azul recuperó y sale hacia abajo',
+    d.text((W / 2, 1250 * S), 'LA PIZARRA DEL HINCHA', font=F(ANTON, 44 * S), fill=AMA, anchor='mt')
+    d.text((W / 2, 1326 * S), 'Ilustración: pizarra táctica · el fucsia ataca hacia arriba; el azul recuperó y sale hacia abajo',
            font=F(POP_M, 17 * S), fill=(170, 190, 205, 255), anchor='mb')
     return im
 
