@@ -11,6 +11,7 @@
 16:23  PIZARRA  06 · video «Los 5 Mundiales del Perú» (e/d, historia y datos) — Buffer 6b3424dc929979eff7734af9.
 17:27  PIZARRA  04 · video «Cienciano campeón de la Copa Sudamericana 2003: le ganó la final a River… y terminó con 9 hombres» (c, gesta reconstruida en la pizarra 3D; 90 s; reel de Facebook, shareNow) — Buffer 6b3433dc929979eff77968dd — publicado.
        Video: https://raw.githubusercontent.com/FRANCISCOASPILLAGA/aspillaga-videos/14e5bde2363852a15e2ba9bfcfbf6a0e82147fe3/pizarra/cienciano_2003_sudamericana.mp4 (portada y descripción en la misma carpeta; motor: pizarra/herramientas/motor_b/).
+       Reel en Facebook: https://www.facebook.com/reel/1092007953912025/
        Tribunal reducido (1, 5 entrenador, 9, 10, 12) + verificador de datos: 4 rondas; final 6/6 «publicar» (verificador 10, J12 10, J10 9, J5 9, J1 9, J9 8), sin vetos.
        Fuentes: RSSSF; Infobae (viernes 19-dic-2003); Página/12 (sábado 20-dic-2003); Líbero; RPP; Perú21; Wikipedia.
        Próxima publicación de La Pizarra: no antes de las 18:27 (regla de los 60 minutos).
