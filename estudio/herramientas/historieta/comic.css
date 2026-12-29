@@ -1,0 +1,57 @@
+@font-face{font-family:P;src:local('Poppins Bold'),local('Poppins-Bold');font-weight:700}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1350px;background:#0F1D3A;font-family:'Poppins',sans-serif;overflow:hidden}
+#lienzo{position:relative;width:1080px;height:1350px;background:radial-gradient(ellipse at 50% 0%,#1D3366 0%,#0F1D3A 55%,#0A1430 100%)}
+.titulo{position:absolute;left:0;top:0;width:1080px;height:93px;display:flex;align-items:center;justify-content:center}
+#tt{font-weight:700;font-size:48px;color:#fff;white-space:nowrap;letter-spacing:-.2px;text-shadow:0 3px 0 rgba(0,0,0,.35)}
+#tt em{font-style:normal;color:#F2C14E}
+.pan{position:absolute;width:530px;height:621px;border-radius:16px;overflow:hidden;border:4px solid #C9A040;
+ box-shadow:0 8px 22px rgba(0,0,0,.55),inset 0 0 0 2px rgba(255,255,255,.08)}
+.pan .bg{position:absolute;inset:0;background-size:cover}
+.pan .tint{position:absolute;inset:0;z-index:1}
+.pan .luz{position:absolute;inset:0;z-index:2;pointer-events:none;
+ background:radial-gradient(ellipse at 50% -10%,rgba(255,248,225,.30),rgba(255,248,225,0) 55%),
+ radial-gradient(ellipse at 50% 55%,rgba(0,0,0,0) 55%,rgba(0,0,0,.30) 100%)}
+.pan .ch{position:absolute;filter:drop-shadow(0 6px 6px rgba(0,0,0,.28))}
+.pan svg.tails{position:absolute;left:-4px;top:-4px;z-index:19;pointer-events:none}
+.num{position:absolute;right:12px;top:12px;width:50px;height:50px;border-radius:50%;background:#fff;border:4px solid #0F1D3A;
+ display:flex;align-items:center;justify-content:center;font-weight:700;font-size:28px;color:#0F1D3A;z-index:30;box-shadow:0 3px 6px rgba(0,0,0,.35)}
+.cap{position:absolute;left:12px;top:12px;max-width:392px;z-index:30;background:linear-gradient(180deg,#FFD866,#F2C14E);color:#0F1D3A;
+ font-weight:700;font-size:31px;line-height:1.12;padding:8px 16px 9px;border-radius:10px;border:3px solid #0F1D3A;box-shadow:5px 5px 0 rgba(15,29,58,.55)}
+.bub{position:absolute;z-index:20;background:#fff;border:3px solid #0F1D3A;border-radius:26px;padding:12px 18px;color:#0F1D3A;font-weight:700;
+ line-height:1.18;text-align:center;box-shadow:0 5px 10px rgba(0,0,0,.25)}
+.recibo{position:absolute;z-index:12;background:#fff;border-radius:18px;padding:12px 14px 12px;box-shadow:0 8px 16px rgba(0,0,0,.30);border:3px solid #0F1D3A}
+.recibo .rh{display:flex;align-items:center;gap:8px;font-weight:700;font-size:19px;line-height:1.1;color:#1E7B45}
+.recibo .rm{font-weight:700;font-size:46px;color:#0F1D3A;line-height:1.1;margin-top:4px}
+.recibo .rp{font-weight:600;font-size:19px;color:#56627A}
+.tel{position:absolute;z-index:12;width:276px;height:500px;background:#141B2B;border-radius:38px;padding:14px 12px;box-shadow:0 10px 22px rgba(0,0,0,.45);border:3px solid #FFF7EC}
+.tel .telh{display:flex;align-items:center;gap:10px;background:#1E7B6E;color:#fff;border-radius:22px 22px 6px 6px;padding:8px 12px;height:56px}
+.tel .telh i{width:38px;height:38px;border-radius:50%;background:#2E8B57;border:3px solid #fff;flex:none}
+.tel .telh b{font-size:21px}.tel .telh span{font-size:14px;opacity:.85;margin-left:auto}
+.tel{display:flex;flex-direction:column;gap:10px}
+.tel::after{content:'';position:absolute;inset:84px 12px 14px;background:#E8E1D6;border-radius:6px 6px 24px 24px;z-index:-1}
+.msg{position:relative;max-width:214px;font-size:19px;font-weight:600;line-height:1.2;padding:9px 12px;border-radius:14px;color:#13202F;box-shadow:0 2px 3px rgba(0,0,0,.15)}
+.msg.yo{align-self:flex-end;background:#D3F5C6;margin-right:4px}
+.msg.el{align-self:flex-start;background:#fff;margin-left:4px;font-weight:700;color:#B3261E}
+.msg.gris{color:#13202F;font-weight:600}
+.letrero{position:absolute;z-index:12;background:#fff;border-radius:12px;border:3px solid #C9A040;padding:8px 10px 8px;box-shadow:0 6px 12px rgba(0,0,0,.35);text-align:center}
+.letrero img{width:100%;display:block}
+.letrero div{font-weight:700;font-size:19px;color:#0F1D3A;line-height:1.15;margin-top:4px}
+.placa{position:absolute;left:10px;right:10px;bottom:10px;height:94px;z-index:25;background:linear-gradient(180deg,#132650,#0B1630);border:3px solid #C9A040;border-radius:14px;
+ display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 -2px 10px rgba(0,0,0,.35)}
+.placa .pw{font-weight:700;font-size:34px;color:#F2C14E;line-height:1.02;white-space:nowrap}
+.placa .pm{font-weight:600;font-size:20px;color:#fff;line-height:1.2}
+.placa .pp{font-weight:600;font-size:20px;color:#fff;line-height:1.2;display:flex;align-items:center;gap:8px}
+.flag{display:inline-flex;align-items:stretch;border:2px solid #fff;border-radius:3px;overflow:hidden;vertical-align:middle;box-shadow:0 1px 2px rgba(0,0,0,.4)}
+.flag i{flex:1;display:block}
+.ilus{position:absolute;left:14px;top:74px;z-index:30;font-weight:600;font-size:18px;color:#2C3E5C;background:rgba(255,255,255,.75);padding:2px 8px;border-radius:6px}
+.acta{position:absolute;z-index:12;background:#FFFDF6;border-radius:10px;border:3px solid #0F1D3A;padding:9px 12px 8px;box-shadow:0 8px 16px rgba(0,0,0,.30)}
+.acta .ah{font-weight:700;font-size:20px;color:#0F1D3A;text-align:center;border-bottom:3px solid #C9A040;padding-bottom:4px}
+.acta .aa{display:flex;align-items:center;gap:8px;font-weight:700;font-size:22px;color:#1E7B45;margin-top:7px}
+.acta .af{display:flex;justify-content:space-around;margin-top:8px}
+.acta .af i{width:92px;height:16px;border-bottom:2px solid #56627A;background:
+ url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 92 16'><path d='M4 12c8-12 12 4 18-4s10 8 16-2 8 6 14-2' stroke='%231F3358' stroke-width='2.4' fill='none' stroke-linecap='round'/></svg>") no-repeat center/contain}
+.leer{position:absolute;right:12px;bottom:12px;z-index:30;display:flex;align-items:center;gap:10px;background:linear-gradient(180deg,#FFFFFF,#F4EBD3);
+ border:3px solid #C9A040;border-radius:30px;padding:8px 16px 8px 20px;font-weight:700;font-size:22px;color:#0F1D3A;box-shadow:0 5px 12px rgba(0,0,0,.35)}
+
+.dia{align-self:center;font-size:13px;font-weight:700;letter-spacing:.5px;color:#4A5568;background:rgba(255,255,255,.85);padding:2px 10px;border-radius:8px;margin:-2px 0 -4px}
