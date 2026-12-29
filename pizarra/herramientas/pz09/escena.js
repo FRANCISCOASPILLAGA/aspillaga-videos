@@ -102,7 +102,7 @@ const B = escena({ id: 'B', t0: A.t1, t1: T.L03 - 0.2,
   ball: [{ t0: 0, t1: 99, k: 'drib', pl: 'n9' }],
   fx: [{ k: 'arrow', t0: 0.4, t1: 9, pts: [[24, 1], [34, 1.2], [47, 0.2]], col: '#ff7a2e', w: 1.0, draw: 1.3 }],
   cam: [{ t0: 0, t1: 5, k: 'move', p0: [11, 6.2, 2.8], p1: [14, 5.8, 2.4], l0: [40, 0, 0.5], l1: [41, 0, 0.3], fov: 46 }] });
-lb(B, 0.3, 9, 'NARANJA ATACA ↑', 'nar', { pl: 'n9', y: 2.5 });
+lb(B, 0.3, 9, 'NARANJA ATACA ↑', 'nar', { pl: 'n9', y: 2.5, dx: -190 });
 lb(B, wt('L02', 'amarillo') - B.t0, 9, 'AMARILLO DEFIENDE', 'amar peq', { pl: 'a4', y: 2.45 });
 lb(B, wt('L02', 'arco') - B.t0, 9, 'ESTE ARCO', 'osc', { p: [52.5, 3.4, 0] });
 fx(B.t0, 'whoosh', 0.7); fx(B.t0 + 0.3, 'pop'); fx(wt('L02', 'arco'), 'pop'); fx(wt('L02', 'amarillo'), 'pop');
@@ -133,7 +133,7 @@ const C = escena({ id: 'C', t0: B.t1, t1: T.L04 - 0.2, lbMinY: 540 });
     { t0: tb - 0.2, t1: ta, k: 'move', p0: { ball: 1, g: 1, d: [-3, 14, 26] }, l0: { ball: 1, g: 1, d: [2, 0, 4] }, fov: 46, e: 'lin' },
     { t0: ta, t1: 99, k: 'move', p0: [18, 9, 6], p1: [21, 8, 5.5], l0: [39, 0.3, 4], l1: [40, 0.3, 4], fov: 48 },
   ];
-  lb(C, tp, ta, 'PENÚLTIMO', 'amar', { pl: 'a4', y: 0.01, dy: 70 });
+  lb(C, tp, ta, 'PENÚLTIMO', 'amar', { pl: 'a4', y: 1.2, dx: 200 });
   lb(C, tb + 1.35, ta, 'LÍNEA = BALÓN', 'osc', { ball: 1, y: 2.4 });
   lb(C, ta + 0.3, 99, 'ÚLTIMO: EL ARQUERO', 'osc peq', { pl: 'agk', y: 2.45 });
   lb(C, wt('L03', 'penúltimo', 2) - C.t0, 99, 'PENÚLTIMO = ÚLTIMO DEFENSA', 'amar peq', { pl: 'a4', y: 2.45 });
@@ -219,8 +219,8 @@ const Ee = escena({ id: 'E', t0: Dd.t1, t1: T.L06 - 0.2, lbMinY: 600 });
   lb(sc, r('brazos'), r('brazos') + 1.9, 'BRAZO Y MANO ✗', 'rojo peq', { p: [34.7, 1.95, 1.8], dx: -60 });
   for (const w of ['cabeza', 'cuerpo', 'pies']) fx(wt('L05', w), 'ding', 0.55);
   fx(sc.t0, 'whoosh', 0.7); fx(wt('L05', 'brazos'), 'error'); fx(wt('L05', 'misma'), 'ding'); fx(sc.t0 + tH, 'whoosh', 0.4);
-  ov(wt('L05', 'misma'), sc.t1, '<span class="pillG">EN LÍNEA = HABILITADO ✓</span>', 'left:0;top:515px;width:1080px;text-align:center', { ain: 'pop' });
-  ov(wt('L05', 'esto') - 0.15, sc.t1, `<div style="display:flex;align-items:center;gap:18px">${window.ICO.guardar}<span class="pillY" style="font-size:44px;font-weight:800">ESTO, GUÁRDALO</span></div>`, 'left:250px;top:620px', { ain: 'pop' });
+  ov(wt('L05', 'misma'), wt('L05', 'esto') - 0.15, '<span class="pillG">EN LÍNEA = HABILITADO ✓</span>', 'left:0;top:515px;width:1080px;text-align:center', { ain: 'pop', dout: 0.15 });
+  ov(wt('L05', 'esto') - 0.15, sc.t1, `<div style="display:flex;align-items:center;gap:18px">${window.ICO.guardar}<span class="pillY" style="font-size:44px;font-weight:800">ESTO, GUÁRDALO</span></div>`, 'left:250px;top:505px', { ain: 'pop' });
   fx(wt('L05', 'esto') - 0.1, 'pop');
 }
 ov(Ee.t0, Ee.t1, card(3, 'CABEZA, CUERPO Y PIES'), 'left:0;top:236px;width:1080px', { ain: 'pop' });
