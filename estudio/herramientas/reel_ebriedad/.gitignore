@@ -1,0 +1,12 @@
+# Salidas del motor: se regeneran con assets_ebriedad.py, ../voz.py y build.py (el video publicado está en estudio/reels/2026-12-29_ebriedad/)
+frames/
+prev/
+img/
+voz/
+*.wav
+*.log
+*.mp4
+reel.html
+portada.html
+portada.jpg
+tiempos.json
