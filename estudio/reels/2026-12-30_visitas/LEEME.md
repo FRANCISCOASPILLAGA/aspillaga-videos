@@ -1,0 +1,1 @@
+Reel 2 del 30-dic-2026 (familia, diálogo partido). Motor: estudio/herramientas/reel_visitas/ (assets_visitas.py, construir_visitas.py + splice.py → build.py; voz con reel_drama/voz_drama.py, Andrés con em_santa).
