@@ -86,3 +86,12 @@
 - Reel: el tribunal marcó DOS veces los subtítulos de menos de 2 s (29-dic en el drama, 30-dic en el reel 1): desde hoy, subtítulos en frases enteras de 2 s o más (salvo cortes de puntuación), las frases de más de 44 caracteres a 46 px y nunca en 3 renglones. Proponerlo a Francisco como regla escrita de la skill del Estudio.
 - Reel: las escenas de diagrama deben arrancar con sus huecos numerados desde el primer cuadro (si no, queda un «flash» vacío de 0,2–0,3 s en cada corte).
 - Tiempos: con el motor ya hecho, imagen + reel con tribunal completo tomaron de 07:46 a 08:44 (la historieta se publicó a las 08:09).
+
+## Lecciones de proceso del 30-dic, corrida de las 12:43 (imagen 2 penal y reel 2 familia)
+- Imagen «diferencias» con historia: el objeto del tema (el celular) debe verse grande y entero en las dos escenas; si una columna muestra la pena agravada, la otra también (penas comparables, con la pena sin agravantes debajo); poner el nombre de cada personaje junto a él; la versión TikTok va a 900 px de ancho centrada en x ≈ 470 (zonas de la interfaz).
+- Jurídico (hurto/robo): el umbral de la falta del art. 444 es el 10 % de la UIT (Ley 31787), no la RMV; el robo de celular es agravado (art. 189, inc. 9, D. Leg. 1578: 12 a 20 años); decir «en la comisaría o ante la Fiscalía».
+- Reel «diálogo partido» (nuevo motor reel_visitas): media pantalla arriba y abajo con penumbra en quien no habla; dos voces (em_alex y em_santa) pasan la dicción. El tribunal pidió movimiento desde el primer segundo (aviso del chat y «!»), un personaje pequeño reaccionando en las infografías y que ninguna tarjeta gris espere más de 1 s sola: se llena con un sello o una tarjeta central que diga lo que dice la voz (lo marcó también el 29 y el 30-dic por la mañana).
+- Subtítulos: cuando el ajuste automático no encuentra la pausa (±0,6 s), fijar el corte a mano en FIJO midiendo las pausas del WAV (hoy L03, L09 y L16).
+- Voz: «este Año Nuevo a Andrés» fundió la «a»; se reformuló («Andrés pasa este Año Nuevo con sus hijos»).
+- Jurídico (familia): el art. 88 del CNA se presenta como requisito que el juez evalúa según el interés superior del niño (no absoluto: Cas. 3841-2009 Lima); la variación de tenencia del art. 91 va en un nuevo proceso; la Cas. 2154-2018-Arequipa (no vinculante) dice que las visitas no se condicionan al pago.
+- Tiempos: imagen 2 (con 2 vueltas de tribunal) de 12:46 a 13:13; reel 2 con motor nuevo y 2 vueltas, de 13:14 a 13:48.
