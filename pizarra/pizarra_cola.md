@@ -25,6 +25,12 @@ Tipos (rotar; nunca el mismo dos veces seguidas; anotar el tema ANTES de produci
 
 | 07 | martes 29 de diciembre de 2026, 18:03 (corrida de las 5:47 p. m., shareNow) | imagen · a | Jugada 04: la presión tras pérdida en 3 pasos — pizarra 2D 1080×1350 (+ 3:4) | 6b343c24816c717eb75aab53 | pizarra/pz_presion.jpg · pizarra/pz_presion_tiktok.jpg |
 | 08 | martes 29 de diciembre de 2026, 18:22 (corrida de las 5:47 p. m., shareNow, 19 min después de la imagen) | video · serie Historia | La Historia del Fútbol, cap. 1: los orígenes (tsu chu, kemari, harpastum, prohibición de 1314, FA 1863, «soccer») — molde infografía 2D, 90 s, voz em_alex | 6b3440abee76f8b08e327687 | pizarra/historia01_origenes.mp4 |
+| 09 | martes 29 de diciembre de 2026, 20:01 (corrida de las 7:47 p. m.; shareNow, recuperación del horario de las 19:47) | imagen · a | Jugada 05: el desmarque de ruptura en 3 pasos — pizarra 2D 1080×1350 (+ 3:4) | 6b3457cc57756705bf85efb6 | pizarra/pz_ruptura.jpg · pizarra/pz_ruptura_tiktok.jpg |
+| 10 | martes 29 de diciembre de 2026, 20:16 (programado; recuperación del horario de las 19:47) | video · serie CocoGol | La Promesa de CocoGol, cap. 1 «La promesa» — ficción, molde 2D ilustrado, 90 s, voz em_alex | 6b3457d82a68e87cc69c8597 | pizarra/cocogol01_la_promesa.mp4 |
+| — | martes 29 de diciembre de 2026, 21:47 (programada por otra sesión) | imagen · homenaje | Claudio Pizarro, el Bombardero de los Andes | 6b34384f131484acae35830c | pizarra/pz_pizarro.jpg |
+| 11 | martes 29 de diciembre de 2026, 22:02 (programado; horario de las 21:47 + 15 min) | video · a | Jugada 03 en video: la pared (1-2) en 3 pasos + 2 errores + reto — pizarra 2D animada, 90 s | 6b34595d131484acae42d0b9 | pizarra/jugada03_la_pared.mp4 |
+| — | miércoles 30 de diciembre de 2026, 07:47 (programada por otra sesión) | imagen · c/b | Perú 1–0 Argentina (domingo 23-jun-1985), Reyna y Maradona | 6b34554bf825697b2284114e | — |
+
 ## Siguientes (último video: c «Cienciano 2003», 17:27; antes e/d «Los 5 Mundiales del Perú», 16:23; última imagen: a «La pared», 15:55 · próxima publicación no antes de las 18:27 · orden sugerido: b → a → d → e)
 - b) Actualidad del día: revisar Liga 1 2027 (fichajes confirmados por los clubes), Selección peruana, sorteos de Conmebol, Premier League de la semana. Solo hechos confirmados, con fecha completa y fuente.
 - c) HECHO (04): Cienciano 2003. Ideas: el gol de Maradona a Inglaterra (Mundial de México, domingo 22 de junio de 1986) en la pizarra; el gol de Cubillas a Escocia en Argentina 1978 (verificar fecha y jugada); Cienciano campeón de la Recopa Sudamericana 2004 ante Boca (verificar fecha y marcador).
@@ -44,7 +50,7 @@ Tipos (rotar; nunca el mismo dos veces seguidas; anotar el tema ANTES de produci
 ## Series diarias (estado al martes 29-dic-2026, 17:30)
 - Reglas (corrida de las 9:47 a. m.): «Las 17 Reglas del Fútbol, una por día» todavía no empieza. La siguiente es «REGLA 1 DE 17: El terreno de juego» (miércoles 30 de diciembre de 2026). La «Regla 01: el fuera de juego» de las 15:45 fue de la serie libre d), no de esta.
 - Historia del Fútbol (corrida de las 5:47 p. m.): serie en `pizarra/serie/historia_futbol.md`; cap. 1 publicado el martes 29-dic-2026; el siguiente es el cap. 2 (Escocia 0–0 Inglaterra, sábado 30-nov-1872).
-- Ficción «La Promesa de Tito» (corrida de las 7:47 p. m.): la biblia `/home/claude/sim3d/serie/biblia.md` no está en el contenedor de la nube ni en este repositorio. Quien la tenga debe subirla a `pizarra/serie/biblia.md` para que las corridas la encuentren.
+- Ficción «La Promesa de CocoGol» (corrida de las 5:47 p. m. → 7:47 p. m.): biblia rehecha en `pizarra/serie/biblia.md` el martes 29-dic-2026; cap. 1 publicado (programado 20:16); el siguiente es el cap. 2 «El último minuto». Motor: `pizarra/herramientas/pz12`.
 
 ## VARIEDAD OBLIGATORIA / Registro de variedad (regla del martes 29-dic-2026, 14:55)
 Nunca repetir el par de colores de las 3 últimas piezas; cambiar el tipo de gancho y la toma inicial respecto de la pieza anterior.
@@ -58,8 +64,11 @@ Nunca repetir el par de colores de las 3 últimas piezas; cambiar el tipo de gan
 | 17:27 | Video 04 «Cienciano 2003» | rojo (Cienciano) vs. blanco con banda roja (River); arqueros verde y amarillo; árbitro negro | 3D de noche, con franjas y torres de luz; toma de Arequipa con volcán y luna | paradoja/hazaña («le ganó la final… y terminó con nueve hombres») | detrás del balón del tiro libre, a media altura (≈ 6 m), acercándose a la barrera |
 | 18:03 | Imagen 07 «Presión tras pérdida» | fucsia vs. azul marino (arquero verde lima) | bajo la lluvia, con charcos | error que cuesta caro | cenital (pizarra) |
 | 18:22 | Video 08 «Historia del Fútbol, cap. 1» | verde jade vs. naranja; fondo pergamino con color por época (bermellón, rosa, morado, musgo, azul) | Roma dibujada y barro medieval con lluvia | pregunta («¿Dónde nació el fútbol?») | dron que baja sobre el arco de bambú |
+| 20:01 | Imagen 09 «Desmarque de ruptura» | amarillo limón vs. violeta (arquero gris claro) | de día, con sol, rayas claras | truco («el truco del 9…») | cenital (pizarra) |
+| 20:16 | Video 10 «CocoGol, cap. 1» | turquesa (Coco) vs. mostaza; papá marrón con gorra azul | canchita de tierra al atardecer, calaminas; noche con foco | adelanto narrativo / promesa | paneo lateral del barrio al atardecer |
+| 22:02 | Video 11 «La pared» | coral vs. gris grafito (arquero gris claro) | de día, pizarra cenital | beneficio («con 2 toques… ya lo pasaste») | cenital que se acerca (zoom in) siguiendo la jugada |
 Nota: el rojo y blanco son los colores reales de la gesta y coinciden en parte con la imagen de Paolo (15:47); el registro de variedad llegó a esta cola cuando el video 04 ya estaba en producción.
-Para la próxima pieza: no usar rojo/blanco, fucsia/azul marino ni jade/naranja; gancho distinto de «pregunta»; toma inicial distinta de «dron que baja». (Antes: gancho distinto de «paradoja/hazaña» y de «dato sorpresa» (p. ej., error que cuesta caro, reto, cuenta regresiva); toma inicial distinta de «detrás del balón a media altura» (a ras de césped, detrás del arco, tribuna o dron que baja).
+Para la próxima pieza (tras la corrida de las 7:47 p. m.): no usar limón/violeta, turquesa/mostaza ni coral/gris; gancho distinto de «beneficio»; toma inicial distinta de «cenital con zoom». (Anterior: no usar rojo/blanco, fucsia/azul marino ni jade/naranja; gancho distinto de «pregunta»; toma inicial distinta de «dron que baja». (Antes: gancho distinto de «paradoja/hazaña» y de «dato sorpresa» (p. ej., error que cuesta caro, reto, cuenta regresiva); toma inicial distinta de «detrás del balón a media altura» (a ras de césped, detrás del arco, tribuna o dron que baja).
 
 ## Notas de la corrida de las 3:47 p. m. (martes 29-dic-2026)
 - Molde rápido 2D listo en el repositorio: `pizarra/herramientas/pz2d/` (imagen de pizarra: `pz2d.py` + `img_pared.py`) y `pizarra/herramientas/pz10/` (video infografía: `prep.py` → `render.py parte 0 2` y `parte 1 2` en paralelo → `mezcla.py` → concat; 2700 cuadros en ≈ 45 s con 2 procesos). Voz con `voces.py pz10 0.97`; dicción con `auditar_diccion.py` (requiere el modelo Whisper de LEEME).
@@ -68,3 +77,9 @@ Para la próxima pieza: no usar rojo/blanco, fucsia/azul marino ni jade/naranja;
 ## Notas de la corrida de las 5:47 p. m. (martes 29-dic-2026)
 - Tribunal de la imagen: J5 y J9 pidieron corregir (flecha de vigilar, 9 fucsia lejos del balón, rótulos); corregido antes de publicar. Video: auditor y contraauditor web; se atribuyó a la FIFA el dato del harpastum y del tsu chu, «siglos después» para el kemari, «partido oficial» en el anuncio y Blackheath como fundador de la RFU (1871). Dicción: «Envíaselo» tras «?» se cortaba → «Ya, mándaselo»; −14,6 LUFS.
 - Motor del video: `pizarra/herramientas/pz11` (requiere `sys.path` con `/home/claude/sim3d/pz2d`).
+
+## Notas de la corrida de las 7:47 p. m. (martes 29-dic-2026)
+- El horario de las 19:47 no tenía nada: se recuperó con la imagen 09 (shareNow 20:01) y el cap. 1 de CocoGol (20:16). El horario de las 21:47 ya tenía la imagen de Pizarro; se programó el video 11 a las 22:02.
+- Motores nuevos: `pz12` (ficción ilustrada 2D: barrio, papá, camiseta, muro con grafiti, marcador de tiza) y `pz13` (pizarra 2D animada con cámara que hace zoom y sigue el balón; jugada `pared(u)` reutilizable). Con 4 procesos, 2700 cuadros en ≈ 2–3 min.
+- Lección: en PIL, `ImageDraw.Draw(im, 'RGBA')` sobre una imagen RGBA NO mezcla: escribe el color con su alfa y al pasar a RGB queda opaco (pantallas negras). Para velos y halos usar una capa aparte y `alpha_composite`.
+- Tribunal reducido (1, 5, 9, 10, 12) hecho por la misma corrida, sin agentes aparte (Francisco pidió trabajar más ligero): sin vetos; datos: solo el lugar real (José Leonardo Ortiz, Chiclayo) y la Regla 11 IFAB 2026/27 en la imagen. No se corrió Whisper (modelo no descargado).
