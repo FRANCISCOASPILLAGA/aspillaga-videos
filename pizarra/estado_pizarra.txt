@@ -22,4 +22,9 @@
 21:47  PIZARRA  imagen «Claudio Pizarro» (homenaje, otra sesión) — Buffer 6b34384f131484acae35830c — programada.
 22:02  PIZARRA  11 · video «Jugada 03: la pared» (a, pizarra 2D animada; 90 s) — Buffer 6b34595d131484acae42d0b9 — programado. Video: pizarra/jugada03_la_pared.mp4
 == miércoles 30 de diciembre de 2026 ==
-07:47  PIZARRA  imagen «Perú 1–0 Argentina 1985» (otra sesión) — Buffer 6b34554bf825697b2284114e — programada. Falta su video de las 08:02 (corrida de las 5:47 a. m.).
+07:47  PIZARRA  imagen «Orejas» Flores (otra sesión) — Buffer 6b3455c3929979eff7872749 — programada. (La de Perú 1–0 Argentina 1985 quedó a las 11:47.)
+08:02  PIZARRA  12 · video «Los 8 peruanos en las copas 2027» (b, actualidad; infografía 2D, 90 s, voz em_alex) — Buffer 6b34eb3798eccc947caad936 — programado (customScheduled, reel) a las 06:29.
+       Video: https://raw.githubusercontent.com/FRANCISCOASPILLAGA/aspillaga-videos/ee66839364033b2ac9c156b85ebb7a3fe6a12990/pizarra/copas2027_peruanos.mp4
+       Tribunal reducido + verificador + contraauditor: fechas corregidas a la programación oficial de la Conmebol antes de programar; −14,7 LUFS.
+11:47  PIZARRA  imagen «Perú 1–0 Argentina 1985» (otra sesión) — Buffer 6b34554bf825697b2284114e — programada. Falta su video de las 12:02 (corrida de las 9:47 a. m.).
+15:47  PIZARRA  imagen «El pase de Messi» (otra sesión) — Buffer 6b345a3a816c717eb7663d9b — programada. Falta su video de las 16:02 (corrida de la 1:47 p. m.).
