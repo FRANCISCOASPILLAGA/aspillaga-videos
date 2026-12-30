@@ -1,5 +1,16 @@
 # Lecciones del Estudio (se actualizan con números; nada de suposiciones)
 
+## Auditoría del miércoles 30 de diciembre de 2026, 07:50 de Lima
+- Sin lecturas nuevas: Windsor sigue con las lecturas pausadas y vidIQ está en 0 créditos hasta las 19:00 de Lima. Las decisiones de hoy se apoyan en las lecturas del 29-dic (FB 07:55; IG 19:05).
+- Dato nuevo del historial de Windsor: la rutina «Hoy en el Estudio» sí publicó el 29-dic (17:17–17:18, pensión de viudez: FB carrusel + reel, IG reel). En IG, a las 2 h, tenía 0 vistas (lectura 19:05): medirla de nuevo hoy.
+
+## Decisiones del 30-dic (apoyadas en los números del 29-dic)
+- **Duplicar** «error que cuesta caro» (mejor retención en IG: 9,9 s el brindis y 6,9 s el viaje de menores): REEL 1 de hoy en laboral («no te renovamos el 31 de diciembre» + 30 días hábiles), con otra apertura (no «le costó»: «ya no pudo reclamar»).
+- **Mantener** la historieta de 4 viñetas por la meta (imagen 1, civil: pirotecnia) y medirla frente a la del préstamo (29-dic).
+- **Frenado** el molde «pantallita y píldoras» en IG (2 de 2 bajo 3 s de retención): hoy no se usa.
+- **Pendiente de medir** (18:43, después de las 19:00): drama 2D «trato de 10 años» (29-dic) frente al brindis; si supera 6 s de retención media en IG, repetir el molde en el reel 3 de hoy.
+- Ningún horario cambia todavía (faltan lecturas de 3 días seguidos).
+
 ## Auditoría del martes 29 de diciembre de 2026, 07:55 de Lima (vidIQ: solo 5 créditos extra; se leyeron 25 publicaciones de Facebook)
 - Facebook, reels del lunes 28-dic (lectura a las 11–22 h de publicados): «departamento en planos» (molde pantallita y píldoras, 20:53) 24 vistas en ~11 h; «nunca firmes tu renuncia» (diálogo partido, 09:51) 15 vistas en ~22 h; «viaje de menores» (error que cuesta caro, 15:18) 14 vistas en ~16,5 h. El piloto de la pantallita es el que más rinde por hora (≈2,2 vistas/h frente a 0,7–0,8 de los otros).
 - Facebook, imágenes del 28-dic: historieta 1 vista y diferencias 3 vistas. Mediana de las 25 publicaciones leídas: 4 vistas.

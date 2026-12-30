@@ -1,0 +1,12 @@
+# Salidas del motor: se regeneran con assets_contrato.py, ../voz.py y build.py (el video publicado está en estudio/reels/2026-12-30_contrato/)
+frames/
+prev/
+img/
+voz/
+*.wav
+*.log
+*.mp4
+reel.html
+portada.html
+portada.jpg
+tiempos.json
