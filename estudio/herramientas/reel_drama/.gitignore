@@ -1,0 +1,17 @@
+# Salidas del motor: se regeneran con drama_svg.py, voz_drama.py y build.py (el video publicado está en estudio/reels/2026-12-29_promesa/)
+frames/
+prev/
+img/
+voz/
+*.wav
+*.log
+*.mp4
+reel.html
+portada.html
+portada.jpg
+portada_prev.jpg
+tiempos.json
+prev_*.jpg
+prev_ts.txt
+__pycache__/
+v3chk.jpg

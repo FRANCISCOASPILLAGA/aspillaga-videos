@@ -1,0 +1,122 @@
+[
+ {
+  "id": "L01",
+  "voz": "em_alex",
+  "tts": "Guarda este video: le hizo firmar un trato de diez años para que fuera su esposa… y una semana antes de la boda, la dejó."
+ },
+ {
+  "id": "L02",
+  "voz": "em_alex",
+  "tts": "Pero no imaginó que ese papel se volvería contra él."
+ },
+ {
+  "id": "L03",
+  "voz": "em_santa",
+  "quien": "rodrigo",
+  "tts": "Firma aquí, Lucía: son diez años de novios. Termino mi carrera, compro la casa… y nos casamos.",
+  "speed": 1.03
+ },
+ {
+  "id": "L04",
+  "voz": "ef_dora",
+  "quien": "lucia",
+  "tts": "¿Y si alguno de los dos se arrepiente?"
+ },
+ {
+  "id": "L05",
+  "voz": "em_santa",
+  "quien": "rodrigo",
+  "tts": "Paga veinte mil soles. Es un trato."
+ },
+ {
+  "id": "L06",
+  "voz": "ef_dora",
+  "quien": "lucia",
+  "tts": "Local, banquete y vestido… ¡ya pagué dieciocho mil soles!"
+ },
+ {
+  "id": "L07",
+  "voz": "em_santa",
+  "quien": "rodrigo",
+  "tts": "Sí, sí… qué bien.",
+  "speed": 0.92
+ },
+ {
+  "id": "L08",
+  "voz": "em_santa",
+  "tts": "No me caso. No estoy listo.",
+  "speed": 0.95
+ },
+ {
+  "id": "L09",
+  "voz": "ef_dora",
+  "quien": "lucia",
+  "tts": "¿Y todo lo que pagué? ¿Y los veinte mil del trato?"
+ },
+ {
+  "id": "L10",
+  "voz": "em_alex",
+  "tts": "Esto dice la ley: la promesa de matrimonio no obliga a casarse, ni a pagar la multa pactada.",
+  "speed": 1.03
+ },
+ {
+  "id": "L11",
+  "voz": "em_alex",
+  "tts": "Pero si la promesa se formalizó sin lugar a dudas, por ejemplo con un papel firmado por los dos, y se rompe solo por culpa del otro,",
+  "speed": 1.06
+ },
+ {
+  "id": "L12",
+  "voz": "em_alex",
+  "tts": "este debe indemnizar los daños que se prueben: como los gastos de la boda, tuyos, o de tu familia.",
+  "speed": 1.04
+ },
+ {
+  "id": "L13",
+  "voz": "em_alex",
+  "tts": "Y puedes pedir que te devuelva los regalos que le hiciste por la boda.",
+  "speed": 1.03
+ },
+ {
+  "id": "L14",
+  "voz": "em_alex",
+  "tts": "Ojo: tienes un año desde la ruptura para demandar."
+ },
+ {
+  "id": "L15",
+  "voz": "em_alex",
+  "tts": "Con ayuda legal, Lucía juntó el trato, los recibos y el mensaje, y demandó a tiempo por los gastos de la boda. El juez decidirá.",
+  "speed": 1.05
+ },
+ {
+  "id": "L16",
+  "voz": "ef_dora",
+  "quien": "lucia",
+  "tts": "El papel con el que quiso atarme…",
+  "speed": 0.95
+ },
+ {
+  "id": "L16b",
+  "voz": "ef_dora",
+  "quien": "lucia",
+  "tts": "ahora es mi prueba.",
+  "speed": 0.95
+ },
+ {
+  "id": "L17",
+  "voz": "em_alex",
+  "tts": "En el Estudio Jurídico Aspíllaga y Asociados te ayudamos a reclamar lo que es justo.",
+  "speed": 1.03
+ },
+ {
+  "id": "L18",
+  "voz": "em_alex",
+  "tts": "Escríbenos por WhatsApp al nueve cuatro dos, cuatro tres siete, cuatro seis cuatro. Atendemos en todo el Perú."
+ },
+ {
+  "id": "L19",
+  "voz": "em_alex",
+  "tts": "Guárdalo por si lo necesitas, envíaselo a quien está por casarse y síguenos: quizá no te volvamos a aparecer.",
+  "speed": 1.08
+ }
+]

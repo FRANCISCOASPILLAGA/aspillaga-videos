@@ -1,0 +1,12 @@
+# Acta del tribunal de 12. Reel «Trato de 10 años» (promesa de matrimonio), martes 29-dic-2026
+- 1.ª vuelta (v1): todos votaron «corregir». Vetaron J6 y J12.
+- 2.ª vuelta (v2): 6 votaron «publicar» (J1 8, J2 9, J5 9, J7 9, J10 9, J12 9; J12 levantó su veto). Las auditorías A y B dieron 9.
+- 3.ª y 4.ª vuelta (v3/v4): J4 9,5, J6 9 (levantó su veto), J11 9, J9 8,5, J3 8 votaron «publicar». J8 votó «corregir» con 8.
+- Veredicto: 11 de 12 votaron «publicar», con un promedio de ≈8,7. SE PUBLICA.
+- Corregido en la v4: la tarjeta de los regalos se desbordaba (error nuevo de la v3) y la 4.ª casilla se veía poco.
+- Pendiente para el molde, sin bloquear:
+  - subtítulos de 4 palabras como máximo, a tamaño fijo (J8);
+  - subtítulos que no tapen las manos (J9);
+  - textos de 2 s como mínimo y letra del plazo de 40 px o más (J3);
+  - íconos planos en vez de emojis (J9);
+  - más insertos en el tramo de 51–59 s (J8).
