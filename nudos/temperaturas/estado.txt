@@ -1,0 +1,31 @@
+# ESTADO — Nudos de la Historia · mapa diario «Temperaturas en el Perú» (Instagram y TikTok) — hora de Lima
+# Copia viva en el repositorio: nudos/temperaturas/estado.txt. Cada corrida arranca en un contenedor nuevo:
+# leer esa copia al empezar y copiar las herramientas de nudos/temperaturas/herramientas/ a /home/claude/imagenes_dia/temp/.
+
+== miércoles 30 de diciembre de 2026 ==
+06:14  Corrida 6:13 (contenedor nuevo). No existían /home/claude/imagenes_dia/temp/ ni /home/claude/estudio/tiktok/:
+       se rehicieron ciudades.py y mapa_temp.py y quedaron en el repositorio (nudos/temperaturas/herramientas/).
+       DATOS: el observatorio de SENAMHI no se pudo abrir (no hay navegador de la nube; el lector web pide una aprobación
+       que nadie respondió; la red de la sesión bloquea senamhi.gob.pe y api.open-meteo.com). Se leyeron las páginas
+       «Pronóstico Detalle» de www.senamhi.gob.pe, ciudad por ciudad: 22 de 25 con el pronóstico del 30-dic (13 en vivo;
+       9 en copias del 29-dic por la tarde o del 30-dic de madrugada). Sin dato confiable: Ica, Iquitos y Tacna (solo copias
+       viejas): no se dibujaron; el pie de la imagen y la descripción lo dicen.
+       FUENTE: SENAMHI · Pronóstico meteorológico. Datos: nudos/temperaturas/datos/datos_20261230.json y fuentes_20261230.json.
+       Destacados: máxima más alta Chiclayo 34 °C; mínima más baja Cerro de Pasco 5 °C; Lima Oeste y Callao 26–31 °C, Lima Este 25–32 °C.
+       TRIBUNAL REDUCIDO (1, 5, 9, 12 + 6; el 10 no aplica a una imagen sin sonido):
+         1.ª votación: 1 (8, publicar), 5 (9, publicar), 6 (9, publicar), 9 (8, corregir), 12 (9, publicar).
+         Corregido: TikTok con la columna derecha hasta x ≤ 950 y el pie sobre y ≈ 1300; fichas en orden norte-sur;
+         leyenda sin el 33 repetido (<15, 15–19, 20–24, 25–29, 30–32, 33+); ícono separado de «Lima Oeste y Callao»;
+         línea de destacados bajo el título; pie con las ciudades sin dato; «Guarda este mapa» más grande.
+         Jurado 9, 2.ª y 3.ª: corregir (pie de TikTok bajo el texto de la app, cruce Ayacucho/Puno, línea de Tumbes oculta bajo
+         la ficha de Cajamarca): corregido; verificación final: 9, publicar.
+         Resultado: 5 de 5 «publicar», promedio 8,8, sin vetos.
+07:03  GitHub: commit 3679775 → nudos/temperaturas/temp_20261230.jpg y temp_20261230_tiktok.jpg (URL raw: 200).
+07:05  INSTAGRAM Nudos (17841454382790791): Historia 18051974546837454 (4:5).
+07:06  INSTAGRAM Nudos: feed 18004941678101069 (4:5, con texto alternativo). Feed de hoy: 2 de 3 (reel de las 00:12
+       «lo que va a llover en el Perú…» + este mapa). Queda 1 cupo en el feed para hoy.
+07:06  TIKTOK Nudos vía Buffer (org 6b14c020ce16925a7721ce98, canal 6b31c946ff36e1dda2088c4c): post 6b34f394897ea290667974b6,
+       foto 3:4, programado a las 07:20 (a las 07:30 ya estaba «Lima en el mapa»). Cola de Buffer: 7 programadas (< 10);
+       hoy 7 en TikTok (≤ 15).
+PARA MAÑANA: copiar las herramientas del repositorio; si el observatorio no abre, usar las páginas de detalle de
+       ciudades.py (PAGINAS_SENAMHI) y buscar las de Ica, Iquitos y Tacna; Open-Meteo solo si la red lo permite.
