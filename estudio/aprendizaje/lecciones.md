@@ -78,3 +78,11 @@
 - El tribunal de 12 tomó 4 vueltas. Errores encontrados: la boca y el parpadeo (CSS), plano legal de 24 s, el plazo vago («Poco después»), la tarjeta que se desborda al estrecharla y el botón tapado por los subtítulos.
 - Regla del molde: después de cambiar el ancho de una tarjeta, revisar a tamaño real cada tarjeta, no solo la que se tocó.
 - Pendiente para la próxima pieza del molde: subtítulos de 4 palabras como máximo, a tamaño fijo; subtítulos por debajo de las manos (y ≈ 1440); textos de 2 s como mínimo; íconos planos en vez de emojis; insertos cada 2–3 s también en la parte de Francisco.
+
+## Lecciones de proceso del 30-dic (historieta de la pirotecnia y reel 1 laboral)
+- Historieta: el motor nuevo de comic.py se reusa importándolo (comic_pirotecnia.py + assets_pirotecnia.py). Ajustes que pidió el tribunal: citas legales a ≥ 17 px; «Historia ilustrativa» a 21 px; el título con margen para la cuadrícula 3:4 de Instagram (ancho ≤ 996 px); la cola del globo no entra al cabello; nada cortado en el borde de la viñeta (planta, sol); objetos «colgando» (tendedero) siempre anclados.
+- Jurídico (pirotecnia): decir «la pirotecnia puede ser» actividad riesgosa (no hay casación que lo diga), el art. 1972 exige «hecho determinante» de tercero y la conciliación es obligatoria solo donde rige (Lima y Callao, por ejemplo), salvo excepciones.
+- Jurídico (despido): el art. 36 del TUO dice «30 días naturales»; los días hábiles salen del art. 58 del D. S. 001-96-TR y del criterio de la Corte Suprema; decir siempre «desde el día siguiente al despido»; la indemnización del art. 38 es del régimen general (en mypes es menor: art. 56 del D. S. 013-2013-PRODUCE); no presentar el monto como seguro («ya no pudo reclamar», no «perdió»).
+- Reel: el tribunal marcó DOS veces los subtítulos de menos de 2 s (29-dic en el drama, 30-dic en el reel 1): desde hoy, subtítulos en frases enteras de 2 s o más (salvo cortes de puntuación), las frases de más de 44 caracteres a 46 px y nunca en 3 renglones. Proponerlo a Francisco como regla escrita de la skill del Estudio.
+- Reel: las escenas de diagrama deben arrancar con sus huecos numerados desde el primer cuadro (si no, queda un «flash» vacío de 0,2–0,3 s en cada corte).
+- Tiempos: con el motor ya hecho, imagen + reel con tribunal completo tomaron de 07:46 a 08:44 (la historieta se publicó a las 08:09).
