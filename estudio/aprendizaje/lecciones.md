@@ -56,3 +56,14 @@
 - Voz: «aún aparecía» se funde («a una parecía»), «avisa a» y «ese avisara» también: reformular antes de grabar. Whisper por trozos de 25 s inventa errores en los cortes: auditar el MP4 línea por línea.
 - Historietas: el motor nuevo en HTML (estudio/herramientas/historieta/) da mejor acabado que el de PIL; el chat de la viñeta 2 debe mostrar la prueba (la promesa de pago) si luego se dice que el chat sirve como prueba.
 - Reel «error que cuesta caro» (penal, 29-dic): el tribunal marcó dos veces el medio panel vacío; la solución que aprobó es mostrar lo que viene como huecos grises numerados que se llenan al decirlo. Los subtítulos se ajustan solos a la pausa más cercana (±0,6 s) para entrar con la voz; con cifras dichas dígito por dígito se fija a mano el corte siguiente. Las pausas añadidas van entre palabras, nunca dentro de una cifra («Dosaje | cero coma ocho»): así Whisper deja de oír «Dos ajes». Con zoom de cámara, medir el aire al final del acercamiento.
+
+## Métricas de IG leídas el 29-dic (vidIQ) y decisiones
+- Retención en IG (tiempo medio de visualización): «error que cuesta caro» (brindis) 9,9 s; diálogo partido (renuncia) 7,5 s; viaje de menores 6,9 s; pantallita (central de riesgo) 2,75 s; pantallita (departamento en planos) 1,7 s. El máximo sigue siendo «3 pisos» (119 vistas).
+- Decisión: SE FRENA el molde «pantallita y píldoras» en IG (2 de 2 por debajo de 3 s). SE DUPLICA «error que cuesta caro» (con gancho negativo y cifra en soles) y se mantiene «diálogo partido».
+- Las cifras son muy bajas (de 2 a 23 vistas): son tendencias, no leyes. Volver a medirlas el 30-dic.
+- El drama animado 2D (promesa de matrimonio, 29-dic) se mide el 30-dic y el 31-dic frente al brindis.
+
+## Lecciones del piloto «drama animado 2D» (29-dic)
+- El tribunal de 12 tomó 4 vueltas. Errores encontrados: la boca y el parpadeo (CSS), plano legal de 24 s, el plazo vago («Poco después»), la tarjeta que se desborda al estrecharla y el botón tapado por los subtítulos.
+- Regla del molde: después de cambiar el ancho de una tarjeta, revisar a tamaño real cada tarjeta, no solo la que se tocó.
+- Pendiente para la próxima pieza del molde: subtítulos de 4 palabras como máximo, a tamaño fijo; subtítulos por debajo de las manos (y ≈ 1440); textos de 2 s como mínimo; íconos planos en vez de emojis; insertos cada 2–3 s también en la parte de Francisco.
