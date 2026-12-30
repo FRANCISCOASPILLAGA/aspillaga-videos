@@ -1,0 +1,10 @@
+# artefactos de render (se regeneran con assets_visitas.py, voz_drama.py y build.py)
+frames/
+prev/
+img/
+voz/*.wav
+*.wav
+*.log
+*.html
+*.mp4
+portada.jpg
