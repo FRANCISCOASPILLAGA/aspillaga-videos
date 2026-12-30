@@ -1,0 +1,86 @@
+[
+ {
+  "id": "L01",
+  "txt": "Guarda este video: tu cancha puede medir 90 metros o 120… y las dos valen.",
+  "tts": "Guarda este video: tu cancha puede medir noventa metros, o ciento veinte. Y las dos valen."
+ },
+ {
+  "id": "L02",
+  "txt": "Regla 1 de 17: el terreno de juego.",
+  "tts": "Regla uno de diecisiete: el terreno de juego.",
+  "ph": "rrˈeɣla ˈuno ðe ðjˌesisjˈete: el terˈeno ðe xwˈeɣo."
+ },
+ {
+  "id": "L02B",
+  "txt": "Son reglas de la IFAB, vigentes desde el miércoles 1 de julio de 2026.",
+  "tts": "Son reglas de la Ífab, vigentes desde el miércoles primero de julio de dos mil veintiséis."
+ },
+ {
+  "id": "L03",
+  "txt": "El piso: natural, artificial o híbrido, si la competición lo permite. Y el artificial, siempre verde.",
+  "tts": "El piso: natural, artificial o híbrido, si la competición lo permite. Y el artificial, siempre verde."
+ },
+ {
+  "id": "L04",
+  "txt": "Largo: de 90 a 120 metros. Ancho: de 45 a 90. Y la banda, siempre más larga.",
+  "tts": "Largo: de noventa a ciento veinte metros. Ancho: de cuarenta y cinco a noventa. Y la banda, siempre más larga."
+ },
+ {
+  "id": "L05",
+  "txt": "Y en partidos internacionales: de 100 a 110, por 64 a 75.",
+  "tts": "Y en partidos internacionales: de cien a ciento diez, por sesenta y cuatro a setenta y cinco."
+ },
+ {
+  "id": "L06",
+  "txt": "Las líneas: máximo 12 centímetros, y son parte del área. Una falta sobre la línea del área: penal.",
+  "tts": "Las líneas: máximo doce centímetros, y son parte del área. Una falta sobre la línea del área: penal."
+ },
+ {
+  "id": "L07",
+  "txt": "Círculo central: 9,15 de radio. Son 10 yardas: las reglas nacieron en Inglaterra.",
+  "tts": "Círculo central: nueve quince de radio. Son diez yardas: las reglas nacieron en Inglaterra."
+ },
+ {
+  "id": "L08",
+  "txt": "El área grande: 16,5 desde cada palo. El área chica: 5,5. Penal: a 11 metros.",
+  "tts": "El área grande: dieciséis y medio desde cada palo. El área chica: cinco y medio. Penal: a once metros."
+ },
+ {
+  "id": "L09",
+  "txt": "¿Y la medialuna? 9,15 desde el punto penal. Para qué sirve, lo verás en la Regla 14.",
+  "tts": "¿Y la medialuna? Nueve quince desde el punto penal. Para qué sirve, lo verás en la Regla catorce."
+ },
+ {
+  "id": "L10",
+  "txt": "Y el arco: 7,32 por 2,44. O sea, 8 yardas por 8 pies. Guárdalo.",
+  "tts": "Y el arco: siete treinta y dos, por dos cuarenta y cuatro. O sea, ocho yardas por ocho pies. Guárdalo."
+ },
+ {
+  "id": "L11",
+  "txt": "Y lo prometido: si un jugador hace marcas en la cancha, por ejemplo con el botín: amarilla.",
+  "tts": "Y lo prometido: si un jugador hace marcas en la cancha, por ejemplo con el botín: amarilla."
+ },
+ {
+  "id": "L12",
+  "txt": "Y si entra a la zona del monitor del VAR: amarilla. Si entra a la sala del VAR: roja.",
+  "tts": "Y si entra a la zona del monitor del VAR: amarilla. Si entra a la sala del VAR: roja."
+ },
+ {
+  "id": "L13",
+  "txt": "¿Tu cancha del barrio pasaría la Regla 1? Mándaselo al pata que dice que la cancha es chica.",
+  "tts": "¿Tu cancha del barrio pasaría la Regla uno? Mándaselo al pata que dice que la cancha es chica."
+ },
+ {
+  "id": "L14",
+  "txt": "Y síguenos: el jueves 31 de diciembre de 2026, la Regla 2: el balón. Quizá no te volvamos a aparecer.",
+  "tts": "Y síguenos: el jueves treinta y uno de diciembre de dos mil veintiséis, la Regla dos: el balón. Quizá no te volvamos a aparecer.",
+  "speed": 1.1
+ },
+ {
+  "id": "L15",
+  "txt": "Esto fue La Pizarra del Hincha.",
+  "tts": "Esto fue La Pizarra del Hincha.",
+  "ph": "ˈesto fwˈe la pisˈara ðˈel ˈintʃa.",
+  "speed": 0.97
+ }
+]
