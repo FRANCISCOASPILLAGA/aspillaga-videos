@@ -42,9 +42,9 @@ for lid, dt in [('L02', -0.15), ('L03', -0.3), ('L04', -0.25), ('L05', -0.3), ('
     ev.append(('whoosh', S[lid] + dt, 1.0))
 for lid, p, dt in [('L01', 'ocho', -0.1), ('L01', 'cuatro', -0.05), ('L02', 'fechas', -0.1), ('L03', 'cienciano', -0.15),
                    ('L03', 'ida', -0.1), ('L03', 'vuelta', -0.1), ('L04', 'duelo', -0.1), ('L04', 'cusco', -0.15),
-                   ('L05', 'martes', -0.05), ('L05', 'jueves', -0.05), ('L06', 'melgar', -0.15), ('L06', 'real', -0.15),
-                   ('L06', 'semanas', -0.15), ('L07', 'pasa', -0.1), ('L07', 'espera', -0.1), ('L08', 'huancayo', -0.2),
-                   ('L08', 'ida', -0.1), ('L08', 'vuelta', -0.1), ('L08', 'semanas', -0.15), ('L09', 'melgar', -0.15),
+                   ('L04', 'jueves', -0.1), ('L06', 'melgar', -0.15), ('L06', 'real', -0.15),
+                   ('L06', 'martes', -0.15), ('L06', 'bolivia', -0.1), ('L06', 'arequipa', -0.1), ('L07', 'pasa', -0.1),
+                   ('L07', 'espera', -0.1), ('L08', 'huancayo', -0.2), ('L08', 'jueves', -0.15), ('L08', 'medellín', -0.1), ('L09', 'melgar', -0.15),
                    ('L09', 'huancayo', -0.15), ('L10', 'universitario', -0.15), ('L10', 'alianza', -0.15), ('L10', 'directo', -0.1),
                    ('L11', 'miércoles', -0.15), ('L11', 'luque', -0.15), ('L14', 'mándaselo', -0.12), ('L15', 'síguenos', -0.1)]:
     ev.append(('pop', wt(lid, p) + dt, 1.0))

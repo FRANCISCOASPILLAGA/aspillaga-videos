@@ -137,7 +137,7 @@ def sello(txt, col, size=64, rot=-7):
     return im.rotate(rot, expand=True, resample=Image.BICUBIC)
 
 
-def trofeo(titulo, fecha, col, w=470, h=470):
+def trofeo(titulo, fecha, sede, col, w=470, h=540):
     im = Image.new('RGBA', (w + 14, h + 14), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     d.rounded_rectangle([10, 12, w + 10, h + 10], radius=30, fill=(0, 0, 0, 130))
@@ -147,6 +147,8 @@ def trofeo(titulo, fecha, col, w=470, h=470):
     d.text((w / 2, 304), titulo, font=F(ANTON, ajusta(d, titulo, ANTON, 52, w - 40)), fill=hexc(col), anchor='mm')
     for k, l in enumerate(fecha.split('\n')):
         d.text((w / 2, 372 + k * 44), l, font=F(POP_B, 34), fill=BLANCO, anchor='mm')
+    d.rounded_rectangle([30, 450, w - 30, 510], radius=30, fill=hexc(col, 60))
+    d.text((w / 2, 480), sede, font=F(POP_B, ajusta(d, sede, POP_B, 30, w - 80)), fill=hexc(col), anchor='mm')
     return im
 
 
@@ -331,8 +333,7 @@ def escena_promesa(im, t):
     pop(im, cached('pr2', lambda: texto_img('DE CADA UNO', F(ANTON, 150), hexc(ORO), stroke=7)), W / 2, 720, t, t0 + 0.25)
     tf = wt('L02', 'fechas') - 0.1
     if t >= tf:
-        pop(im, cached('pr3', lambda: chip('con las fechas base de la Conmebol', ESM, 38)), W / 2, 880, t, tf)
-        pop(im, cached('pr4', lambda: chip('día y hora: por confirmar', ORO, 32)), W / 2, 985, t, tf + 0.3)
+        pop(im, cached('pr3', lambda: chip('fechas oficiales de la Conmebol', ESM, 40)), W / 2, 890, t, tf)
     pie_fuente(im, t, t0, 'Fuente: sorteos de la Conmebol del jueves 17 de diciembre de 2026')
 
 
@@ -342,14 +343,16 @@ def escena_suda1(im, t):
     tc = wt('L03', 'cienciano') - 0.15
     if t >= tc:
         el = cached('vs1', lambda: vs_card('CIENCIANO', 'Cusco', 'SPORTING\nCRISTAL', 'Lima', ESM))
-        pop(im, el, W / 2, 560, t, tc)
+        pop(im, el, W / 2, 545, t, tc)
     ti = wt('L03', 'ida') - 0.1
     if t >= ti:
-        pop(im, cached('ida1', lambda: chip('IDA: CUSCO', ESM, 40)), 300, 790, t, ti)
+        el = cached('c_ida1', lambda: calend('IDA · CUSCO', '24 FEB', 'miércoles 24 de febrero de 2027', ESM, w=450))
+        pop_resp(im, el, 290, 960, t, ti)
     tv = wt('L03', 'vuelta') - 0.1
     if t >= tv:
-        pop(im, cached('vta1', lambda: chip('VUELTA: LIMA', ESM, 40)), 780, 790, t, tv)
-    pie_fuente(im, t, t0, 'Fuentes: TUDN y Caretas (jueves 17 de diciembre de 2026), Winsports')
+        el = cached('c_vta1', lambda: calend('VUELTA · LIMA', '3 MAR', 'miércoles 3 de marzo de 2027', ESM, w=450))
+        pop_resp(im, el, 790, 960, t, tv)
+    pie_fuente(im, t, t0, 'Fuentes: Conmebol (programación oficial), RPP y Líbero (diciembre de 2026)')
 
 
 def escena_suda2(im, t):
@@ -357,41 +360,30 @@ def escena_suda2(im, t):
     pegar(im, cached('tg_s', lambda: tag('COPA SUDAMERICANA · 1.ª FASE', ESM)), W / 2, 285)
     u = eo((t - t0) / 0.5)
     el = cached('vs1', lambda: vs_card('CIENCIANO', 'Cusco', 'SPORTING\nCRISTAL', 'Lima', ESM))
-    pegar(im, el, W / 2, 560 - 80 * u, k=1 - 0.18 * u, alpha=1 - 0.45 * u)
+    pegar(im, el, W / 2, 545 - 60 * u, k=1 - 0.2 * u, alpha=1 - 0.45 * u)
+    td = wt('L04', 'duelo') - 0.1
+    if t >= td:
+        pop(im, cached('dcus', lambda: sello('DUELO CUSQUEÑO', ORO, size=58, rot=-5)), W / 2, 690, t, td)
     tc = wt('L04', 'cusco') - 0.15
     if t >= tc:
         el2 = cached('vs2', lambda: vs_card('CUSCO FC', 'Cusco', 'DEPORTIVO\nGARCILASO', 'Cusco', ESM))
-        pop(im, el2, W / 2, 830, t, tc)
-    td = wt('L04', 'duelo') - 0.1
-    if t >= td:
-        pop(im, cached('dcus', lambda: sello('DUELO CUSQUEÑO', ORO, size=58, rot=-5)), W / 2, 1060, t, td)
-    pie_fuente(im, t, t0, 'Fuentes: TUDN y Caretas (jueves 17 de diciembre de 2026)')
+        pop(im, el2, W / 2, 900, t, tc)
+    tj = wt('L04', 'jueves') - 0.1
+    if t >= tj:
+        pop(im, cached('fch2', lambda: chip('jueves 25 de febrero y jueves 4 de marzo de 2027', ESM, 32)), W / 2, 1140, t, tj)
+    pie_fuente(im, t, t0, 'Fuentes: Conmebol (programación oficial) y Líbero (diciembre de 2026)')
 
 
 def escena_suda3(im, t):
     t0 = S['L05'] - 0.3
     pegar(im, cached('tg_s', lambda: tag('COPA SUDAMERICANA · 1.ª FASE', ESM)), W / 2, 285)
-    el = cached('cal_m', lambda: calend('MARZO 2027', '2 AL 11', 'del martes 2 al jueves 11 de marzo de 2027 · ida y vuelta', ESM))
-    pop_resp(im, el, W / 2, 560, t, t0)
-    d = ImageDraw.Draw(im, 'RGBA')
-    fg = F(ANTON, 150)
-    tw = d.textlength('2 AL 11', font=fg)
-    x0 = W / 2 - tw / 2
-    pos = [('martes', x0 + d.textlength('2', font=fg) / 2, d.textlength('2', font=fg)),
-           ('jueves', x0 + d.textlength('2 AL ', font=fg) + d.textlength('11', font=fg) / 2, d.textlength('11', font=fg))]
-    for pal, cx, ancho in pos:
-        tq = wt('L05', pal) - 0.05
-        if t >= tq:
-            k = eo((t - tq) / 0.35)
-            cy, rx, ry = 503, ancho / 2 + 26, 80
-            d.arc([cx - rx, cy - ry, cx + rx, cy + ry], start=-100, end=-100 + 360 * k, fill=hexc(ROJO), width=8)
-    pop(im, cached('mini1', lambda: chip('Cienciano vs. Sporting Cristal', ESM, 34)), W / 2, 850, t, S['L05'] + 0.2)
-    pop(im, cached('mini2', lambda: chip('Cusco FC vs. Deportivo Garcilaso', ESM, 34)), W / 2, 945, t, S['L05'] + 0.5)
+    pop(im, cached('mini1', lambda: chip('Cienciano vs. Sporting Cristal', ESM, 38)), W / 2, 470, t, t0)
+    pop(im, cached('mini2', lambda: chip('Cusco FC vs. Deportivo Garcilaso', ESM, 38)), W / 2, 575, t, t0 + 0.15)
     tp = wt('L05', 'pierde') - 0.12
     if t >= tp:
-        pop(im, cached('fuera', lambda: sello('EL QUE PIERDE: FUERA', ROJO, size=60, rot=-4)), W / 2, 1075, t, tp)
-        pop(im, cached('gana', lambda: chip('El que gana: fase de grupos', ESM, 34)), W / 2, 1190, t, tp + 0.5)
-    pie_fuente(im, t, t0, 'Fuentes: calendario Conmebol 2027 (TUDN, Flashscore)')
+        pop(im, cached('fuera', lambda: sello('EL QUE PIERDE: FUERA', ROJO, size=76, rot=-4)), W / 2, 790, t, tp)
+        pop(im, cached('gana', lambda: chip('El que gana: fase de grupos', ESM, 38)), W / 2, 980, t, tp + 0.45)
+    pie_fuente(im, t, t0, 'Fuentes: Conmebol y Caretas (jueves 17 de diciembre de 2026)')
 
 
 def escena_melgar(im, t):
@@ -404,13 +396,17 @@ def escena_melgar(im, t):
     if t >= tr:
         el = cached('vs3', lambda: vs_card('REAL\nPOTOSÍ', 'Bolivia', 'MELGAR', 'Arequipa', ORO))
         pop(im, el, W / 2, 616, t, tr)
-        pop(im, cached('ida3', lambda: chip('IDA: BOLIVIA', ORO, 36)), 300, 800, t, tr + 0.6)
-        pop(im, cached('vta3', lambda: chip('VUELTA: AREQUIPA', ORO, 36)), 770, 800, t, tr + 1.0)
-    ts = wt('L06', 'semanas') - 0.15
+    ts = wt('L06', 'martes') - 0.15
     if t >= ts:
-        el = cached('cal_f1', lambda: calend('FEBRERO 2027', '3 Y 10', 'semanas del miércoles 3 y del miércoles 10 de febrero de 2027', ORO, w=760))
+        el = cached('cal_f1', lambda: calend('FEBRERO 2027', '2 Y 9', 'martes 2 y martes 9 de febrero de 2027', ORO, w=700))
         pop_resp(im, el, W / 2, 1066, t, ts)
-    pie_fuente(im, t, t0, 'Fuentes: Caretas y América TV (jueves 17 de diciembre de 2026), TUDN')
+    tb = wt('L06', 'bolivia') - 0.1
+    if t >= tb:
+        pop(im, cached('ida3', lambda: chip('IDA: POTOSÍ (BOLIVIA)', ORO, 34)), 300, 800, t, tb)
+    ta = wt('L06', 'arequipa') - 0.1
+    if t >= ta:
+        pop(im, cached('vta3', lambda: chip('VUELTA: AREQUIPA', ORO, 34)), 785, 800, t, ta)
+    pie_fuente(im, t, t0, 'Fuentes: Conmebol (programación de las Fases 1 y 2), Eju.tv y Caretas')
 
 
 def escena_paranaense(im, t):
@@ -443,17 +439,17 @@ def escena_huancayo(im, t):
     if t >= tr:
         el = cached('vs5', lambda: vs_card('SPORT\nHUANCAYO', 'Huancayo', 'ATLÉTICO\nNACIONAL', 'Colombia', ORO))
         pop(im, el, W / 2, 520, t, tr)
-    ti = wt('L08', 'ida') - 0.1
+    ts = wt('L08', 'jueves') - 0.15
+    if t >= ts:
+        el = cached('cal_f2', lambda: calend('FEBRERO 2027', '18 Y 25', 'jueves 18 y jueves 25 de febrero de 2027', ORO, w=700))
+        pop_resp(im, el, W / 2, 1010, t, ts)
+    ti = wt('L08', 'huancayo', 1) - 0.1
     if t >= ti:
         pop(im, cached('ida5', lambda: chip('IDA: HUANCAYO', ORO, 36)), 300, 750, t, ti)
-    tv = wt('L08', 'vuelta') - 0.1
+    tv = wt('L08', 'medellín') - 0.1
     if t >= tv:
         pop(im, cached('vta5', lambda: chip('VUELTA: MEDELLÍN', ORO, 36)), 770, 750, t, tv)
-    ts = wt('L08', 'semanas') - 0.15
-    if t >= ts:
-        el = cached('cal_f2', lambda: calend('FEBRERO 2027', '17 Y 24', 'semanas del miércoles 17 y del miércoles 24 de febrero de 2027', ORO, w=760))
-        pop_resp(im, el, W / 2, 1010, t, ts)
-    pie_fuente(im, t, t0, 'Fuentes: Caretas y TUDN (jueves 17 de diciembre de 2026)')
+    pie_fuente(im, t, t0, 'Fuentes: Conmebol (programación de las Fases 1 y 2) y El Tiempo')
 
 
 def escena_cruce(im, t):
@@ -542,14 +538,13 @@ def escena_finales(im, t):
     pop(im, cached('anota', lambda: texto_img('ANOTA LAS FINALES', F(ANTON, 104), hexc(ORO), stroke=6)), W / 2, 330, t, t0)
     ts = wt('L12', 'sudamericana') - 0.15
     if t >= ts:
-        el = cached('tro_s', lambda: trofeo('SUDAMERICANA', 'sábado 20 de\nnoviembre de 2027', ESM))
-        pop(im, el, 290, 720, t, ts)
+        el = cached('tro_s', lambda: trofeo('SUDAMERICANA', 'sábado 20 de\nnoviembre de 2027', 'Santa Cruz, Bolivia', ESM))
+        pop(im, el, 290, 760, t, ts)
     tl = wt('L12', 'libertadores') - 0.15
     if t >= tl:
-        el = cached('tro_l', lambda: trofeo('LIBERTADORES', 'sábado 27 de\nnoviembre de 2027', ORO))
-        pop(im, el, 790, 720, t, tl)
-        pop(im, cached('sedes', lambda: chip('sedes: por definir', BLANCO, 32)), W / 2, 1060, t, tl + 0.8)
-    pie_fuente(im, t, t0, 'Fuentes: calendario Conmebol 2027 (Flashscore, TUDN, La Nación)')
+        el = cached('tro_l', lambda: trofeo('LIBERTADORES', 'sábado 27 de\nnoviembre de 2027', 'sede por definir', ORO))
+        pop(im, el, 790, 760, t, tl)
+    pie_fuente(im, t, t0, 'Fuentes: calendario Conmebol 2027 (Flashscore), Soccerway e Indy')
 
 
 def escena_pregunta(im, t):
@@ -600,9 +595,9 @@ def escena_placa(im, t):
 ESC = [  # (inicio, función, mes activo, color del barrido)
     (0.0, escena_gancho, None, None),
     (S['L02'] - 0.2, escena_promesa, -1, ORO),
-    (S['L03'] - 0.3, escena_suda1, 1, ESM),
-    (S['L04'] - 0.3, escena_suda2, 1, None),
-    (S['L05'] - 0.3, escena_suda3, 1, ESM),
+    (S['L03'] - 0.3, escena_suda1, 0, ESM),
+    (S['L04'] - 0.3, escena_suda2, 0, None),
+    (S['L05'] - 0.3, escena_suda3, 1, ROJO),
     (S['L06'] - 0.3, escena_melgar, 0, ORO),
     (S['L07'] - 0.3, escena_paranaense, 0, None),
     (S['L08'] - 0.3, escena_huancayo, 0, ORO),

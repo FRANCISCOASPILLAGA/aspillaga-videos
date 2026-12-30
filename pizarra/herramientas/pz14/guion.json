@@ -6,28 +6,28 @@
  },
  {
   "id": "L02",
-  "txt": "Aquí está el camino de cada uno, con las fechas de la Conmebol.",
-  "tts": "Aquí está el camino de cada uno, con las fechas de la Conmebol."
+  "txt": "Este es el camino de cada uno, con fechas oficiales.",
+  "tts": "Este es el camino de cada uno, con fechas oficiales."
  },
  {
   "id": "L03",
-  "txt": "Copa Sudamericana: Cienciano contra Sporting Cristal, ida en el Cusco y vuelta en Lima.",
-  "tts": "Copa Sudamericana: Cienciano contra Espórting Cristal, ida en el Cusco y vuelta en Lima."
+  "txt": "Copa Sudamericana: Cienciano contra Sporting Cristal. Ida, el miércoles 24 de febrero de 2027 en el Cusco; vuelta, el miércoles 3 de marzo en Lima.",
+  "tts": "Copa Sudamericana: Cienciano contra Espórting Cristal. Ida, el miércoles veinticuatro de febrero de dos mil veintisiete en el Cusco; vuelta, el miércoles tres de marzo en Lima."
  },
  {
   "id": "L04",
-  "txt": "Y duelo cusqueño: Cusco FC contra Deportivo Garcilaso.",
-  "tts": "Y duelo cusqueño: Cusco efe ce contra Deportivo Garcilaso."
+  "txt": "Y duelo cusqueño: Cusco FC contra Deportivo Garcilaso, jueves 25 de febrero y jueves 4 de marzo.",
+  "tts": "Y duelo cusqueño: Cusco, efe ce, contra Deportivo Garcilaso, jueves veinticinco de febrero y jueves cuatro de marzo."
  },
  {
   "id": "L05",
-  "txt": "Se juegan entre el martes 2 y el jueves 11 de marzo de 2027. El que pierde, se queda fuera.",
-  "tts": "Se juegan entre el martes dos y el jueves once de marzo de dos mil veintisiete. El que pierde, se queda fuera."
+  "txt": "El que pierde, se queda fuera.",
+  "tts": "El que pierde, se queda fuera."
  },
  {
   "id": "L06",
-  "txt": "Pero el primero en salir es Melgar, en la Libertadores: contra Real Potosí, las semanas del miércoles 3 y del miércoles 10 de febrero de 2027.",
-  "tts": "Pero el primero en salir es Melgar, en la Libertadores: contra Real Potosí, las semanas del miércoles tres y del miércoles diez de febrero de dos mil veintisiete."
+  "txt": "Pero el primero en salir es Melgar, en la Libertadores: contra Real Potosí, el martes 2 de febrero de 2027 en Bolivia, y el martes 9 de febrero en Arequipa.",
+  "tts": "Pero el primero en salir es Melgar, en la Libertadores: contra Real Potosí, el martes dos de febrero de dos mil veintisiete en Bolivia, y el martes nueve de febrero en Arequipa."
  },
  {
   "id": "L07",
@@ -36,8 +36,8 @@
  },
  {
   "id": "L08",
-  "txt": "Después entra Sport Huancayo, contra Atlético Nacional de Colombia: ida en Huancayo y vuelta en Medellín, las semanas del miércoles 17 y del miércoles 24 de febrero.",
-  "tts": "Después entra Espor Huancayo, contra Atlético Nacional de Colombia: ida en Huancayo y vuelta en Medellín, las semanas del miércoles diecisiete y del miércoles veinticuatro de febrero."
+  "txt": "Luego, Sport Huancayo contra Atlético Nacional: jueves 18 de febrero en Huancayo y jueves 25 de febrero en Medellín.",
+  "tts": "Luego, Espórt Huancayo contra Atlético Nacional: jueves dieciocho de febrero en Huancayo y jueves veinticinco de febrero en Medellín."
  },
  {
   "id": "L09",
@@ -56,8 +56,8 @@
  },
  {
   "id": "L12",
-  "txt": "Y anota las finales: la Sudamericana, el sábado 20 de noviembre de 2027; y la Libertadores, el sábado 27 de noviembre.",
-  "tts": "Y anota las finales: la Sudamericana, el sábado veinte de noviembre de dos mil veintisiete; y la Libertadores, el sábado veintisiete de noviembre."
+  "txt": "Y anota las finales: la Sudamericana, el sábado 20 de noviembre de 2027 en Santa Cruz, Bolivia; la Libertadores, el sábado 27 de noviembre.",
+  "tts": "Y anota las finales: la Sudamericana, el sábado veinte de noviembre de dos mil veintisiete en Santa Cruz, Bolivia; la Libertadores, el sábado veintisiete de noviembre."
  },
  {
   "id": "L13",
