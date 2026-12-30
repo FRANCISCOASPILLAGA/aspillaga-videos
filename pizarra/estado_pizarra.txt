@@ -28,3 +28,7 @@
        Tribunal reducido + verificador + contraauditor: fechas corregidas a la programación oficial de la Conmebol antes de programar; −14,7 LUFS.
 11:47  PIZARRA  imagen «Perú 1–0 Argentina 1985» (otra sesión) — Buffer 6b34554bf825697b2284114e — programada. Falta su video de las 12:02 (corrida de las 9:47 a. m.).
 15:47  PIZARRA  imagen «El pase de Messi» (otra sesión) — Buffer 6b345a3a816c717eb7663d9b — programada. Falta su video de las 16:02 (corrida de la 1:47 p. m.).
+09:47  PIZARRA  13 · imagen «Jugada 06: el pase atrás (el pase de la muerte)» (a, pizarra de tiza con imanes; 1080×1350 + 3:4) — Buffer 6b35010d2d966fc1e39cc915 — programada (customScheduled, post). Archivo: pizarra/pz_pase_atras.jpg
+10:02  PIZARRA  14 · video «REGLA 1 DE 17: el terreno de juego» (serie «Las 17 Reglas»; Regla 1, Reglas de Juego IFAB 2026/27; infografía 2D, 90 s, voz em_alex, motor pz15) — Buffer 6b35070d897ea29066834f8d — programado (customScheduled, reel).
+       Video: https://raw.githubusercontent.com/FRANCISCOASPILLAGA/aspillaga-videos/ca06ffe0662d1563aa9d82d8dac8383756727b76/pizarra/regla_1de17_terreno_de_juego.mp4
+       Tribunal reducido + auditor y contraauditor (15/15 datos correctos contra theifab.com); dicción auditada con Whisper; −14,6 LUFS. Siguiente de la serie: REGLA 2 DE 17, el balón (jueves 31-dic-2026).
