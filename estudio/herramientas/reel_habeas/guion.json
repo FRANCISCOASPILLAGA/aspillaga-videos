@@ -1,0 +1,133 @@
+[
+ {
+  "id": "L01",
+  "voz": "em_alex",
+  "tts": "Guarda este video: en Año Nuevo se llevaron a su hijo a la comisaría… y nadie le decía dónde estaba."
+ },
+ {
+  "id": "L02",
+  "voz": "em_alex",
+  "tts": "Pero esa madrugada descubrió que la ley estaba de su lado."
+ },
+ {
+  "id": "L03",
+  "voz": "ef_dora",
+  "quien": "rosa",
+  "tts": "Mateo, corre por el hielo, que ya van a ser las doce."
+ },
+ {
+  "id": "L04",
+  "voz": "em_santa",
+  "quien": "mateo",
+  "tts": "Ya vuelvo, mamá. Son dos cuadras."
+ },
+ {
+  "id": "L05",
+  "voz": "em_alex",
+  "tts": "A dos cuadras, una patrulla le pidió su de ene i, y no lo llevaba.",
+  "speed": 1.0
+ },
+ {
+  "id": "L06",
+  "voz": "em_santa",
+  "quien": "mateo",
+  "tts": "Lo dejé en mi casa, jefe."
+ },
+ {
+  "id": "L07",
+  "voz": "em_santa",
+  "quien": "policia",
+  "grave": true,
+  "tts": "Súbete. Vamos a la comisaría a identificarte.",
+  "speed": 1.06
+ },
+ {
+  "id": "L08",
+  "voz": "ef_dora",
+  "quien": "rosa",
+  "tts": "Mateo… hijo, contesta.",
+  "speed": 0.92
+ },
+ {
+  "id": "L09",
+  "voz": "ef_dora",
+  "quien": "rosa",
+  "tts": "¡Es mi hijo! Solo salió a comprar hielo."
+ },
+ {
+  "id": "L10",
+  "voz": "em_santa",
+  "quien": "policia",
+  "grave": true,
+  "tts": "Espere afuera, señora. No hay información.",
+  "speed": 1.04
+ },
+ {
+  "id": "L11",
+  "voz": "em_alex",
+  "tts": "Esto dice la ley: si no puedes identificarte, la policía puede llevarte a la comisaría solo para identificarte.",
+  "speed": 1.06
+ },
+ {
+  "id": "L12",
+  "voz": "em_alex",
+  "tts": "Y si eres peruano, máximo cuatro horas desde que te intervino, sin celda, y con derecho a comunicarte con tu familia.",
+  "speed": 1.07
+ },
+ {
+  "id": "L13",
+  "voz": "em_alex",
+  "tts": "Y si alguien está detenido, la autoridad debe decir por escrito, y sin demora, dónde está.",
+  "speed": 1.04
+ },
+ {
+  "id": "L14",
+  "voz": "em_alex",
+  "tts": "Si no se cumple, cualquiera puede presentar un hábeas corpus a su favor: sin firma de abogado, incluso de forma verbal.",
+  "speed": 1.04
+ },
+ {
+  "id": "L15",
+  "voz": "em_alex",
+  "tts": "Y ante una detención arbitraria, el juez debe resolver de inmediato.",
+  "speed": 1.04
+ },
+ {
+  "id": "L16",
+  "voz": "em_alex",
+  "tts": "Como te prometí: esa misma madrugada, con ayuda legal, Rosa presentó un hábeas corpus. El juez decidirá.",
+  "speed": 1.07,
+  "hab": "ˈaβeˈas"
+ },
+ {
+  "id": "L17",
+  "voz": "ef_dora",
+  "quien": "rosa",
+  "tts": "No sabía dónde estaba mi hijo…",
+  "speed": 0.95
+ },
+ {
+  "id": "L17b",
+  "voz": "ef_dora",
+  "quien": "rosa",
+  "tts": "pero sí sabía cuáles eran sus derechos.",
+  "speed": 0.95
+ },
+ {
+  "id": "L18",
+  "voz": "em_alex",
+  "tts": "En el Estudio Jurídico Aspíllaga y Asociados defendemos los derechos de tu familia.",
+  "speed": 1.03
+ },
+ {
+  "id": "L19",
+  "voz": "em_alex",
+  "tts": "Escríbenos por WhatsApp al nueve cuatro dos, cuatro tres siete, cuatro seis cuatro. Atendemos en todo el Perú."
+ },
+ {
+  "id": "L20",
+  "voz": "em_alex",
+  "tts": "Guárdalo, envíaselo a quien sale en Año Nuevo y síguenos.",
+  "speed": 1.05
+ }
+]

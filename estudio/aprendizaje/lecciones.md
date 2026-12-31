@@ -1,5 +1,26 @@
 # Lecciones del Estudio (se actualizan con números; nada de suposiciones)
 
+## Auditoría del miércoles 30 de diciembre de 2026, 19:01 de Lima (vidIQ: 20 créditos; IG reels y TikTok; FB no disponible)
+- **Instagram — el drama animado 2D es, por lejos, lo mejor de la cuenta:** «Trato de 10 años» (29-dic, 21:31) lleva 122 vistas y **36,2 s de tiempo medio** (40 % del video; salto 52,8 %). El máximo anterior de retención era 11,2 s (el brindis). La mediana de los reels de la cuenta sigue en ~6–10 vistas.
+- IG, resto: brindis («error que cuesta caro», 29-dic) 21 vistas y 11,2 s; «¿Despido o renuncia?» (diferencias, 30-dic 12:37) 4 vistas y 9,9 s; desalojo notarial (otra rutina, 29-dic) 11 vistas y 5,8 s; visitas (diálogo partido, 30-dic 13:49) 2 vistas y 2,8 s a las 5 h; pantallita (central de riesgo) 6 vistas y 2,4 s.
+- **Anomalía IG:** el reel 1 de hoy (contrato, 08:45) y «Hoy en el Estudio» pensión de viudez (29-dic 17:18) tienen 0 vistas a las 10 y 26 horas. Instagram podría no estar distribuyéndolos: pedir a Francisco que los revise en la app (avisos o restricciones).
+- TikTok (rutina de TikTok): 30-dic 92–168 vistas (recientes); 29-dic 271–457; los máximos de la semana siguen siendo «Viviste años con tu pareja» (844, 25-dic 19:30) y «Te niegan un préstamo» (840, 23-dic 19:30). Las de las 19:30 siguen arriba.
+- Facebook: vidIQ respondió «temporalmente no disponible»; Windsor sigue con las lecturas pausadas. Sin dato nuevo de FB.
+
+## Decisiones del 30-dic, 18:43 (apoyadas en los números de arriba)
+- **DUPLICAR** el drama animado 2D: el reel 3 de hoy va en ese molde (constitucional: control de identidad y hábeas corpus en Año Nuevo).
+- **MANTENER** «error que cuesta caro» (11,2 s) y «diálogo partido» (medir mañana: hoy solo 5 h de vida).
+- **FRENADO** sigue la pantallita (2,4 s).
+- Mañana, jueves 31-dic: si el drama del hábeas corpus pasa de 20 s de tiempo medio en IG a las 24 h, 2 de los 3 reels diarios irán en drama 2D (materias distintas). Horarios: el drama del 29-dic salió a las 21:31; con 1 sola pieza no se mueve el horario (regla de 3 días).
+
+## Lecciones de proceso del 30-dic, corrida de las 18:43 (reel 3, drama 2D del hábeas corpus)
+- Motor nuevo: estudio/herramientas/reel_habeas/ (copia de reel_drama con personajes Rosa, Mateo y policía; fondos de sala de Año Nuevo, calle con bodega, comisaría por fuera y por dentro, juzgado de noche; fuegos artificiales y circulina animados).
+- Voz Kokoro: «hábeas» con los fonemas por defecto suena «ábias»: usar 'ˈaβeˌas' o 'ˈaβeˈas' (Whisper oye «aveas» = hábeas). «de ene i» al final de la frase se oye «DNA»: ponerlo en medio. «Si eres…» al inicio se funde («Tieres»): anteponer «Y». «Sube» → «Subed»: usar «Súbete». «ma» → «mas»: usar «mamá». El policía: em_santa bajado ~2 semitonos (asetrate 0,87) y 0,5 s de pausa con el personaje anterior.
+- Jurídico: el control de identidad NO es automático (art. 205.2: facilidades para mostrar el documento en el lugar; 205.4: según la gravedad del hecho o el ámbito de la operación; STC 01356-2024-PHC/TC, fundada); las 4 horas son para peruanos (12 para extranjeros) y se cuentan desde la intervención; ante una detención arbitraria, el juez resuelve de inmediato (art. 34, Ley 31307). Las horas de la historia deben verse en pantalla (la de la intervención incluida).
+- Diseño (tribunal): las etiquetas, cintas y chapas van debajo de los 230 px (desde hoy: etiqueta a y = 240, «Historia ilustrativa» a y = 352, chips y franjas a y ≥ 410, primeros planos 60 px más abajo); un letrero o un reloj del fondo no puede quedar tapado por una cabeza o un chip (subirlo o usar el fondo sin letrero en los primeros planos); nada de texto de utilería bajo los subtítulos (la etiqueta de la bolsa y el rótulo de la carpeta se suben o se quitan); el policía habla con boca seria (sin lengua), para que no parezca burla.
+- Retención (jurado 1): en la parte legal, alternar tarjeta e inserto de la historia cada 1,5–2,5 s, y empezar «Esto dice la ley» todavía dentro de la historia.
+- Privacidad: el complemento de privacidad bloquea los scripts que juntan el correo de la cuenta con nombres que parecen de clientes. En los reels ya no va el correo dentro del video (va en la portada y en la descripción) y los documentos de utilería no llevan nombres.
+
 ## Auditoría del miércoles 30 de diciembre de 2026, 07:50 de Lima
 - Sin lecturas nuevas: Windsor sigue con las lecturas pausadas y vidIQ está en 0 créditos hasta las 19:00 de Lima. Las decisiones de hoy se apoyan en las lecturas del 29-dic (FB 07:55; IG 19:05).
 - Dato nuevo del historial de Windsor: la rutina «Hoy en el Estudio» sí publicó el 29-dic (17:17–17:18, pensión de viudez: FB carrusel + reel, IG reel). En IG, a las 2 h, tenía 0 vistas (lectura 19:05): medirla de nuevo hoy.

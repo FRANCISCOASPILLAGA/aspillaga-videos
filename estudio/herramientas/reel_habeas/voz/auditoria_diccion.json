@@ -1,0 +1,138 @@
+[
+ {
+  "id": "L01",
+  "escrito": "Guarda este video: en Año Nuevo se llevaron a su hijo a la comisaría… y nadie le decía dónde estaba.",
+  "oido": "Guarda este video, en año nuevo se llevaron a su hijo a la comisaría y nadie le decía dónde estaba.",
+  "errores": []
+ },
+ {
+  "id": "L02",
+  "escrito": "Pero esa madrugada descubrió que la ley estaba de su lado.",
+  "oido": "Pero esa madrugada descubrió que la ley estaba de su lado.",
+  "errores": []
+ },
+ {
+  "id": "L03",
+  "escrito": "Mateo, corre por el hielo, que ya van a ser las doce.",
+  "oido": "Mateo corre por el hielo que ya van a ser las 12.",
+  "errores": []
+ },
+ {
+  "id": "L04",
+  "escrito": "Ya vuelvo, mamá. Son dos cuadras.",
+  "oido": "Ya vuelvo mamá, son dos cuadras.",
+  "errores": []
+ },
+ {
+  "id": "L05",
+  "escrito": "A dos cuadras, una patrulla le pidió su de ene i, y no lo llevaba.",
+  "oido": "A dos cuadras, una patrulla le pidió su DNI y no lo llevaba.",
+  "errores": [
+   "replace: escrito «de ene i» → oído «dni»"
+  ]
+ },
+ {
+  "id": "L06",
+  "escrito": "Lo dejé en mi casa, jefe.",
+  "oido": "Lo dejé en mi casa, jefe.",
+  "errores": []
+ },
+ {
+  "id": "L07",
+  "escrito": "Súbete. Vamos a la comisaría a identificarte.",
+  "oido": "Subete, vamos a la comisaría a identificarte.",
+  "errores": []
+ },
+ {
+  "id": "L08",
+  "escrito": "Mateo… hijo, contesta.",
+  "oido": "Mateo Hijo Contesta",
+  "errores": []
+ },
+ {
+  "id": "L09",
+  "escrito": "¡Es mi hijo! Solo salió a comprar hielo.",
+  "oido": "Es mi hijo, solo salió a comprar hielo.",
+  "errores": []
+ },
+ {
+  "id": "L10",
+  "escrito": "Espere afuera, señora. No hay información.",
+  "oido": "Espere afuera, señora. No hay información.",
+  "errores": []
+ },
+ {
+  "id": "L11",
+  "escrito": "Esto dice la ley: si no puedes identificarte, la policía puede llevarte a la comisaría solo para identificarte.",
+  "oido": "Esto dice la ley. Si no puedes identificarte, la policía puede llevarte a la comisaría solo para identificarte.",
+  "errores": []
+ },
+ {
+  "id": "L12",
+  "escrito": "Y si eres peruano, máximo cuatro horas desde que te intervino, sin celda, y con derecho a comunicarte con tu familia.",
+  "oido": "Y si eres peruano, máximo cuatro horas desde que te intervino, sin celda, y con derecho a comunicarte con tu familia.",
+  "errores": []
+ },
+ {
+  "id": "L13",
+  "escrito": "Y si alguien está detenido, la autoridad debe decir por escrito, y sin demora, dónde está.",
+  "oido": "Y si alguien está detenido, la autoridad debe decir por escrito y sin demora dónde está.",
+  "errores": []
+ },
+ {
+  "id": "L14",
+  "escrito": "Si no se cumple, cualquiera puede presentar un hábeas corpus a su favor: sin firma de abogado, incluso de forma verbal.",
+  "oido": "Si no se cumple, cualquiera puede presentar un aveas corpus a su favor, sin firma de abogado, incluso de forma verbal.",
+  "errores": [
+   "replace: escrito «habeas» → oído «aveas»"
+  ]
+ },
+ {
+  "id": "L15",
+  "escrito": "Y ante una detención arbitraria, el juez debe resolver de inmediato.",
+  "oido": "y ante una detención arbitraria, el juez debe resolver de inmediato.",
+  "errores": []
+ },
+ {
+  "id": "L16",
+  "escrito": "Como te prometí: esa misma madrugada, con ayuda legal, Rosa presentó un hábeas corpus. El juez decidirá.",
+  "oido": "Como te prometí, esa misma madrugada con ayuda legal, Rosa presentó un aveas corpus. El juez decidirá...",
+  "errores": [
+   "replace: escrito «habeas» → oído «aveas»"
+  ]
+ },
+ {
+  "id": "L17",
+  "escrito": "No sabía dónde estaba mi hijo…",
+  "oido": "No sabía dónde estaba mi hijo.",
+  "errores": []
+ },
+ {
+  "id": "L17b",
+  "escrito": "pero sí sabía cuáles eran sus derechos.",
+  "oido": "Pero sí sabía cuáles eran sus derechos.",
+  "errores": []
+ },
+ {
+  "id": "L18",
+  "escrito": "En el Estudio Jurídico Aspíllaga y Asociados defendemos los derechos de tu familia.",
+  "oido": "En el estudio jurídico, aspíyaga y asociados, defendemos los derechos de tu familia.",
+  "errores": []
+ },
+ {
+  "id": "L19",
+  "escrito": "Escríbenos por WhatsApp al nueve cuatro dos, cuatro tres siete, cuatro seis cuatro. Atendemos en todo el Perú.",
+  "oido": "Escríbenos por WhatsApp al 942-437-464. Atendemos en todo el Perú.",
+  "errores": [
+   "replace: escrito «nueve cuatro» → oído «novecientos cuarenta y»",
+   "replace: escrito «cuatro tres» → oído «cuatrocientos treinta y»",
+   "replace: escrito «cuatro seis» → oído «cuatrocientos sesenta y»"
+  ]
+ },
+ {
+  "id": "L20",
+  "escrito": "Guárdalo, envíaselo a quien sale en Año Nuevo y síguenos.",
+  "oido": "Guárdalo, envíaselo a quien sale en año nuevo y síguenos.",
+  "errores": []
+ }
+]
