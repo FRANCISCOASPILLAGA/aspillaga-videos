@@ -1,6 +1,7 @@
 # ESTADO DEL ESTUDIO (Facebook 1455014344364885 · Instagram 17841480408618674) — hora de Lima
 # Copia viva en el repositorio: estudio/estado/estado.txt (cada corrida arranca en un contenedor nuevo; leer la copia del repo al empezar)
 # Meta diaria (Francisco, 28-dic-2026): ≥ 3 reels y ≥ 2 imágenes en FB e IG.
+# Desde el 30-dic-2026 rige la regla de Francisco «90 % reels / 10 % imágenes» (skill reglas-maestras, sección 3; /preferences.md): en Facebook solo reels; imágenes solo como carruseles útiles en IG, como máximo el 10 %. Las imágenes diarias de esta tarea quedan sin efecto como rutina.
 
 == lunes 28 de diciembre de 2026 ==
 08:50  IMAGEN 1  historieta 4 viñetas «Ocupan mi casa… y no pagan nada» (civil, desalojo/ocupante precario). FB 1455014344364885_122120953845549986 · IG 18140589079663830. [rutina «Imagen diaria del Estudio», otra sesión]
@@ -128,3 +129,23 @@ PARA MAÑANA, jueves 31-dic (Año Nuevo):
   - Temas de Año Nuevo pendientes de verificar: papeletas y multas (TUO del RNT, días hábiles), ruido y pirotecnia (ordenanzas), feriado del 1 de enero (D. Leg. 713: triple), viajes.
   - Revisar con Francisco por qué el reel 1 de hoy y el de pensión de viudez tienen 0 vistas en IG.
 20:05  INFORME enviado a Francisco: los 3 reels del día (estado de WhatsApp), las 2 imágenes 3:4 con su descripción (TikTok; en la de hurto o robo, cambiar «mañana» por «esta noche» si se sube el 31), resumen de 5 líneas, alerta de 0 vistas en IG, aviso del correo fuera del video, aviso del esfuerzo y 3 reglas propuestas para la skill.
+
+== jueves 31 de diciembre de 2026 ==
+07:45  Corrida 7:43 de esta tarea (contenedor nuevo; estado leído del repositorio). Historial de Windsor: nada del Estudio publicado después de las 20:01 del 30-dic.
+       Choque resuelto: la tarea pide 2 imágenes al día, pero la regla de Francisco del 30-dic (90 % reels; en Facebook solo reels; «quedan sin efecto como rutina las imágenes diarias… y las historietas en imagen») es más reciente y está en reglas-maestras-francisco y en /preferences.md. Se aplica: hoy no hay imagen 1 ni imagen 2; los 3 reels siguen. Se le avisa a Francisco para que actualice el texto de la tarea si está de acuerdo.
+07:50  Métricas con vidIQ (10 créditos extra; los diarios se renuevan a las 19:00): IG 24 reels y FB 25 publicaciones en aprendizaje/metricas.csv. Hallazgos: en FB, visitas (diálogo partido) 202 vistas, promesa (drama) 91, brindis 79; imágenes 0–4 vistas. En IG, hábeas corpus (drama) 19,2 s de tiempo medio a las 12 h; contrato y pensión de viudez siguen en 0 vistas. Ver lecciones.md.
+       Esfuerzo: esta tarea corre con el nivel que fija la app; los subagentes (tribunal y auditorías) se lanzaron con esfuerzo medio.
+08:39  REEL 1  «Trabajó el 1 de enero… y le pagaron como un día normal» (laboral: feriado trabajado sin descanso sustitutorio, arts. 6 y 9 del D. Leg. 713; Ley 27321). Molde drama animado 2D (3.ª pieza) con el formato «hoy, mañana y pasado» (pestañas HOY · MAÑANA · FIN DE MES, título grande, dato y consejo por pestaña); historia ilustrativa de Kevin, cocinero de una pollería de Chiclayo; 90 s. FB video 2247317522664169 · post 1455014344364885_122121645777549986 · IG 18139615414776367 (portada como cover; etiqueta de IA activada).
+       Se publicó al terminar (08:39) y no a las 9:30: la API de Windsor no programa reels de FB ni de IG.
+       Archivos: https://raw.githubusercontent.com/FRANCISCOASPILLAGA/aspillaga-videos/d109b7ed35eae8b500ea9211307b2b1766408af2/estudio/reels/2026-12-31_feriado/reel_feriado.mp4 (portada.jpg, descripcion.txt, guion.json y tribunal/acta.md en la misma carpeta). Motor nuevo: estudio/herramientas/reel_triple/.
+       Base legal: D. Leg. 713, arts. 6 (1 de enero, feriado) y 9 (sin descanso sustitutorio, pago por la labor con sobretasa del 100 %; con el feriado ya incluido en el sueldo, «triple»); Sunafil (El Peruano, 23-07-2026): triple pago reflejado en la boleta; turno que empieza en día laborable y termina en el feriado no cuenta; El Peruano, 08-12-2026: con descanso sustitutorio no hay pago adicional; Res. 1594-2026-SUNAFIL/TFL (03-12-2026); Ley 27321 (4 años desde el día siguiente al cese); inspección: Sunafil o, en algunas microempresas, la región (desde el 10-07-2026). Sin plazo legal para dar el descanso sustitutorio.
+       ACTA (tribunal reducido 1, 5, 9, 10 y 12 + auditorías A y B): A 8,5 c → corregido; B 9 p. 1.ª vuelta: J1 8 c · J5 8,5 c · J9 7,5 c · J10 9 p · J12 8,5 c. 2.ª vuelta: J1 9 p · J5 9,5 p · J9 9 p · J12 9,5 p. Resultado 5/5 «publicar», promedio 9,2; sin vetos. Ver reels/2026-12-31_feriado/tribunal/acta.md.
+       Pendiente para el informe de las 18:43: enviar a Francisco este video (estado de WhatsApp).
+Balance a las 08:40: reels hoy FB 1 · IG 1; imágenes hoy 0 (regla 90/10). Faltan 2 reels (12:43 y 18:43).
+PARA LA CORRIDA DE LAS 12:43 (reel 2; sin imagen 2 por la regla 90/10):
+  - Materias usadas hoy: laboral (reel 1). Molde usado: drama 2D. El reel 2 va en «diálogo partido» (202 vistas en FB el 30-dic) con otra materia (penal, familia, civil, consumidor, administrativo o constitucional), con el formato «hoy, mañana y pasado» (3 pestañas, título grande, palabra clave en amarillo, dato y consejo por pestaña). Ideas de Año Nuevo por verificar: pirotecnia y lesiones (penal), ruido y vecinos (civil/administrativo), viajes y pasajes (consumidor), papeletas (administrativo).
+  - Motor base del diálogo partido: estudio/herramientas/reel_visitas/; pestañas y tarjetas: copiar de estudio/herramientas/reel_triple/ (CLS, .tab, .consejo, .calc).
+  - Revisar antes de publicar si alguna otra rutina publicó imágenes o reels del Estudio hoy (historial de Windsor), para no duplicar.
+PARA LA CORRIDA DE LAS 18:43 (reel 3 + informe):
+  - Molde distinto de drama 2D y diálogo partido: «error que cuesta caro» (79 en FB; 11,2 s en IG) u «Hoy en el Estudio»; otra materia.
+  - Informe: los 3 videos (estado de WhatsApp); hoy no hay imágenes en 3:4 para TikTok (regla 90/10); resumen de 5 líneas; recordar a Francisco el choque de la meta de imágenes y la anomalía de 0 vistas en IG.

@@ -1,5 +1,26 @@
 # Lecciones del Estudio (se actualizan con números; nada de suposiciones)
 
+## Auditoría del jueves 31 de diciembre de 2026, 07:50 de Lima (vidIQ: 10 créditos extra; IG 24 reels y FB 25 publicaciones)
+- **Facebook (primera lectura desde el 29-dic):** reels: visitas (diálogo partido, familia, 30-dic 13:47) **202 vistas**, el mejor reel propio en FB; promesa (drama 2D, 29-dic 21:30) 91; brindis («error que cuesta caro», 29-dic 15:32) 79; divorcio/separación (otra rutina) 54; pensión de viudez («Hoy en el Estudio») 39; contrato 34; hábeas corpus (drama 2D, a las 12 h) 27; departamento 24; viaje de menores 19; renuncia 17; central de riesgo 11. **Imágenes: 0 a 4 vistas** (historietas 1, 3 y 2; diferencias 4; carruseles 0; reto 3; hurto o robo 0).
+- **Instagram:** hábeas corpus (drama 2D) 60 vistas y **19,2 s** de tiempo medio a las 12 h (2.º en retención); promesa (drama 2D) sigue en 122 vistas y 36,2 s (no subió desde el 30-dic); usurpación (otra rutina) 12 vistas y 10,8 s; visitas apenas 3 vistas y 2,0 s (al revés que en FB); «¿Trabajas el 1 de enero? triple» (otra rutina, 27-dic) 35 vistas pero 3,4 s.
+- **Anomalía IG que sigue:** el reel del contrato (30-dic 08:45) y «Hoy en el Estudio» pensión de viudez (29-dic) siguen con 0 vistas a las 23 y 38 h.
+- TikTok: sin lectura hoy (sin créditos diarios hasta las 19:00 de Lima).
+
+## Decisiones del 31-dic (apoyadas en los números de arriba)
+- **Imágenes: FRENADAS** en FB (mediana ≈ 1,5 vistas frente a ≈ 34 de los reels): se aplica la regla de Francisco del 30-dic (90 % reels; en Facebook solo reels; imágenes solo como carruseles útiles en IG). Hoy no hay imagen 1 ni imagen 2.
+- **DUPLICAR** el drama 2D (lidera la retención en IG y es 2.º en FB): reel 1 de hoy, laboral («Trabajó el 1 de enero»), con el formato «hoy, mañana y fin de mes».
+- **MANTENER** el diálogo partido (202 vistas en FB): reel 2 de las 12:43 en ese molde, otra materia. **MANTENER** «error que cuesta caro» (79 en FB, 11,2 s en IG): candidato para el reel 3 de las 18:43. No se hacen 2 dramas al día: la tarea pide moldes distintos en los 3 reels.
+- Tema de temporada con buen alcance: «¿Trabajas el 1 de enero?» (35 vistas en IG, el más visto de los no-drama) se rehízo como drama para ganar retención.
+- Horarios: sin cambios (falta la regla de 3 días); ojo con la franja de 13:47 (202 en FB).
+
+## Lecciones de proceso del 31-dic, corrida de las 7:43 (reel 1, drama 2D con pestañas)
+- Motor nuevo: estudio/herramientas/reel_triple/ (copia de reel_habeas): personajes Kevin (cocinero con gorro y mandil), su jefe (calvo con bigote) y Mila; fondos pollería (calendario de pared por fecha; versión sin pizarra y versión sin letreros) y sala de Año Nuevo con «¡FELIZ 2027!» (versión sin guirnalda ni reloj para primeros planos); utilería boleta, calendario grande, tarjeta del cálculo; mecanismo CLS (clases por tiempo) para pestañas y tarjetas.
+- **Formato «hoy, mañana y pasado»:** 3 pestañas arriba (y 236–342; activa en amarillo, al final en verde), título grande al inicio y, por pestaña, su dato (chip) y su consejo (chip verde «CONSEJO» en y 410–530). El jurado 12 exigió el consejo en cada pestaña.
+- Tribunal: nada de cajas vacías más de 1 s (primero un inserto con la cifra y luego la tarjeta que se llena en 0,7 s; filas que aparecen al decirlas); ningún contador de un plazo empieza en 0 («0 años» se lee como dato falso); objetos en las manos en primer plano caen bajo los subtítulos: mostrarlos aparte, encima de y = 1290, o como recuadro arriba a la izquierda; ningún sello sale del cuadro ni entra a x > 940.
+- Jurídico: «vale el triple» siempre con su condición (sin descanso sustitutorio); el pie del ×3 nombra las tres partes (feriado + día trabajado + sobretasa); no hay plazo legal para dar el descanso sustitutorio, así que la boleta «debe» traer el pago solo si no se dio el descanso; Res. 1594-2026-SUNAFIL/TFL (descanso otorgado y acreditado = sin pago adicional); inspección en «algunas» microempresas a cargo de la región desde el 10-07-2026.
+- Voz: «Kevin gana» → Whisper oye «que venga a» (usar «El sueldo de Kevin es de…»); «Jueves» al inicio se oye «Cueves» (anteponer «Este»); «Si no te pagan» se perdía bajo la música (anteponer «Y»).
+- Tiempos: de 07:54 a 08:40 con motor copiado, historia nueva, 2 auditorías y 2 vueltas de tribunal; el render completo tarda ~2 min con 2 CPU.
+
 ## Auditoría del miércoles 30 de diciembre de 2026, 19:01 de Lima (vidIQ: 20 créditos; IG reels y TikTok; FB no disponible)
 - **Instagram — el drama animado 2D es, por lejos, lo mejor de la cuenta:** «Trato de 10 años» (29-dic, 21:31) lleva 122 vistas y **36,2 s de tiempo medio** (40 % del video; salto 52,8 %). El máximo anterior de retención era 11,2 s (el brindis). La mediana de los reels de la cuenta sigue en ~6–10 vistas.
 - IG, resto: brindis («error que cuesta caro», 29-dic) 21 vistas y 11,2 s; «¿Despido o renuncia?» (diferencias, 30-dic 12:37) 4 vistas y 9,9 s; desalojo notarial (otra rutina, 29-dic) 11 vistas y 5,8 s; visitas (diálogo partido, 30-dic 13:49) 2 vistas y 2,8 s a las 5 h; pantallita (central de riesgo) 6 vistas y 2,4 s.
