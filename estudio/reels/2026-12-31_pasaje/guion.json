@@ -1,0 +1,99 @@
+[
+ {
+  "id": "L01",
+  "voz": "em_alex",
+  "speed": 1.06,
+  "tts": "Guarda este video: si tienes que cambiar la fecha de tu pasaje de bus, no pagues esa penalidad todavía."
+ },
+ {
+  "id": "L02",
+  "voz": "em_alex",
+  "tts": "Al final, el error que te quita este derecho."
+ },
+ {
+  "id": "L03",
+  "voz": "em_alex",
+  "speed": 1.07,
+  "tts": "Este jueves treinta y uno de diciembre de dos mil veintiséis, Carmen tiene pasajes a Chiclayo para el sábado dos de enero de dos mil veintisiete."
+ },
+ {
+  "id": "L04",
+  "voz": "em_alex",
+  "tts": "Pero su hijo amaneció con fiebre: nada de viajes este fin de semana."
+ },
+ {
+  "id": "L05",
+  "voz": "em_santa",
+  "quien": "boletero",
+  "grave": true,
+  "speed": 1.04,
+  "tts": "Cambiar la fecha cuesta el cincuenta por ciento: ciento ochenta soles."
+ },
+ {
+  "id": "L06",
+  "voz": "ef_dora",
+  "quien": "carmen",
+  "tts": "Doctor, ¿tengo que pagar eso?"
+ },
+ {
+  "id": "L07",
+  "voz": "em_alex",
+  "tts": "No, Carmen: si avisas con veinticuatro horas de anticipación, o más, puedes postergar tu viaje sin penalidad.",
+  "speed": 1.04
+ },
+ {
+  "id": "L08",
+  "voz": "em_alex",
+  "tts": "O pasarle tu pasaje a otra persona, en rutas nacionales."
+ },
+ {
+  "id": "L09",
+  "voz": "em_alex",
+  "tts": "Primero, hoy: avisa por escrito, al menos veinticuatro horas antes de la salida, y guarda la constancia.",
+  "speed": 1.04
+ },
+ {
+  "id": "L10",
+  "voz": "em_alex",
+  "tts": "A lo mucho, te pueden cobrar lo que cuesta emitir el nuevo boleto."
+ },
+ {
+  "id": "L11",
+  "voz": "em_alex",
+  "tts": "Segundo: si te lo niegan, usa el Libro de Reclamaciones. Deben responderte en quince días hábiles, como máximo.",
+  "speed": 1.04
+ },
+ {
+  "id": "L12",
+  "voz": "em_alex",
+  "speed": 1.04,
+  "tts": "Y tercero: si no te responden, o te dicen que no, denuncia ante Indecopi: puede ordenar que respeten tu derecho y multar a la empresa."
+ },
+ {
+  "id": "L13",
+  "voz": "em_alex",
+  "tts": "Como te prometí, el error es avisar tarde: con menos de veinticuatro horas, la ley ya no te garantiza el cambio sin penalidad.",
+  "speed": 1.04
+ },
+ {
+  "id": "L14",
+  "voz": "em_alex",
+  "tts": "Carmen avisó ese mismo día, por escrito, y no pagó ninguna penalidad."
+ },
+ {
+  "id": "L15",
+  "voz": "em_alex",
+  "tts": "En el Estudio Jurídico Aspíllaga y Asociados te ayudamos a reclamar ante Indecopi."
+ },
+ {
+  "id": "L16",
+  "voz": "em_alex",
+  "tts": "Escríbenos por WhatsApp al nueve cuatro dos, cuatro tres siete, cuatro seis cuatro. Atendemos en todo el Perú."
+ },
+ {
+  "id": "L17",
+  "voz": "em_alex",
+  "tts": "Guarda este video, envíaselo a quien viaja estas fiestas, y síguenos: quizá no te volvamos a aparecer.",
+  "speed": 1.03
+ }
+]
