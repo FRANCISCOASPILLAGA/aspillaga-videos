@@ -21,6 +21,15 @@
 - Voz: «Kevin gana» → Whisper oye «que venga a» (usar «El sueldo de Kevin es de…»); «Jueves» al inicio se oye «Cueves» (anteponer «Este»); «Si no te pagan» se perdía bajo la música (anteponer «Y»).
 - Tiempos: de 07:54 a 08:40 con motor copiado, historia nueva, 2 auditorías y 2 vueltas de tribunal; el render completo tarda ~2 min con 2 CPU.
 
+## Lecciones de proceso del 31-dic, corrida de las 12:43 (reel 2, consumidor, diálogo partido con pestañas)
+- Motor nuevo: estudio/herramientas/reel_pasaje/ (parche.py arma build.py desde reel_visitas). Pestañas «hoy / 15 días hábiles / después» como 3 elementos por estado (normal, «on», «done») con sus tiempos, sin tocar el JS. Subtítulos de más de 64 caracteres a 42 px (clase «xl»): nunca 3 renglones.
+- Tribunal (J1, J9 y J12 lo marcaron a la vez): las tarjetas grises numeradas de espera ya se ven como «plantilla sin terminar» si duran más de 1 s. Desde hoy, cada tarjeta entra con pop cuando la voz la nombra, sin hueco previo.
+- Diseño: pies de fuente a 28 px y de 60 caracteres como máximo (uno de 68 se salía del cuadro); nada de tableros o letreros del fondo asomando detrás del gancho o de una cabeza (fondo sin texto en esas zonas, o caja sólida encima); sellos a ≥ 30 px de globos y personajes, y con el borde derecho en x ≤ 915.
+- Retención: el remate guardado para el final debe VERSE (p. ej., «PUEDEN COBRARTE S/ 180» que vuelve a caer), no solo decirse. «+ Síguenos» entra cuando la voz dice «síguenos».
+- Voz: «Tercero:» al inicio → en la mezcla Whisper oye «Cerceros» (usar «Y tercero:»); «No, Carmen. Si…» → «carmens» (usar «No, Carmen: si…»). Atempo 1,03–1,05 en las líneas largas ajusta a 90 s sin perder dicción.
+- Jurídico: el 66.7 exige aviso previo y fehaciente de 24 h o más y solo permite cobrar el costo efectivo de emitir el nuevo boleto; el DU 061-2010 es inconstitucional (no citarlo); atribuir cada dato a su fuente exacta (la nota de Indecopi del 04-11-2026 no habla del costo de emisión). «Ya no aplica» se cambió por «la ley ya no te garantiza el cambio sin penalidad» (más preciso).
+- Tiempos: de 12:52 a 13:38 (46 min) con motor adaptado, investigación, 2 auditorías y 2 vueltas del tribunal; el render completo tarda ~1,5 min con 2 CPU.
+
 ## Auditoría del miércoles 30 de diciembre de 2026, 19:01 de Lima (vidIQ: 20 créditos; IG reels y TikTok; FB no disponible)
 - **Instagram — el drama animado 2D es, por lejos, lo mejor de la cuenta:** «Trato de 10 años» (29-dic, 21:31) lleva 122 vistas y **36,2 s de tiempo medio** (40 % del video; salto 52,8 %). El máximo anterior de retención era 11,2 s (el brindis). La mediana de los reels de la cuenta sigue en ~6–10 vistas.
 - IG, resto: brindis («error que cuesta caro», 29-dic) 21 vistas y 11,2 s; «¿Despido o renuncia?» (diferencias, 30-dic 12:37) 4 vistas y 9,9 s; desalojo notarial (otra rutina, 29-dic) 11 vistas y 5,8 s; visitas (diálogo partido, 30-dic 13:49) 2 vistas y 2,8 s a las 5 h; pantallita (central de riesgo) 6 vistas y 2,4 s.
