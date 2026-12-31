@@ -1,0 +1,25 @@
+L01 [REV] 0.45–6.27 s · escrito: Guarda este video: si trabajas este primero de enero, mira lo que le pasó a Kevin: hoy, mañana y a fin de mes. · oído en el video final: Guarda este vídeo. Si trabajas este 1 de enero, mira lo que le pasó a Kevin hoy, mañana y a fin de mes. · diferencias: replace: «primero» → «uno»
+L02 [OK] 6.47–8.29 s · escrito: Al final te digo qué hizo. · oído en el video final: Al final te digo que hizo.
+L03 [OK] 8.51–13.57 s · escrito: Este jueves treinta y uno de diciembre de dos mil veintiséis, en una pollería de Chiclayo. · oído en el video final: Este jueves 30 y 1 de diciembre de 2026 en una pollería de Chiclayo.
+L04 [OK] 13.79–15.91 s · escrito: Kevin, el primero abrimos temprano. · oído en el video final: Kevin, el primero abrimos temprano.
+L05 [OK] 16.11–17.97 s · escrito: Pero el primero es feriado, jefe. · oído en el video final: Pero el primero es feriado jefe.
+L06 [OK] 18.17–20.33 s · escrito: Tranquilo: te doy libre el lunes cuatro. · oído en el video final: Tranquilo, te doy libre el lunes 4.
+L07 [OK] 20.68–23.18 s · escrito: Si trabajas en feriado, te pagan el triple. · oído en el video final: Si trabajas en feriado, te pagan el triple.
+L08 [OK] 23.38–25.02 s · escrito: Me da libre el lunes cuatro. · oído en el video final: Me da libre el lunes cuatro.
+L09 [REV] 25.27–29.85 s · escrito: Viernes primero de enero de dos mil veintisiete, feriado: Kevin trabajó ocho horas. · oído en el video final: Viernes 1 de enero de 2027, feriado, Kevin trabajó 8 horas. · diferencias: replace: «primero» → «uno»
+L10 [OK] 30.07–32.62 s · escrito: Pero el lunes cuatro de enero no hubo descanso. · oído en el video final: Pero el lunes 4 de enero no hubo descanso.
+L11 [OK] 32.82–35.55 s · escrito: No se puede, Kevin. Hay mucho trabajo. · oído en el video final: No se puede Kevin, hay mucho trabajo.
+L12 [OK] 35.75–39.35 s · escrito: Y el viernes veintinueve de enero, la boleta: el sueldo de siempre. · oído en el video final: y el viernes 29 de enero la boleta, el sueldo de siempre.
+L13 [OK] 39.55–41.19 s · escrito: Y mi feriado… no aparece. · oído en el video final: y mi feriado no aparece.
+L14 [REV] 41.39–48.27 s · escrito: Esto dice la ley: el primero de enero es feriado. Si trabajas y no te dan otro día de descanso, ese día vale el triple. · oído en el video final: Esto dice la ley, el primero de enero esferiado. Si trabajas y no te dan otro día de descanso, ese día vale el triple. · diferencias: replace: «es feriado» → «esferiado»
+L15 [OK] 48.37–56.53 s · escrito: El sueldo de Kevin es de cincuenta soles al día: ese feriado vale ciento cincuenta. Cincuenta ya van en su pago del mes: le deben cien más. · oído en el video final: El sueldo de Kevin es de 50 soles al día. Ese feriado vale 150. 50 ya van en su pago del mes, le deben 100 más.
+L16 [REV] 56.65–60.99 s · escrito: Y si no te pagan, reclama por escrito, con pruebas: fotos, chats y tu horario. · oído en el video final: Si no te pagan, reclama por escrito con pruebas, fotos, chats y tu horario. · diferencias: delete: «y» → «»
+L17 [OK] 61.09–64.86 s · escrito: Si no responden, pide una inspección laboral, con reserva de identidad. · oído en el video final: Si no responden, pide una inspección laboral con reserva de identidad.
+L18 [OK] 64.96–69.30 s · escrito: Para demandar tienes cuatro años, desde el día siguiente en que dejas ese trabajo. · oído en el video final: Para demandar tienes cuatro años desde el día siguiente en que dejas ese trabajo.
+L19 [OK] 69.40–73.99 s · escrito: Como te prometí: con ayuda legal, Kevin reclamó por escrito, con pruebas y a tiempo. · oído en el video final: Como te prometí, con ayuda legal Kevin reclamó por escrito con pruebas y a tiempo.
+L21 [REV] 74.09–78.58 s · escrito: En el Estudio Jurídico Aspíllaga y Asociados te ayudamos a reclamar lo tuyo. · oído en el video final: En el Estudio Jurídico, a Spíyaga y Asociados te ayudamos a reclamar lo tuyo. · diferencias: replace: «aspillaga» → «a spiyaga»
+L22 [REV] 78.66–85.37 s · escrito: Escríbenos por WhatsApp al nueve cuatro dos, cuatro tres siete, cuatro seis cuatro. Atendemos en todo el Perú. · oído en el video final: Escríbenos por WhatsApp al 942-437-464. Atendemos en todo el Perú. · diferencias: replace: «nueve cuatro» → «novecientos cuarenta y»; replace: «cuatro tres» → «cuatrocientos treinta y»; replace: «cuatro seis» → «cuatrocientos sesenta y»
+L23 [OK] 85.45–88.74 s · escrito: Guárdalo, envíaselo a quien trabaja en Año Nuevo y síguenos. · oído en el video final: Guárdalo, envíaselo a quien trabaja en año nuevo y síguenos.
+Diferencias totales: 8. Falsas alarmas conocidas: cifras dichas en palabras que Whisper escribe en dígitos («primero»→«1», «nueve cuatro dos…»→«942…»), «a Spíyaga» = Aspíllaga (yeísmo), y la «Y» inicial suave de L16.
+Sonoridad del video final: −14,5 LUFS integrados; pico real −4,4 dBTP. Sin tramos congelados de 2,5 s o más (freezedetect, umbral 0,003).
+Música: piano y cuerdas, ducking bajo la voz (la música baja unos 9 dB cuando hay voz); efectos puntuales (pop, whoosh, sello, tick, candado, ding, fuegos lejanos solo en la casa).

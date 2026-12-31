@@ -1,0 +1,26 @@
+[
+ {
+  "id": "L03",
+  "escrito": "Este jueves treinta y uno de diciembre de dos mil veintiséis, en una pollería de Chiclayo.",
+  "oido": "Este jueves 30 y 1 de diciembre de 2026, en una pollería de Chiclayo.",
+  "errores": []
+ },
+ {
+  "id": "L15",
+  "escrito": "El sueldo de Kevin es de cincuenta soles al día: ese feriado vale ciento cincuenta. Cincuenta ya van en su pago del mes: le deben cien más.",
+  "oido": "El sueldo de Kevin es de 50 soles al día. Ese feriado vale 150. 50 ya van en su pago del mes, le deben 100 más.",
+  "errores": []
+ },
+ {
+  "id": "L16",
+  "escrito": "Si no te pagan, reclama por escrito, con pruebas: fotos, chats y tu horario.",
+  "oido": "Si no te pagan, reclama por escrito con pruebas, fotos, chats y tu horario.",
+  "errores": []
+ },
+ {
+  "id": "L17",
+  "escrito": "Si no responden, pide una inspección laboral, con reserva de identidad.",
+  "oido": "Si no responden, pide una inspección laboral con reserva de identidad.",
+  "errores": []
+ }
+]

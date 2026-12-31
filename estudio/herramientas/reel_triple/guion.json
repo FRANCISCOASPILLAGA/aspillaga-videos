@@ -1,0 +1,141 @@
+[
+ {
+  "id": "L01",
+  "voz": "em_alex",
+  "speed": 1.04,
+  "tts": "Guarda este video: si trabajas este primero de enero, mira lo que le pasó a Kevin: hoy, mañana y a fin de mes."
+ },
+ {
+  "id": "L02",
+  "voz": "em_alex",
+  "speed": 1.02,
+  "tts": "Al final te digo qué hizo."
+ },
+ {
+  "id": "L03",
+  "voz": "em_alex",
+  "speed": 1.05,
+  "tts": "Este jueves treinta y uno de diciembre de dos mil veintiséis, en una pollería de Chiclayo."
+ },
+ {
+  "id": "L04",
+  "voz": "em_santa",
+  "quien": "jefe",
+  "grave": true,
+  "speed": 1.04,
+  "tts": "Kevin, el primero abrimos temprano."
+ },
+ {
+  "id": "L05",
+  "voz": "em_santa",
+  "quien": "kevin",
+  "tts": "Pero el primero es feriado, jefe."
+ },
+ {
+  "id": "L06",
+  "voz": "em_santa",
+  "quien": "jefe",
+  "grave": true,
+  "speed": 1.04,
+  "tts": "Tranquilo: te doy libre el lunes cuatro."
+ },
+ {
+  "id": "L07",
+  "voz": "ef_dora",
+  "quien": "mila",
+  "tts": "Si trabajas en feriado, te pagan el triple."
+ },
+ {
+  "id": "L08",
+  "voz": "em_santa",
+  "quien": "kevin",
+  "tts": "Me da libre el lunes cuatro.",
+  "speed": 1.0
+ },
+ {
+  "id": "L09",
+  "voz": "em_alex",
+  "speed": 1.05,
+  "tts": "Viernes primero de enero de dos mil veintisiete, feriado: Kevin trabajó ocho horas."
+ },
+ {
+  "id": "L10",
+  "voz": "em_alex",
+  "speed": 1.04,
+  "tts": "Pero el lunes cuatro de enero no hubo descanso."
+ },
+ {
+  "id": "L11",
+  "voz": "em_santa",
+  "quien": "jefe",
+  "grave": true,
+  "speed": 1.04,
+  "tts": "No se puede, Kevin. Hay mucho trabajo."
+ },
+ {
+  "id": "L12",
+  "voz": "em_alex",
+  "speed": 1.05,
+  "tts": "Y el viernes veintinueve de enero, la boleta: el sueldo de siempre."
+ },
+ {
+  "id": "L13",
+  "voz": "em_santa",
+  "quien": "kevin",
+  "speed": 0.96,
+  "tts": "Y mi feriado… no aparece."
+ },
+ {
+  "id": "L14",
+  "voz": "em_alex",
+  "speed": 1.08,
+  "tts": "Esto dice la ley: el primero de enero es feriado. Si trabajas y no te dan otro día de descanso, ese día vale el triple."
+ },
+ {
+  "id": "L15",
+  "voz": "em_alex",
+  "speed": 1.08,
+  "tts": "El sueldo de Kevin es de cincuenta soles al día: ese feriado vale ciento cincuenta. Cincuenta ya van en su pago del mes: le deben cien más."
+ },
+ {
+  "id": "L16",
+  "voz": "em_alex",
+  "speed": 1.07,
+  "tts": "Y si no te pagan, reclama por escrito, con pruebas: fotos, chats y tu horario."
+ },
+ {
+  "id": "L17",
+  "voz": "em_alex",
+  "speed": 1.06,
+  "tts": "Si no responden, pide una inspección laboral, con reserva de identidad."
+ },
+ {
+  "id": "L18",
+  "voz": "em_alex",
+  "speed": 1.07,
+  "tts": "Para demandar tienes cuatro años, desde el día siguiente en que dejas ese trabajo."
+ },
+ {
+  "id": "L19",
+  "voz": "em_alex",
+  "speed": 1.07,
+  "tts": "Como te prometí: con ayuda legal, Kevin reclamó por escrito, con pruebas y a tiempo."
+ },
+ {
+  "id": "L21",
+  "voz": "em_alex",
+  "speed": 1.03,
+  "tts": "En el Estudio Jurídico Aspíllaga y Asociados te ayudamos a reclamar lo tuyo."
+ },
+ {
+  "id": "L22",
+  "voz": "em_alex",
+  "tts": "Escríbenos por WhatsApp al nueve cuatro dos, cuatro tres siete, cuatro seis cuatro. Atendemos en todo el Perú."
+ },
+ {
+  "id": "L23",
+  "voz": "em_alex",
+  "speed": 1.05,
+  "tts": "Guárdalo, envíaselo a quien trabaja en Año Nuevo y síguenos."
+ }
+]
