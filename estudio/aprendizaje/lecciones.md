@@ -4,12 +4,12 @@
 - **Facebook:** el drama 2D con pestañas «Trabajó el 1 de enero» (31-dic 08:38) llegó a **331 vistas** (310 de alcance) en 23 h: el mejor reel propio de la página (antes: visitas, diálogo partido, 209). Siguen: promesa (drama) 92, brindis (error) 80, contrato (error) 43, hábeas (drama, publicado a las 20:01) 39, papeleta (error con pestañas, a las 12 h) 29, CTS (otra rutina) 20, pasaje (diálogo partido) 16. Imágenes: 0–3 vistas.
 - **Instagram:** los 3 dramas 2D son los 3 reels más vistos de la cuenta: promesa 122 (36,2 s), feriado 119 (18,1 s), hábeas 92 (20,2 s). Todo lo demás ≤ 36 vistas. Papeleta: 7 vistas pero 16,0 s de tiempo medio (buena retención, poca distribución). Diálogo partido: pasaje 4 vistas (2,4 s), visitas 7 (4,1 s). Contrato y pensión de viudez siguen en 0.
 - **TikTok (rutina de TikTok):** 130–760 vistas; arriba «¿Te toca trabajar el 1 de enero?» 760, «la casa que compraste estando casado» 721 y «pelea por el taxi» 659.
-- **Horario:** el mejor reel de FB salió a las 08:38 (331) y el segundo a las 13:47 (209); los de la noche rinden menos en FB (hábeas 20:01 → 39; papeleta 19:20 → 29 a las 12 h). Con 3 días de datos (29, 30 y 31-dic), la mañana y el mediodía rinden más que la noche en FB.
+- **Horario:** el mejor reel de FB salió a las 08:38 (331) y el segundo a las 13:47 (209); los de la noche quedaron más abajo (hábeas 20:01 → 39; papeleta 19:20 → 29 a las 12 h), pero también hay reels de mañana con poco (central de riesgo 09:27 → 12).
 
 ## Decisiones del 1-ene (apoyadas en los números de arriba)
 - **DUPLICAR** el drama 2D con pestañas (ganador en FB y en IG): reel 1 de hoy en ese molde, con otra materia (civil y penal: «¿Te cambiaron la chapa?»), publicado a las 08:38.
 - **MANTENER** «error que cuesta caro» con personajes animados y pestañas (papeleta: 16 s de retención en IG) para un reel del día; **FRENAR** el diálogo partido en IG (4–7 vistas en sus 2 últimas piezas).
-- **Horario: MOVER** el reel 3 de las 19:00 a más temprano si la corrida termina antes; y adelantar el reel 2 (el del mediodía) lo más posible. Se anota como cambio probado: la franja de la mañana (8:30–9:00) queda para el reel más fuerte del día.
+- **Horario: sin cambio en la tarea.** En FB, 3 días por franja: mañana 331, 43 y 12; mediodía 209, 80 y 16; noche 92, 39 y 29 (a las 12 h). El molde pesa más que la hora y los datos no bastan para mover las corridas. Sí se decide: el reel más fuerte del día (drama 2D) va en la franja de la mañana.
 - La tarea pide 3 moldes distintos al día: el drama 2D va en el reel 1 (el de la mejor franja) y los otros dos toman su técnica (personajes animados, historia con giro y pestañas) dentro de otro molde.
 
 ## Lecciones de proceso del 1-ene, corrida de las 7:43 (reel 1, drama 2D con pestañas, inquilinos)
