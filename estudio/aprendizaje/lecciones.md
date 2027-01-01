@@ -1,5 +1,23 @@
 # Lecciones del Estudio (se actualizan con números; nada de suposiciones)
 
+## Auditoría del viernes 1-ene-2027, 07:50 (vidIQ: 15 créditos extra; IG 25 reels, FB 25 publicaciones, TikTok 20 videos)
+- **Facebook:** el drama 2D con pestañas «Trabajó el 1 de enero» (31-dic 08:38) llegó a **331 vistas** (310 de alcance) en 23 h: el mejor reel propio de la página (antes: visitas, diálogo partido, 209). Siguen: promesa (drama) 92, brindis (error) 80, contrato (error) 43, hábeas (drama, publicado a las 20:01) 39, papeleta (error con pestañas, a las 12 h) 29, CTS (otra rutina) 20, pasaje (diálogo partido) 16. Imágenes: 0–3 vistas.
+- **Instagram:** los 3 dramas 2D son los 3 reels más vistos de la cuenta: promesa 122 (36,2 s), feriado 119 (18,1 s), hábeas 92 (20,2 s). Todo lo demás ≤ 36 vistas. Papeleta: 7 vistas pero 16,0 s de tiempo medio (buena retención, poca distribución). Diálogo partido: pasaje 4 vistas (2,4 s), visitas 7 (4,1 s). Contrato y pensión de viudez siguen en 0.
+- **TikTok (rutina de TikTok):** 130–760 vistas; arriba «¿Te toca trabajar el 1 de enero?» 760, «la casa que compraste estando casado» 721 y «pelea por el taxi» 659.
+- **Horario:** el mejor reel de FB salió a las 08:38 (331) y el segundo a las 13:47 (209); los de la noche rinden menos en FB (hábeas 20:01 → 39; papeleta 19:20 → 29 a las 12 h). Con 3 días de datos (29, 30 y 31-dic), la mañana y el mediodía rinden más que la noche en FB.
+
+## Decisiones del 1-ene (apoyadas en los números de arriba)
+- **DUPLICAR** el drama 2D con pestañas (ganador en FB y en IG): reel 1 de hoy en ese molde, con otra materia (civil y penal: «¿Te cambiaron la chapa?»), publicado a las 08:38.
+- **MANTENER** «error que cuesta caro» con personajes animados y pestañas (papeleta: 16 s de retención en IG) para un reel del día; **FRENAR** el diálogo partido en IG (4–7 vistas en sus 2 últimas piezas).
+- **Horario: MOVER** el reel 3 de las 19:00 a más temprano si la corrida termina antes; y adelantar el reel 2 (el del mediodía) lo más posible. Se anota como cambio probado: la franja de la mañana (8:30–9:00) queda para el reel más fuerte del día.
+- La tarea pide 3 moldes distintos al día: el drama 2D va en el reel 1 (el de la mejor franja) y los otros dos toman su técnica (personajes animados, historia con giro y pestañas) dentro de otro molde.
+
+## Lecciones de proceso del 1-ene, corrida de las 7:43 (reel 1, drama 2D con pestañas, inquilinos)
+- Jurídico (auditor A, obligatorio): con un solo mes de deuda no hay causal de desalojo por falta de pago (art. 1697 CC: mes anterior + otro mes + 15 días, salvo pacto distinto): decir siempre «según el caso» o «si se cumplen los requisitos de ley». Desalojo notarial (Ley 30933): FUA o escritura pública con DOS cláusulas (allanamiento a futuro y sometimiento expreso); el notario constata y el juez de paz letrado ordena. El art. 920 CC no procede contra el propietario: nunca aconsejar «recupera tu casa por tu cuenta». «Te ayudamos a recuperar…» suena a promesa: usar «a reclamar».
+- Diseño (jurado 9): notas al pie largas → tarjeta de ancho completo y letra de 27 px, nunca fuera del marco; sellos anchos (≥ 700 px) no entran con «stamp» (2,1×) sino con «stamp2» (1,45×) o «pop»; la utilería en la mano se dibuja con la mano encima del objeto (si no, «flota») y, si la mano cae bajo y = 1290, el personaje sube (gradas, pies a 1580) para que el subtítulo no la tape.
+- Voz: «En la puerta…» al inicio se come el «En» (usar «Pegado en la puerta…»); «Debe setecientos» → Whisper oye «Debes» (usar «Su deuda: setecientos soles»); «resuelve en» → «resuelven» (usar «tiene veinticuatro horas para resolver»); «Milagros» al inicio de frase → «Pilagros» (anteponer «Y»).
+- Tiempos: de 07:54 a 08:38 con motor copiado, investigación en paralelo (subagente), 2 auditorías, 3 vueltas del jurado 9 y 3 renders completos (~1,5 min cada uno).
+
 ## Auditoría del jueves 31-dic-2026, 19:22 (vidIQ, IG)
 - El drama 2D sigue arriba en retención: feriado (hoy 08:40) 57 vistas y 22,5 s a las 11 h; hábeas 91 y 20,5 s; promesa 122 y 36,2 s.
 - El diálogo partido se cae en IG: pasaje (13:38) 0 vistas a las 6 h; visitas 7 vistas y 4,1 s (aunque en FB tuvo 202). Tercer reel con 0 vistas en IG (contrato, pensión de viudez, pasaje): pedir a Francisco que revise avisos o restricciones en la app.
