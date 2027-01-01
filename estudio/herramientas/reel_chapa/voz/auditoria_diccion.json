@@ -1,0 +1,16 @@
+[
+ {
+  "id": "L15",
+  "escrito": "Como te prometí: el dueño sí podía cobrarte y, según el caso, pedir el desalojo ante un juez o un notario. Nunca con una chapa nueva.",
+  "oido": "Como te prometí, el dueño sí podía cobrarte y, según el caso, pedir el desalojo ante un juez o un notario. Nunca con una chapa nueva.",
+  "errores": []
+ },
+ {
+  "id": "L21",
+  "escrito": "En el Estudio Jurídico Aspíllaga y Asociados te ayudamos a reclamar tu casa por la vía legal.",
+  "oido": "En el estudio jurídico, Aspíyaga y Associados te ayudamos a reclamar tu casa por la vía legal.",
+  "errores": [
+   "replace: escrito «asociados» → oído «associados»"
+  ]
+ }
+]

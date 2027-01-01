@@ -1,0 +1,117 @@
+[
+ {
+  "id": "L01",
+  "voz": "em_alex",
+  "speed": 1.04,
+  "tts": "Guarda este video: si alquilas, mira lo que le pasó a Milagros: hoy, en veinticuatro horas y en un año."
+ },
+ {
+  "id": "L02",
+  "voz": "em_alex",
+  "speed": 1.02,
+  "tts": "Al final te digo lo que el dueño sí podía hacer."
+ },
+ {
+  "id": "L03",
+  "voz": "em_alex",
+  "speed": 1.05,
+  "tts": "Este viernes primero de enero de dos mil veintisiete, Milagros vuelve a su casa en Chiclayo."
+ },
+ {
+  "id": "L04",
+  "voz": "em_alex",
+  "speed": 1.03,
+  "tts": "Pero la llave no entra: le cambiaron la chapa."
+ },
+ {
+  "id": "L05",
+  "voz": "ef_dora",
+  "quien": "milagros",
+  "tts": "¡Mis cosas están adentro!"
+ },
+ {
+  "id": "L06",
+  "voz": "em_alex",
+  "speed": 1.04,
+  "tts": "Pegado en la puerta, un papel: «Por no pagar diciembre». Su deuda: setecientos soles."
+ },
+ {
+  "id": "L07",
+  "voz": "em_santa",
+  "quien": "dueno",
+  "grave": true,
+  "speed": 1.0,
+  "tts": "Cuando me pagues, te abro."
+ },
+ {
+  "id": "L08",
+  "voz": "ef_dora",
+  "quien": "milagros",
+  "tts": "Entonces rompo la chapa."
+ },
+ {
+  "id": "L09",
+  "voz": "em_alex",
+  "speed": 1.04,
+  "tts": "¡Alto! No rompas nada. Esto dice la ley:"
+ },
+ {
+  "id": "L10",
+  "voz": "em_alex",
+  "speed": 1.07,
+  "tts": "Cambiarte la chapa para sacarte de tu casa puede ser delito de usurpación: de dos a cinco años de cárcel."
+ },
+ {
+  "id": "L11",
+  "voz": "em_alex",
+  "speed": 1.07,
+  "tts": "Hoy mismo, llama a la policía, pide que constaten la chapa cambiada y denuncia."
+ },
+ {
+  "id": "L12",
+  "voz": "em_alex",
+  "speed": 1.07,
+  "tts": "Con tu denuncia, pide al juez el desalojo preventivo: tiene veinticuatro horas para resolver y puede devolverte la posesión."
+ },
+ {
+  "id": "L13",
+  "voz": "em_alex",
+  "speed": 1.06,
+  "tts": "Lleva pruebas de que vives ahí: tu contrato y tus recibos."
+ },
+ {
+  "id": "L14",
+  "voz": "em_alex",
+  "speed": 1.07,
+  "tts": "Y en un año: en la vía civil, tienes un año desde el despojo para demandar el interdicto de recobrar."
+ },
+ {
+  "id": "L15",
+  "voz": "em_alex",
+  "speed": 1.08,
+  "tts": "Como te prometí: el dueño sí podía cobrarte y, según el caso, pedir el desalojo ante un juez o un notario. Nunca con una chapa nueva."
+ },
+ {
+  "id": "L16",
+  "voz": "em_alex",
+  "speed": 1.07,
+  "tts": "Y Milagros no rompió nada: denunció a tiempo, pidió al juez volver a su casa y negoció su deuda."
+ },
+ {
+  "id": "L21",
+  "voz": "em_alex",
+  "speed": 1.03,
+  "tts": "En el Estudio Jurídico Aspíllaga y Asociados te ayudamos a reclamar tu casa por la vía legal."
+ },
+ {
+  "id": "L22",
+  "voz": "em_alex",
+  "tts": "Escríbenos por WhatsApp al nueve cuatro dos, cuatro tres siete, cuatro seis cuatro. Atendemos en todo el Perú."
+ },
+ {
+  "id": "L23",
+  "voz": "em_alex",
+  "speed": 1.05,
+  "tts": "Guárdalo, envíaselo a quien alquila y síguenos: quizá no te volvamos a aparecer."
+ }
+]
