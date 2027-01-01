@@ -170,3 +170,9 @@
 - Voz: «este Año Nuevo a Andrés» fundió la «a»; se reformuló («Andrés pasa este Año Nuevo con sus hijos»).
 - Jurídico (familia): el art. 88 del CNA se presenta como requisito que el juez evalúa según el interés superior del niño (no absoluto: Cas. 3841-2009 Lima); la variación de tenencia del art. 91 va en un nuevo proceso; la Cas. 2154-2018-Arequipa (no vinculante) dice que las visitas no se condicionan al pago.
 - Tiempos: imagen 2 (con 2 vueltas de tribunal) de 12:46 a 13:13; reel 2 con motor nuevo y 2 vueltas, de 13:14 a 13:48.
+
+## Lecciones de proceso del 1-ene, corrida de las 12:43 (reel 2, familia, «error que cuesta caro» con pestañas)
+- Motor nuevo: reel_pension/ (parche.py sobre reel_papeleta; se agregó la animación «stamp2» y se reasignaron las líneas fijas del WhatsApp y el cierre a L18/L19).
+- Diseño (tribunal y vista previa): nada de tarjetas en espera vacías (la liquidación entra con sus 12 meses; el total aparece al decir la cifra, nunca «S/ 0» esperando); la clase .prh ya existía en estilos.css (usar nombres nuevos para clases nuevas); «+ Síguenos» a y ≤ 562 en el cierre para no tapar caras; sellos en el piso entre personajes, no a la altura de las caras.
+- Jurídico: la cuenta del art. 566 CPC se ordena con la sentencia aunque haya apelación (no decir «sentencia firme»); el art. 568 da traslado al obligado por 3 días (hábiles por arts. 141 y 147); el 566-A exige liquidación, requerimiento y consentimiento del representante del menor.
+- Tiempos: de 12:45 a 13:18 con motor adaptado, investigación, 2 auditorías, una vuelta de tribunal y un solo render completo (+ tramos corregidos).
