@@ -1,5 +1,11 @@
 # Lecciones del Estudio (se actualizan con números; nada de suposiciones)
 
+## Auditoría del jueves 31-dic-2026, 19:22 (vidIQ, IG)
+- El drama 2D sigue arriba en retención: feriado (hoy 08:40) 57 vistas y 22,5 s a las 11 h; hábeas 91 y 20,5 s; promesa 122 y 36,2 s.
+- El diálogo partido se cae en IG: pasaje (13:38) 0 vistas a las 6 h; visitas 7 vistas y 4,1 s (aunque en FB tuvo 202). Tercer reel con 0 vistas en IG (contrato, pensión de viudez, pasaje): pedir a Francisco que revise avisos o restricciones en la app.
+- Decisión para el 1-ene: 2 de 3 reels en drama 2D (materias distintas) y el tercero en «error que cuesta caro»; el diálogo partido solo para FB hasta entender el 0 de IG.
+- Proceso (orden suprema de esfuerzo medio, 31-dic): una sola vuelta de tribunal con un subagente que juzga como 5 jurados, y solo se re-renderizan los tramos corregidos (rerender.py).
+
 ## Auditoría del jueves 31 de diciembre de 2026, 07:50 de Lima (vidIQ: 10 créditos extra; IG 24 reels y FB 25 publicaciones)
 - **Facebook (primera lectura desde el 29-dic):** reels: visitas (diálogo partido, familia, 30-dic 13:47) **202 vistas**, el mejor reel propio en FB; promesa (drama 2D, 29-dic 21:30) 91; brindis («error que cuesta caro», 29-dic 15:32) 79; divorcio/separación (otra rutina) 54; pensión de viudez («Hoy en el Estudio») 39; contrato 34; hábeas corpus (drama 2D, a las 12 h) 27; departamento 24; viaje de menores 19; renuncia 17; central de riesgo 11. **Imágenes: 0 a 4 vistas** (historietas 1, 3 y 2; diferencias 4; carruseles 0; reto 3; hurto o robo 0).
 - **Instagram:** hábeas corpus (drama 2D) 60 vistas y **19,2 s** de tiempo medio a las 12 h (2.º en retención); promesa (drama 2D) sigue en 122 vistas y 36,2 s (no subió desde el 30-dic); usurpación (otra rutina) 12 vistas y 10,8 s; visitas apenas 3 vistas y 2,0 s (al revés que en FB); «¿Trabajas el 1 de enero? triple» (otra rutina, 27-dic) 35 vistas pero 3,4 s.
