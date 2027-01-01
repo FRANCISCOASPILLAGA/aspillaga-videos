@@ -1,0 +1,122 @@
+[
+ {
+  "id": "L01",
+  "escrito": "Guarda este video: pagar la pensión de tu hijo en efectivo y sin recibo te puede costar seis mil soles.",
+  "oido": "Guarda este video, pagar la pensión de tu hijo en efectivo y sin recibo te puede costar 6.000 soles.",
+  "errores": []
+ },
+ {
+  "id": "L02",
+  "escrito": "Y al final, la forma segura de pagarla.",
+  "oido": "y al final la forma segura de pagarla.",
+  "errores": []
+ },
+ {
+  "id": "L03",
+  "escrito": "Este viernes primero de enero de dos mil veintisiete, Raúl le lleva a su hijo la pensión de enero: quinientos soles.",
+  "oido": "Este viernes primero de enero de 2027 Raúl le lleva a su hijo la pensión de enero 500 soles.",
+  "errores": []
+ },
+ {
+  "id": "L04",
+  "escrito": "El juez le ordenó abrir una cuenta de ahorros para pagarla, pero él prefiere darla en la mano.",
+  "oido": "El juez le ordenó abrir una cuenta de ahorros para pagarla, pero él prefiere darla en la mano.",
+  "errores": []
+ },
+ {
+  "id": "L05",
+  "escrito": "Hay confianza.",
+  "oido": "Hay confianza.",
+  "errores": []
+ },
+ {
+  "id": "L06",
+  "escrito": "Y nunca pide recibo: ese es su error.",
+  "oido": "y nunca pide recibo ese es su error.",
+  "errores": []
+ },
+ {
+  "id": "L07",
+  "escrito": "Meses después, se pide la liquidación, y en la cuenta no hay ni un depósito.",
+  "oido": "Meses después se pide la liquidación y en la cuenta no hay ni un depósito.",
+  "errores": []
+ },
+ {
+  "id": "L08",
+  "escrito": "Figuran doce pensiones impagas: seis mil soles, más intereses.",
+  "oido": "Figuran 12 pensiones impagas, 6.000 soles más intereses.",
+  "errores": []
+ },
+ {
+  "id": "L09",
+  "escrito": "Y la ley es clara: la prueba del pago le toca a quien dice que pagó.",
+  "oido": "Y la ley es clara, la prueba del pago le toca a quien dice que pago.",
+  "errores": []
+ },
+ {
+  "id": "L10",
+  "escrito": "Pero hay salida. Primero, hoy: no ignores la liquidación, y revísala mes por mes.",
+  "oido": "Pero hay salida. Primero hoy no ignores la liquidación y revisa la mes por mes.",
+  "errores": [
+   "replace: escrito «revisala» → oído «revisa la»"
+  ]
+ },
+ {
+  "id": "L11",
+  "escrito": "Segundo: tienes solo tres días hábiles para responderla, con tus pruebas: mensajes en que ella confirma, fotos o recibos.",
+  "oido": "Segundo, tienes solo tres días hábiles para responderla con tus pruebas, mensajes en que ella confirma fotos o recibos.",
+  "errores": []
+ },
+ {
+  "id": "L12",
+  "escrito": "Pueden servir como prueba, y el juez las evalúa.",
+  "oido": "Pueden servir como prueba y el juez las evalúa.",
+  "errores": []
+ },
+ {
+  "id": "L13",
+  "escrito": "Y tercero: si no pagas lo aprobado, el juez puede mandar copias al fiscal por omisión de asistencia familiar: hasta tres años, o servicio comunitario.",
+  "oido": "Y tercero, si no pagas lo aprobado, el juez puede mandar copias al fiscal por omisión de asistencia familiar, hasta tres años, o servicio comunitario.",
+  "errores": []
+ },
+ {
+  "id": "L14",
+  "escrito": "Y te pueden inscribir en el registro de deudores alimentarios. No llegues a eso.",
+  "oido": "y te pueden inscribir en el registro de deudores alimentarios. No llegues a eso.",
+  "errores": []
+ },
+ {
+  "id": "L15",
+  "escrito": "Como te prometí, la forma segura: paga en la cuenta que ordenó el juez. Cada depósito queda registrado.",
+  "oido": "Como te prometí, la forma segura. Paga en la cuenta que ordenó el juez. Cada depósito queda registrado.",
+  "errores": []
+ },
+ {
+  "id": "L16",
+  "escrito": "Así tu hijo recibe lo suyo, y tú puedes probarlo.",
+  "oido": "Así tu hijo recibe lo suyo y tú puedes probarlo.",
+  "errores": []
+ },
+ {
+  "id": "L17",
+  "escrito": "En el Estudio Jurídico Aspíllaga y Asociados te ayudamos a revisar tu liquidación.",
+  "oido": "En el estudio jurídico, aspíyaga y asociados te ayudamos a revisar tu liquidación.",
+  "errores": []
+ },
+ {
+  "id": "L18",
+  "escrito": "Escríbenos por WhatsApp al nueve cuatro dos, cuatro tres siete, cuatro seis cuatro. Atendemos en todo el Perú.",
+  "oido": "Escríbenos por WhatsApp al 942-437-464. Atendemos en todo el Perú.",
+  "errores": [
+   "replace: escrito «nueve cuatro» → oído «novecientos cuarenta y»",
+   "replace: escrito «cuatro tres» → oído «cuatrocientos treinta y»",
+   "replace: escrito «cuatro seis» → oído «cuatrocientos sesenta y»"
+  ]
+ },
+ {
+  "id": "L19",
+  "escrito": "Guarda este video, envíaselo a quien paga pensión, y síguenos.",
+  "oido": "Guarda este video, envíaselo a quien paga pensión y síguenos.",
+  "errores": []
+ }
+]

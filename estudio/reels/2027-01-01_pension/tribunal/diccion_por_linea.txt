@@ -1,0 +1,26 @@
+sandbox image: sherpa_onnx's from_whisper got num_threads=2 in place of 8. 2 is the number of CPUs this process may use, and more threads would slow the work down. The lower number may change a word of the text now and then. No action is needed. To keep 8, set SANDBOX_SHERPA_ONNX_WHISPER_FILES_THREADS=0 in the environment before calling from_whisper.
+sandbox image: sherpa_onnx has loaded rewritten copies of small-encoder.int8.onnx and small-decoder.int8.onnx. They gave the same results as the originals on a test clip in this sandbox, and should use less CPU. No action is needed. To turn this off, set SANDBOX_SHERPA_ONNX_WHISPER_FILES=0 in the environment before sherpa_onnx is imported.
+[OK ] L01        | oído: Guarda este video, pagar la pensión de tu hijo en efectivo y sin recibo te puede costar 6.000 soles.
+[OK ] L02        | oído: y al final la forma segura de pagarla.
+[OK ] L03        | oído: Este viernes primero de enero de 2027 Raúl le lleva a su hijo la pensión de enero 500 soles.
+[OK ] L04        | oído: El juez le ordenó abrir una cuenta de ahorros para pagarla, pero él prefiere darla en la mano.
+[OK ] L05        | oído: Hay confianza.
+[OK ] L06        | oído: y nunca pide recibo ese es su error.
+[OK ] L07        | oído: Meses después se pide la liquidación y en la cuenta no hay ni un depósito.
+[OK ] L08        | oído: Figuran 12 pensiones impagas, 6.000 soles más intereses.
+[OK ] L09        | oído: Y la ley es clara, la prueba del pago le toca a quien dice que pago.
+[REV] L10        | oído: Pero hay salida. Primero hoy no ignores la liquidación y revisa la mes por mes.
+         replace: escrito «revisala» → oído «revisa la»
+[OK ] L11        | oído: Segundo, tienes solo tres días hábiles para responderla con tus pruebas, mensajes en que ella confirma fotos o recibos.
+[OK ] L12        | oído: Pueden servir como prueba y el juez las evalúa.
+[OK ] L13        | oído: Y tercero, si no pagas lo aprobado, el juez puede mandar copias al fiscal por omisión de asistencia familiar, hasta tres años, o servicio comunitario.
+[OK ] L14        | oído: y te pueden inscribir en el registro de deudores alimentarios. No llegues a eso.
+[OK ] L15        | oído: Como te prometí, la forma segura. Paga en la cuenta que ordenó el juez. Cada depósito queda registrado.
+[OK ] L16        | oído: Así tu hijo recibe lo suyo y tú puedes probarlo.
+[OK ] L17        | oído: En el estudio jurídico, aspíyaga y asociados te ayudamos a revisar tu liquidación.
+[REV] L18        | oído: Escríbenos por WhatsApp al 942-437-464. Atendemos en todo el Perú.
+         replace: escrito «nueve cuatro» → oído «novecientos cuarenta y»
+         replace: escrito «cuatro tres» → oído «cuatrocientos treinta y»
+         replace: escrito «cuatro seis» → oído «cuatrocientos sesenta y»
+[OK ] L19        | oído: Guarda este video, envíaselo a quien paga pensión y síguenos.
+errores totales: 4
