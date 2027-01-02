@@ -1,0 +1,8 @@
+Auditoría de dicción (Whisper small, palabra por palabra) — reel de la playa, 1-ene-2027
+L01–L19: todas [OK] salvo estas, revisadas a oído y por transcripción:
+- L03: escrito «primero» → oído «1» (normalización de cifras: falsa alarma).
+- L12: escrito «denúncialo» → oído «denúncia lo» (misma pronunciación; falsa alarma).
+- L14: escrito «hábeas» → oído «aveas» (h muda y b = v: se pronuncia [ˈabeas], correcto; con la voz original Whisper oía «avias», corregido con fonemas).
+- L17: escrito «Asociados» → oído «Associados» (ortografía del reconocedor; falsa alarma).
+- L18: «nueve cuatro dos…» → oído «942-437-464» (cifras agrupadas por el reconocedor; falsa alarma).
+Tempo: L03, L07–L14 y L16 con atempo 1,045 (sin cambio de tono). Mezcla final: −14,3 LUFS integrados, pico −4,4 dBFS; música baja y con atenuación bajo la voz.

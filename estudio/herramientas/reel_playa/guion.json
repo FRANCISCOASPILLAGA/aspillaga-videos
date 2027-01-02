@@ -1,0 +1,113 @@
+[
+ {
+  "id": "L01",
+  "voz": "em_alex",
+  "speed": 1.05,
+  "tts": "Guarda este video: si en la playa te dicen que es privada y que no puedes pasar, escucha esto."
+ },
+ {
+  "id": "L02",
+  "voz": "em_alex",
+  "tts": "Y al final, qué hacer si te cierran el paso."
+ },
+ {
+  "id": "L03",
+  "voz": "em_alex",
+  "speed": 1.09,
+  "tts": "Este viernes primero de enero de dos mil veintisiete, Martín y Lucía llevan a su hijo a la playa."
+ },
+ {
+  "id": "L04",
+  "voz": "em_alex",
+  "speed": 1.04,
+  "tts": "Pero frente a un condominio, el vigilante les cierra el paso."
+ },
+ {
+  "id": "L05",
+  "voz": "em_santa",
+  "grave": true,
+  "quien": "vigilante",
+  "tts": "Playa privada. Solo propietarios."
+ },
+ {
+  "id": "L06",
+  "voz": "em_alex",
+  "speed": 1.03,
+  "tts": "Muchas familias se dan media vuelta. Pero espera:"
+ },
+ {
+  "id": "L07",
+  "voz": "em_alex",
+  "speed": 1.09,
+  "tts": "Porque en el Perú, las playas son bienes de uso público: no se venden, y nadie puede adueñarse de ellas."
+ },
+ {
+  "id": "L08",
+  "voz": "em_alex",
+  "speed": 1.04,
+  "tts": "Y eso incluye una franja no menor de cincuenta metros, paralela a la línea de alta marea."
+ },
+ {
+  "id": "L09",
+  "voz": "em_alex",
+  "speed": 1.05,
+  "tts": "La norma es clara: el ingreso y uso de las playas es libre, salvo los casos que señala la ley."
+ },
+ {
+  "id": "L10",
+  "voz": "em_alex",
+  "speed": 1.04,
+  "tts": "Y la ley manda que, por lo menos cada mil metros, haya una vía de acceso libre a la playa."
+ },
+ {
+  "id": "L11",
+  "voz": "em_alex",
+  "speed": 1.05,
+  "tts": "Pero hay salida. Primero, hoy: no discutas. Busca el acceso público, y graba lo que pasa."
+ },
+ {
+  "id": "L12",
+  "voz": "em_alex",
+  "speed": 1.09,
+  "tts": "Segundo, mañana: denúncialo ante la municipalidad, que debe garantizar el libre ingreso y, si no hay acceso, abrirlo."
+ },
+ {
+  "id": "L13",
+  "voz": "em_alex",
+  "speed": 1.08,
+  "tts": "Y avisa también a la Superintendencia Nacional de Bienes Estatales y a la Capitanía de Puerto."
+ },
+ {
+  "id": "L14",
+  "voz": "em_alex",
+  "speed": 1.06,
+  "tts": "Y tercero: si te siguen cerrando el paso sin razón legal, puede proceder un hábeas corpus, por tu derecho a transitar."
+ },
+ {
+  "id": "L15",
+  "voz": "em_alex",
+  "tts": "Con tus pruebas, y con un abogado."
+ },
+ {
+  "id": "L16",
+  "voz": "em_alex",
+  "speed": 1.04,
+  "tts": "Como te prometí: calma, pruebas y denuncia. Porque la playa es de todos."
+ },
+ {
+  "id": "L17",
+  "voz": "em_alex",
+  "tts": "En el Estudio Jurídico Aspíllaga y Asociados te ayudamos a defender tu libre tránsito."
+ },
+ {
+  "id": "L18",
+  "voz": "em_alex",
+  "tts": "Escríbenos por WhatsApp al nueve cuatro dos, cuatro tres siete, cuatro seis cuatro. Atendemos en todo el Perú."
+ },
+ {
+  "id": "L19",
+  "voz": "em_alex",
+  "speed": 1.03,
+  "tts": "Guarda este video, envíaselo a quien va a la playa este verano, y síguenos."
+ }
+]
