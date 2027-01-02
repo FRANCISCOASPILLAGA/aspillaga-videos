@@ -1,0 +1,24 @@
+[
+ {
+  "id": "L08",
+  "escrito": "Y eso incluye una franja no menor de cincuenta metros, paralela a la línea de alta marea.",
+  "oido": "Y eso incluye una franja no menor de 50 metros paralela a la línea de alta marea.",
+  "errores": []
+ },
+ {
+  "id": "L12",
+  "escrito": "Segundo, mañana: denúncialo ante la municipalidad, que debe garantizar el libre ingreso y, si no hay acceso, abrirlo.",
+  "oido": "Segundo mañana, denúncia lo ante la municipalidad que debe garantizar el libre ingreso y si no hay acceso, abrirlo.",
+  "errores": [
+   "replace: escrito «denuncialo» → oído «denuncia lo»"
+  ]
+ },
+ {
+  "id": "L14",
+  "escrito": "Y tercero: si te siguen cerrando el paso sin razón legal, puede proceder un hábeas corpus, por tu derecho a transitar.",
+  "oido": "Y tercero, si te siguen cerrando el paso sin razón legal, puede proceder un aveas corpus por tu derecho a transitar.",
+  "errores": [
+   "replace: escrito «habeas» → oído «aveas»"
+  ]
+ }
+]
