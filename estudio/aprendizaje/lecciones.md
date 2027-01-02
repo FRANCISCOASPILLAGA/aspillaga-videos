@@ -1,5 +1,24 @@
 # Lecciones del Estudio (se actualizan con números; nada de suposiciones)
 
+## Auditoría del viernes 1-ene-2027, 19:26 (vidIQ: 20 créditos diarios reclamados a las 19:10; 10 usados, quedan 10 para la corrida de las 7:43 del 2-ene)
+- **Facebook:** «error que cuesta caro» con pestañas (pensión, hoy 13:17) ya tiene **207 vistas** (202 de alcance) a las 6 h; el drama 2D de la chapa (hoy 08:38) 116 a las 11 h; el feriado (31-dic 08:38) llegó a 341. Los reels de la noche siguen abajo: papeleta (31-dic 19:20) 30 a las 24 h, hábeas (30-dic 20:01) 42, CTS de otra rutina (31-dic 18:55) 38.
+- **Mismo molde, distinta hora:** «error con pestañas» a las 13:17 → 207 en 6 h; a las 19:20 → 30 en 24 h (unas 7 veces menos).
+- **Instagram:** pensión 66 vistas (5,1 s de tiempo medio; 65,6 % de salto) a las 6 h; chapa apenas 15 (10,8 s; 80 % de salto), aunque el drama 2D había sido el mejor de IG (feriado 119, hábeas 92). Papeleta 25 (16,4 s). Diálogo partido sigue al fondo (pasaje 7, visitas 7).
+
+## Decisiones del 1-ene, 18:43 (apoyadas en los números de arriba)
+- **Horario (se mueve):** en FB, los 4 reels publicados entre las 18:55 y las 21:00 quedaron en 24–42 vistas, frente a 207–212 de la franja de 13:15–13:50 y 116–341 de la mañana. Desde el sábado 2-ene, el reel 3 se produce en la corrida de las 12:43 y se publica al menos 30 minutos después del reel 2 (antes de las 15:00); la corrida de las 18:43 queda para el informe, las métricas y, si el reel 3 no salió al mediodía, para recuperarlo. Se le avisa a Francisco para que lo confirme o lo cambie.
+- **DUPLICAR** «error que cuesta caro» con cifra en soles y pestañas (mejor del día en FB y en IG).
+- **MANTENER** el drama 2D, pero variando el gancho (la chapa no repitió en IG lo del feriado y el hábeas).
+- **PROBAR** «tema del día» (playa, publicado a las 19:23): medir a las 7:43 y a las 24 h.
+
+## Lecciones de proceso del 1-ene, corrida de las 18:43 (reel 3, constitucional, «tema del día» con pestañas)
+- Motor nuevo: reel_playa/ (parche.py sobre reel_pension; subs_playa.py + escenas_playa.py; assets_playa.py con Martín de polo verde y short, Lucía en coral, el vigilante de uniforme beige con la mano en alto, fondos de playa abierta y de la reja del condominio). Diagramas propios en SVG: corte de la playa con la franja de 50 m y vista desde arriba con las vías de acceso cada 1 000 m.
+- Jurídico (auditorías A y B): la Ley 26856, art. 1 dice «una franja no menor de 50 metros de ancho paralela a la línea de alta marea» (PDF de la SBN); la municipalidad abre el acceso solo «en caso de incumplimiento» (art. 28 del D. S. 050-2006-EF); el hábeas corpus, «sin razón legal» (restricción arbitraria) y con el art. 200.1 de la Constitución (procede contra «persona»); citar el art. 33 de la Ley 31307, no el 33.7 («territorio nacional»). TC Exp. 03640-2021-HC (club privado de Cerro Azul, según la Defensoría): no se citó porque no se leyó completo.
+- Voz: «hábeas» con 'ˈaβeˌas' Whisper oye «avias»; con 'ˈabeˌas' (b oclusiva) oye «aveas» = [ˈabeas], correcto. Usar esa sustitución en voz_drama.py.
+- Tribunal: la 3.ª pestaña debe decir literalmente «PASADO» (formato hoy, mañana y pasado), con el subtítulo en 20 px; en el cierre, «Guárdalo» y «Envíaselo» se iluminan cuando la voz los dice y «+ Síguenos» entra con «síguenos» (84–88 s no puede quedar quieto); la nota al pie cambia con el subtítulo, no antes.
+- Render: cambiar el tempo de una línea temprana (L03) obliga a re-renderizar desde ahí; ajustar todas las duraciones antes del primer render completo.
+- Tiempos: de 18:45 a 19:23 (38 min) con motor adaptado, fondos y personajes nuevos, investigación en paralelo, 2 auditorías, una vuelta del tribunal, un render completo y 2 re-renders parciales.
+
 ## Auditoría del viernes 1-ene-2027, 07:50 (vidIQ: 15 créditos extra; IG 25 reels, FB 25 publicaciones, TikTok 20 videos)
 - **Facebook:** el drama 2D con pestañas «Trabajó el 1 de enero» (31-dic 08:38) llegó a **331 vistas** (310 de alcance) en 23 h: el mejor reel propio de la página (antes: visitas, diálogo partido, 209). Siguen: promesa (drama) 92, brindis (error) 80, contrato (error) 43, hábeas (drama, publicado a las 20:01) 39, papeleta (error con pestañas, a las 12 h) 29, CTS (otra rutina) 20, pasaje (diálogo partido) 16. Imágenes: 0–3 vistas.
 - **Instagram:** los 3 dramas 2D son los 3 reels más vistos de la cuenta: promesa 122 (36,2 s), feriado 119 (18,1 s), hábeas 92 (20,2 s). Todo lo demás ≤ 36 vistas. Papeleta: 7 vistas pero 16,0 s de tiempo medio (buena retención, poca distribución). Diálogo partido: pasaje 4 vistas (2,4 s), visitas 7 (4,1 s). Contrato y pensión de viudez siguen en 0.
